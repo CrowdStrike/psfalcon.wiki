@@ -211,6 +211,305 @@
     }
   },
   {
+    "collection": "aspm-api-gateway",
+    "operationId": "PUT_/business_applications",
+    "path": "/aspm-api-gateway/api/v1/business_applications",
+    "method": "put",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "GET_/executor_nodes",
+    "path": "/aspm-api-gateway/api/v1/executor_nodes",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "PUT_/executor_nodes",
+    "path": "/aspm-api-gateway/api/v1/executor_nodes",
+    "method": "put",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "POST_/executor_nodes",
+    "path": "/aspm-api-gateway/api/v1/executor_nodes",
+    "method": "post",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "DELETE_/executor_nodes/{ID:[0_9]+}",
+    "path": "/aspm-api-gateway/api/v1/executor_nodes/{ID}",
+    "method": "delete",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "GET_/integration_tasks",
+    "path": "/aspm-api-gateway/api/v1/integration_tasks",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "POST_/integration_tasks",
+    "path": "/aspm-api-gateway/api/v1/integration_tasks",
+    "method": "post",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "PUT_/integration_tasks/{ID:[0_9]+}",
+    "path": "/aspm-api-gateway/api/v1/integration_tasks/{ID}",
+    "method": "put",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "DELETE_/integration_tasks/{ID:[0_9]+}",
+    "path": "/aspm-api-gateway/api/v1/integration_tasks/{ID}",
+    "method": "delete",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "POST_/integration_tasks/{ID:[0_9]+}/run",
+    "path": "/aspm-api-gateway/api/v1/integration_tasks/{ID}/run",
+    "method": "post",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "GET_/integration_types",
+    "path": "/aspm-api-gateway/api/v1/integration_types",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "GET_/integrations",
+    "path": "/aspm-api-gateway/api/v1/integrations",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "POST_/integrations",
+    "path": "/aspm-api-gateway/api/v1/integrations",
+    "method": "post",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "PUT_/integrations/{ID:[0_9]+}",
+    "path": "/aspm-api-gateway/api/v1/integrations/{ID}",
+    "method": "put",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "DELETE_/integrations/{ID:[0_9]+}",
+    "path": "/aspm-api-gateway/api/v1/integrations/{ID}",
+    "method": "delete",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "POST_/query",
+    "path": "/aspm-api-gateway/api/v1/query",
+    "method": "post",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "GET_/servicenow/deployments",
+    "path": "/aspm-api-gateway/api/v1/servicenow/deployments",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "GET_/servicenow/services",
+    "path": "/aspm-api-gateway/api/v1/servicenow/services",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "POST_/services/count",
+    "path": "/aspm-api-gateway/api/v1/services/count",
+    "method": "post",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "GET_/services/violations/types",
+    "path": "/aspm-api-gateway/api/v1/services/violations/types",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "GET_/tags",
+    "path": "/aspm-api-gateway/api/v1/tags",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "PUT_/tags",
+    "path": "/aspm-api-gateway/api/v1/tags",
+    "method": "put",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "POST_/tags",
+    "path": "/aspm-api-gateway/api/v1/tags",
+    "method": "post",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
     "collection": "cloud-connect-aws",
     "operationId": "QueryAWSAccounts",
     "path": "/cloud-connect-aws/combined/accounts/v1",
@@ -1737,11 +2036,11 @@
     "path": "/container-security/combined/deployments/v1",
     "method": "get",
     "psfalcon": {
-      "command": null,
+      "command": "Get-FalconContainerDeployment",
       "required_parameters": [
         null
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerDeployment"
     }
   },
   {
@@ -1867,11 +2166,11 @@
     "path": "/container-security/combined/nodes/v1",
     "method": "get",
     "psfalcon": {
-      "command": null,
+      "command": "Get-FalconContainerNode",
       "required_parameters": [
         null
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerNode"
     }
   },
   {
@@ -1919,11 +2218,11 @@
     "path": "/container-security/combined/packages/v1",
     "method": "get",
     "psfalcon": {
-      "command": null,
+      "command": "Get-FalconContainerPackage",
       "required_parameters": [
         null
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerPackage"
     }
   },
   {
@@ -1932,11 +2231,11 @@
     "path": "/container-security/combined/pods/v1",
     "method": "get",
     "psfalcon": {
-      "command": null,
+      "command": "Get-FalconContainerPod",
       "required_parameters": [
         null
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerPod"
     }
   },
   {
@@ -2410,6 +2709,58 @@
     "operationId": "GetObjectMetadata",
     "path": "/customobjects/v1/collections/{collection_name}/objects/{object_key}/metadata",
     "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "data-security-dspm",
+    "operationId": "get_image_registry_credentials",
+    "path": "/data-security-dspm/entities/image-registry-credentials/v1",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "data-security-dspm",
+    "operationId": "handle",
+    "path": "/data-security-dspm/entities/kafka-rest-produce/v1",
+    "method": "post",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "data-security-dspm",
+    "operationId": "get_data_scanner_tasks",
+    "path": "/data-security-dspm/entities/scanner-tasks/v1",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "data-security-dspm",
+    "operationId": "update_data_scanner_tasks",
+    "path": "/data-security-dspm/entities/scanner-tasks/v1",
+    "method": "patch",
     "psfalcon": {
       "command": null,
       "required_parameters": [
