@@ -1685,11 +1685,11 @@
     "path": "/container-security/combined/clusters/v1",
     "method": "get",
     "psfalcon": {
-      "command": null,
+      "command": "Get-FalconContainerCluster",
       "required_parameters": [
         null
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCluster"
     }
   },
   {
@@ -2117,11 +2117,11 @@
     "path": "/container-security/entities/image-assessment-policy-exclusions/v1",
     "method": "get",
     "psfalcon": {
-      "command": null,
+      "command": "Get-FalconContainerPolicyExclusion",
       "required_parameters": [
         null
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerPolicyExclusion"
     }
   },
   {
@@ -2130,11 +2130,12 @@
     "path": "/container-security/entities/image-assessment-policy-exclusions/v1",
     "method": "post",
     "psfalcon": {
-      "command": null,
+      "command": "New-FalconContainerPolicyExclusion",
       "required_parameters": [
-        null
+        "Prop",
+        "Value"
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconContainerPolicyExclusion"
     }
   },
   {
@@ -2143,11 +2144,11 @@
     "path": "/container-security/entities/image-assessment-policy-groups/v1",
     "method": "get",
     "psfalcon": {
-      "command": null,
+      "command": "Get-FalconContainerPolicyGroup",
       "required_parameters": [
         null
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerPolicyGroup"
     }
   },
   {
@@ -2156,11 +2157,12 @@
     "path": "/container-security/entities/image-assessment-policy-groups/v1",
     "method": "post",
     "psfalcon": {
-      "command": null,
+      "command": "New-FalconContainerPolicyGroup",
       "required_parameters": [
-        null
+        "Name",
+        "Description"
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconContainerPolicyGroup"
     }
   },
   {
@@ -2169,11 +2171,11 @@
     "path": "/container-security/entities/image-assessment-policy-groups/v1",
     "method": "delete",
     "psfalcon": {
-      "command": null,
+      "command": "Remove-FalconContainerPolicyGroup",
       "required_parameters": [
-        null
+        "Id"
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconContainerPolicyGroup"
     }
   },
   {
@@ -2182,11 +2184,14 @@
     "path": "/container-security/entities/image-assessment-policy-groups/v1",
     "method": "patch",
     "psfalcon": {
-      "command": null,
+      "command": "Edit-FalconContainerPolicyGroup",
       "required_parameters": [
-        null
+        "Id",
+        "Description",
+        "Name",
+        "PolicyGroupData"
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconContainerPolicyGroup"
     }
   },
   {
@@ -5888,11 +5893,11 @@
     "path": "/kubernetes-protection/entities/kubernetes/clusters/v1",
     "method": "get",
     "psfalcon": {
-      "command": "Get-FalconContainerCluster",
+      "command": null,
       "required_parameters": [
         null
       ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCluster"
+      "link": null
     }
   },
   {
