@@ -2499,11 +2499,11 @@
     "path": "/container-security/entities/image-assessment-policy-precedence/v1",
     "method": "post",
     "psfalcon": {
-      "command": null,
+      "command": "Set-FalconContainerPolicyPrecedence",
       "required_parameters": [
-        null
+        "Id"
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconContainerPolicyPrecedence"
     }
   },
   {
