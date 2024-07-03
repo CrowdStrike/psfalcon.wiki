@@ -3164,6 +3164,33 @@
   },
   {
     "collection": "discover",
+    "operationId": "combined_applications",
+    "path": "/discover/combined/applications/v1",
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconAsset",
+      "required_parameters": [
+        "Detailed",
+        "Application"
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconAsset"
+    }
+  },
+  {
+    "collection": "discover",
+    "operationId": "combined_hosts",
+    "path": "/discover/combined/hosts/v1",
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconAsset",
+      "required_parameters": [
+        "Detailed"
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconAsset"
+    }
+  },
+  {
+    "collection": "discover",
     "operationId": "get_accounts",
     "path": "/discover/entities/accounts/v1",
     "method": "get",
