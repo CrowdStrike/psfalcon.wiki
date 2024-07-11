@@ -1290,6 +1290,149 @@
     }
   },
   {
+    "collection": "container-compliance",
+    "operationId": "extAggregateClusterAssessments",
+    "path": "/container-compliance/aggregates/compliance-by-clusters/v2",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "container-compliance",
+    "operationId": "extAggregateImageAssessments",
+    "path": "/container-compliance/aggregates/compliance-by-images/v2",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "container-compliance",
+    "operationId": "extAggregateRulesAssessments",
+    "path": "/container-compliance/aggregates/compliance-by-rules/v2",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "container-compliance",
+    "operationId": "extAggregateFailedContainersByRulesPath",
+    "path": "/container-compliance/aggregates/failed-containers-by-rules/v2",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "container-compliance",
+    "operationId": "extAggregateFailedContainersCountBySeverity",
+    "path": "/container-compliance/aggregates/failed-containers-count-by-severity/v2",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "container-compliance",
+    "operationId": "extAggregateFailedImagesByRulesPath",
+    "path": "/container-compliance/aggregates/failed-images-by-rules/v2",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "container-compliance",
+    "operationId": "extAggregateFailedImagesCountBySeverity",
+    "path": "/container-compliance/aggregates/failed-images-count-by-severity/v2",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "container-compliance",
+    "operationId": "extAggregateFailedRulesByClusters",
+    "path": "/container-compliance/aggregates/failed-rules-by-clusters/v2",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "container-compliance",
+    "operationId": "extAggregateFailedRulesByImages",
+    "path": "/container-compliance/aggregates/failed-rules-by-images/v2",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "container-compliance",
+    "operationId": "extAggregateFailedRulesCountBySeverity",
+    "path": "/container-compliance/aggregates/failed-rules-count-by-severity/v2",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "container-compliance",
+    "operationId": "extAggregateRulesByStatus",
+    "path": "/container-compliance/aggregates/rules-by-status/v2",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
     "collection": "falcon-container",
     "operationId": "ReadClustersByDateRangeCount",
     "path": "/container-security/aggregates/clusters/count-by-date/v1",
@@ -5002,6 +5145,58 @@
         null
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconMigration"
+    }
+  },
+  {
+    "collection": "humio",
+    "operationId": "UploadLookupV1",
+    "path": "/humio/api/v1/repositories/{repository}/files",
+    "method": "post",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "humio",
+    "operationId": "GetLookupV1",
+    "path": "/humio/api/v1/repositories/{repository}/files/{filename}",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "humio",
+    "operationId": "GetLookupFromPackageWithNamespaceV1",
+    "path": "/humio/api/v1/repositories/{repository}/files/{namespace}/{package}/{filename}",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
+    }
+  },
+  {
+    "collection": "humio",
+    "operationId": "GetLookupFromPackageV1",
+    "path": "/humio/api/v1/repositories/{repository}/files/{package}/{filename}",
+    "method": "get",
+    "psfalcon": {
+      "command": null,
+      "required_parameters": [
+        null
+      ],
+      "link": null
     }
   },
   {
@@ -9992,11 +10187,11 @@
     "path": "/snapshots/combined/deployments/v1",
     "method": "get",
     "psfalcon": {
-      "command": null,
+      "command": "Get-FalconSnapshot",
       "required_parameters": [
         null
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSnapshot"
     }
   },
   {
@@ -10018,11 +10213,11 @@
     "path": "/snapshots/entities/deployments/v1",
     "method": "get",
     "psfalcon": {
-      "command": null,
+      "command": "Get-FalconSnapshot",
       "required_parameters": [
         null
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSnapshot"
     }
   },
   {
@@ -10031,11 +10226,14 @@
     "path": "/snapshots/entities/deployments/v1",
     "method": "post",
     "psfalcon": {
-      "command": null,
+      "command": "New-FalconSnapshotScan",
       "required_parameters": [
-        null
+        "CloudProvider",
+        "Region",
+        "AccountId",
+        "Id"
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconSnapshotScan"
     }
   },
   {
@@ -10057,11 +10255,11 @@
     "path": "/snapshots/entities/scanreports/v1",
     "method": "get",
     "psfalcon": {
-      "command": null,
+      "command": "Get-FalconSnapshotScan",
       "required_parameters": [
-        null
+        "Id"
       ],
-      "link": null
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSnapshotScan"
     }
   },
   {
