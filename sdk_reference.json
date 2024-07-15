@@ -98,8 +98,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Sample archive identifier",
-          "pattern": "^[A-Fa-f0-9-]{32,64}$"
+          "description": "Sample archive identifier"
         },
         {
           "name": "FileList",
@@ -123,8 +122,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Sample archive identifier",
-          "pattern": "^[A-Fa-f0-9-]{32,64}$"
+          "description": "Sample archive identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSampleArchive"
@@ -149,8 +147,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Sample archive identifier",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Sample archive identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconSampleArchive"
@@ -188,8 +185,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Sample archive identifier",
-          "pattern": "^[A-Fa-f0-9-]{32,64}$"
+          "description": "Sample archive identifier"
         },
         {
           "name": "FileList",
@@ -213,8 +209,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Sample archive identifier",
-          "pattern": "^[A-Fa-f0-9-]{32,64}$"
+          "description": "Sample archive identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSampleExtraction"
@@ -233,8 +228,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Sample archive identifier",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Sample archive identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Expand-FalconSampleArchive"
@@ -530,8 +524,7 @@
         {
           "name": "AccountId",
           "type": "String",
-          "description": "AWS account identifier",
-          "pattern": "^\\d{12}$"
+          "description": "AWS account identifier"
         },
         {
           "name": "CloudtrailRegion",
@@ -555,8 +548,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "AWS account identifier",
-          "pattern": "^\\d{12}$"
+          "description": "AWS account identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconCloudAwsAccount"
@@ -575,8 +567,7 @@
         {
           "name": "AccountId",
           "type": "String",
-          "description": "AWS account identifier",
-          "pattern": "^\\d{12}$"
+          "description": "AWS account identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconCloudAwsAccount"
@@ -653,8 +644,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Azure account identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Azure account identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconCloudAzureAccount"
@@ -679,8 +669,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Azure client identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Azure client identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconCloudAzureAccount"
@@ -699,8 +688,7 @@
         {
           "name": "SubscriptionId",
           "type": "String",
-          "description": "Azure subscription identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Azure subscription identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconCloudAzureAccount"
@@ -719,8 +707,7 @@
         {
           "name": "TenantId",
           "type": "String[]",
-          "description": "Azure tenant identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Azure tenant identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCloudAzureCertificate"
@@ -1077,8 +1064,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Evaluation logic identifier",
-          "pattern": "^([a-fA-F0-9]{32}_?){4}$"
+          "description": "Evaluation logic identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconConfigAssessmentLogic"
@@ -1097,8 +1083,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Configuration assessment rule identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[a-fA-F0-9]{32}$"
+          "description": "Configuration assessment rule identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconConfigAssessmentRule"
@@ -2046,8 +2031,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Container registry identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Container registry identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerRegistry"
@@ -2100,8 +2084,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Container registry identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Container registry identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconContainerRegistry"
@@ -2120,8 +2103,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Container registry identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Container registry identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconContainerRegistry"
@@ -2258,8 +2240,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Detection identifier",
-          "pattern": "^ldt:[a-fA-F0-9]{32}:\\d+$"
+          "description": "Detection identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDetection"
@@ -2322,8 +2303,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Detection identifier",
-          "pattern": "^ldt:[a-fA-F0-9]{32}:\\d+$"
+          "description": "Detection identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDetection"
@@ -2374,8 +2354,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Host identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host identifier"
         },
         {
           "name": "Login",
@@ -2399,8 +2378,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Host identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host identifier"
         },
         {
           "name": "Network",
@@ -2467,8 +2445,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Host identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconHostAction"
@@ -2488,14 +2465,12 @@
           {
             "name": "Tag",
             "type": "String[]",
-            "description": "FalconGroupingTag value ['FalconGroupingTags/<string>']",
-            "pattern": "^FalconGroupingTags/.+$"
+            "description": "FalconGroupingTag value ['FalconGroupingTags/<string>']"
           },
           {
             "name": "Id",
             "type": "String[]",
-            "description": "Host identifier",
-            "pattern": "^[a-fA-F0-9]{32}$"
+            "description": "Host identifier"
           }
         ],
         "link": "https://github.com/crowdstrike/psfalcon/wiki/Add-FalconGroupingTag"
@@ -2508,14 +2483,12 @@
           {
             "name": "Tag",
             "type": "String[]",
-            "description": "FalconGroupingTag value ['FalconGroupingTags/<string>']",
-            "pattern": "^FalconGroupingTags/.+$"
+            "description": "FalconGroupingTag value ['FalconGroupingTags/<string>']"
           },
           {
             "name": "Id",
             "type": "String[]",
-            "description": "Host identifier",
-            "pattern": "^[a-fA-F0-9]{32}$"
+            "description": "Host identifier"
           }
         ],
         "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconGroupingTag"
@@ -2541,8 +2514,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Host identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconHost"
@@ -2572,14 +2544,12 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Host group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host group identifier"
         },
         {
           "name": "HostId",
           "type": "String[]",
-          "description": "Host identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconHostGroupAction"
@@ -2598,8 +2568,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Host group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconHostGroup"
@@ -2642,8 +2611,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Host group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconHostGroup"
@@ -2662,8 +2630,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Host group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconHostGroup"
@@ -2682,8 +2649,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Host identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host identifier"
         },
         {
           "name": "State",
@@ -3343,8 +3309,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Artifact identifier",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Artifact identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconArtifact"
@@ -3363,8 +3328,7 @@
         {
           "name": "ExtractId",
           "type": "String",
-          "description": "Extracted string identifier",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Extracted string identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconMemoryDump"
@@ -3383,8 +3347,7 @@
         {
           "name": "HexId",
           "type": "String",
-          "description": "Hex dump identifier",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Hex dump identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconMemoryDump"
@@ -3403,8 +3366,7 @@
         {
           "name": "BinaryId",
           "type": "String",
-          "description": "Binary content dump identifier",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Binary content dump identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconMemoryDump"
@@ -3423,8 +3385,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Report identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[a-fA-F0-9]{32}$"
+          "description": "Report identifier"
         },
         {
           "name": "Summary",
@@ -3448,8 +3409,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Report identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[a-fA-F0-9]{32}$"
+          "description": "Report identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconReport"
@@ -3487,8 +3447,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Submission identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[a-fA-F0-9]{32}$"
+          "description": "Submission identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSubmission"
@@ -3680,8 +3639,7 @@
         {
           "name": "Cid",
           "type": "String",
-          "description": "Customer identifier",
-          "pattern": "^[a-fA-F0-9]{32}(-\\w{2})?$"
+          "description": "Customer identifier"
         },
         {
           "name": "Id",
@@ -3724,8 +3682,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "FileVantage action identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage action identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconFileVantageAction"
@@ -3782,8 +3739,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "FileVantage change identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage change identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconFileVantageChange"
@@ -3803,14 +3759,12 @@
           {
             "name": "PolicyId",
             "type": "String",
-            "description": "FileVantage policy identifier",
-            "pattern": "^[a-fA-F0-9]{32}$"
+            "description": "FileVantage policy identifier"
           },
           {
             "name": "Id",
             "type": "String[]",
-            "description": "Host group identifier",
-            "pattern": "^[a-fA-F0-9]{32}$"
+            "description": "Host group identifier"
           }
         ],
         "link": "https://github.com/crowdstrike/psfalcon/wiki/Add-FalconFileVantageHostGroup"
@@ -3823,14 +3777,12 @@
           {
             "name": "PolicyId",
             "type": "String",
-            "description": "FileVantage policy identifier",
-            "pattern": "^[a-fA-F0-9]{32}$"
+            "description": "FileVantage policy identifier"
           },
           {
             "name": "Id",
             "type": "String[]",
-            "description": "Host group identifier",
-            "pattern": "^[a-fA-F0-9]{32}$"
+            "description": "Host group identifier"
           }
         ],
         "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconFileVantageHostGroup"
@@ -3855,8 +3807,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifiers in desired precedence order",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifiers in desired precedence order"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconFileVantagePrecedence"
@@ -3876,14 +3827,12 @@
           {
             "name": "PolicyId",
             "type": "String",
-            "description": "FileVantage policy identifier",
-            "pattern": "^[a-fA-F0-9]{32}$"
+            "description": "FileVantage policy identifier"
           },
           {
             "name": "Id",
             "type": "String[]",
-            "description": "FileVantage rule group identifier",
-            "pattern": "^[a-fA-F0-9]{32}$"
+            "description": "FileVantage rule group identifier"
           }
         ],
         "link": "https://github.com/crowdstrike/psfalcon/wiki/Add-FalconFileVantageRuleGroup"
@@ -3896,14 +3845,12 @@
           {
             "name": "PolicyId",
             "type": "String",
-            "description": "FileVantage policy identifier, used when unassigning rule groups from a policy",
-            "pattern": "^[a-fA-F0-9]{32}$"
+            "description": "FileVantage policy identifier, used when unassigning rule groups from a policy"
           },
           {
             "name": "Id",
             "type": "String[]",
-            "description": "FileVantage rule group identifier",
-            "pattern": "^[a-fA-F0-9]{32}$"
+            "description": "FileVantage rule group identifier"
           }
         ],
         "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconFileVantageRuleGroup"
@@ -3916,14 +3863,12 @@
           {
             "name": "PolicyId",
             "type": "String",
-            "description": "FileVantage policy identifier",
-            "pattern": "^[a-fA-F0-9]{32}$"
+            "description": "FileVantage policy identifier"
           },
           {
             "name": "Id",
             "type": "String[]",
-            "description": "FileVantage rule group identifiers in precedence order",
-            "pattern": "^[a-fA-F0-9]{32}$"
+            "description": "FileVantage rule group identifiers in precedence order"
           }
         ],
         "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconFileVantageRuleGroupPrecedence"
@@ -3943,8 +3888,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "FileVantage policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconFileVantagePolicy"
@@ -3982,8 +3926,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "FileVantage policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconFileVantagePolicy"
@@ -4002,8 +3945,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "FileVantage policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconFileVantagePolicy"
@@ -4022,14 +3964,12 @@
         {
           "name": "PolicyId",
           "type": "String",
-          "description": "FileVantage policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage policy identifier"
         },
         {
           "name": "Id",
           "type": "String[]",
-          "description": "FileVantage scheduled exclusion identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage scheduled exclusion identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconFileVantageExclusion"
@@ -4058,8 +3998,7 @@
         {
           "name": "PolicyId",
           "type": "String",
-          "description": "FileVantage policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconFileVantageExclusion"
@@ -4078,14 +4017,12 @@
         {
           "name": "PolicyId",
           "type": "String",
-          "description": "FileVantage policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage policy identifier"
         },
         {
           "name": "Id",
           "type": "String[]",
-          "description": "FileVantage scheduled exclusion identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage scheduled exclusion identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconFileVantageExclusion"
@@ -4104,14 +4041,12 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "FileVantage scheduled exclusion identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage scheduled exclusion identifier"
         },
         {
           "name": "PolicyId",
           "type": "String",
-          "description": "FileVantage policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage policy identifier"
         },
         {
           "name": "ScheduleStart",
@@ -4135,14 +4070,12 @@
         {
           "name": "RuleGroupId",
           "type": "String",
-          "description": "FileVantage rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage rule group identifier"
         },
         {
           "name": "Id",
           "type": "String[]",
-          "description": "FileVantage rule identifiers in precedence order",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage rule identifiers in precedence order"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconFileVantageRulePrecedence"
@@ -4161,14 +4094,12 @@
         {
           "name": "RuleGroupId",
           "type": "String",
-          "description": "FileVantage rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage rule group identifier"
         },
         {
           "name": "Id",
           "type": "String[]",
-          "description": "FileVantage rule identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage rule identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconFileVantageRule"
@@ -4197,8 +4128,7 @@
         {
           "name": "RuleGroupId",
           "type": "String",
-          "description": "FileVantage rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconFileVantageRule"
@@ -4217,14 +4147,12 @@
         {
           "name": "RuleGroupId",
           "type": "String",
-          "description": "FileVantage rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage rule group identifier"
         },
         {
           "name": "Id",
           "type": "String[]",
-          "description": "FileVantage rule identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage rule identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconFileVantageRule"
@@ -4243,8 +4171,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Rule identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Rule identifier"
         },
         {
           "name": "Precedence",
@@ -4254,8 +4181,7 @@
         {
           "name": "RuleGroupId",
           "type": "String",
-          "description": "FileVantage rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconFileVantageRule"
@@ -4274,8 +4200,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "FileVantage rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconFileVantageRuleGroup"
@@ -4318,8 +4243,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "FileVantage rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconFileVantageRuleGroup"
@@ -4338,8 +4262,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "FileVantage rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconFileVantageRuleGroup"
@@ -4428,8 +4351,7 @@
         {
           "name": "PolicyId",
           "type": "String",
-          "description": "FileVantage policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "FileVantage policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconFileVantageExclusion"
@@ -4529,8 +4451,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Location identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Location identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconFirewallLocation"
@@ -4562,8 +4483,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Location identifiers in desired precedence order",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Location identifiers in desired precedence order"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconFirewallLocationPrecedence"
@@ -4613,8 +4533,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Location identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Location identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconFirewallLocation"
@@ -4633,8 +4552,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Location identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Location identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconFirewallLocation"
@@ -4672,8 +4590,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconFirewallSetting"
@@ -4698,8 +4615,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconFirewallSetting"
@@ -4718,8 +4634,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconFirewallGroup"
@@ -4762,8 +4677,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconFirewallGroup"
@@ -4787,8 +4701,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconFirewallGroup"
@@ -4841,8 +4754,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Rule group identifier"
         },
         {
           "name": "Validate",
@@ -4961,8 +4873,7 @@
         {
           "name": "PolicyId",
           "type": "String",
-          "description": "Return rules in precedence order for a specific policy",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Return rules in precedence order for a specific policy"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconFirewallRule"
@@ -5129,8 +5040,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "<#\r\n.SYNOPSIS\r\nSearch for Falcon Identity hosts\r\n.DESCRIPTION\r\nRequires 'Identity Protection Entities: Read'.",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "<#\r\n.SYNOPSIS\r\nSearch for Falcon Identity hosts\r\n.DESCRIPTION\r\nRequires 'Identity Protection Entities: Read'."
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIdentityHost"
@@ -5181,8 +5091,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Behavior identifier",
-          "pattern": "^ind:[a-fA-F0-9]{32}:(\\d|\\-)+$"
+          "description": "Behavior identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconBehavior"
@@ -5206,8 +5115,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Incident identifier",
-          "pattern": "^inc:[a-fA-F0-9]{32}:[a-fA-F0-9]{32}$"
+          "description": "Incident identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconIncidentAction"
@@ -5226,8 +5134,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Incident identifier",
-          "pattern": "^inc:[a-fA-F0-9]{32}:[a-fA-F0-9]{32}$"
+          "description": "Incident identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIncident"
@@ -5312,8 +5219,7 @@
         {
           "name": "HostId",
           "type": "String",
-          "description": "Host identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIocProcess"
@@ -5332,8 +5238,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Installation token audit event identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Installation token audit event identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconInstallTokenEvent"
@@ -5378,8 +5283,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Installation token identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Installation token identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconInstallToken"
@@ -5403,8 +5307,7 @@
         {
           "name": "ExpiresTimestamp",
           "type": "String",
-          "description": "Installation token expiration time (RFC3339), or 'null'",
-          "pattern": "^(\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z|null)$"
+          "description": "Installation token expiration time (RFC3339), or 'null'"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconInstallToken"
@@ -5423,8 +5326,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Installation token identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Installation token identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconInstallToken"
@@ -5443,8 +5345,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Installation token identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Installation token identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconInstallToken"
@@ -5651,8 +5552,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Report identifier",
-          "pattern": "^\\d{2,}$"
+          "description": "Report identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconIntel"
@@ -5690,8 +5590,7 @@
         {
           "name": "Path",
           "type": "String",
-          "description": "Destination path",
-          "pattern": "\\.(gz|gzip|zip)$"
+          "description": "Destination path"
         },
         {
           "name": "Id",
@@ -5720,8 +5619,7 @@
         {
           "name": "Path",
           "type": "String",
-          "description": "Destination path",
-          "pattern": "\\.(gz|gzip|zip)$"
+          "description": "Destination path"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconRule"
@@ -5740,8 +5638,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Ruleset identifier",
-          "pattern": "^\\d{4,}$"
+          "description": "Ruleset identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconRule"
@@ -5944,8 +5841,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIoaGroup"
@@ -5988,8 +5884,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconIoaGroup"
@@ -6008,8 +5903,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconIoaGroup"
@@ -6028,8 +5922,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Type identifier",
-          "pattern": "^\\d{1,2}$"
+          "description": "Type identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIoaType"
@@ -6048,8 +5941,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Rule identifier",
-          "pattern": "^\\d+$"
+          "description": "Rule identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIoaRule"
@@ -6099,8 +5991,7 @@
         {
           "name": "RulegroupId",
           "type": "String",
-          "description": "Rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconIoaRule"
@@ -6119,14 +6010,12 @@
         {
           "name": "RuleGroupId",
           "type": "String",
-          "description": "Rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Rule group identifier"
         },
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Rule identifier",
-          "pattern": "^\\d+$"
+          "description": "Rule identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconIoaRule"
@@ -6161,8 +6050,7 @@
         {
           "name": "RulegroupId",
           "type": "String",
-          "description": "Rule group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Rule group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconIoaRule"
@@ -6363,8 +6251,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Indicator identifier",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Indicator identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIoc"
@@ -6430,8 +6317,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Indicator identifier",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Indicator identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconIoc"
@@ -6545,8 +6431,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "AWS account identifier",
-          "pattern": "^\\d{12}$"
+          "description": "AWS account identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconContainerAwsAccount"
@@ -6565,8 +6450,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "AWS account identifier",
-          "pattern": "^\\d{12}$"
+          "description": "AWS account identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconContainerAwsAccount"
@@ -6585,8 +6469,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "AWS account identifier",
-          "pattern": "^\\d{12}$"
+          "description": "AWS account identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconContainerAwsAccount"
@@ -6631,8 +6514,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Azure subscription identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Azure subscription identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconContainerAzureAccount"
@@ -6765,14 +6647,12 @@
         {
           "name": "ClientId",
           "type": "String",
-          "description": "Azure client identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Azure client identifier"
         },
         {
           "name": "Id",
           "type": "String",
-          "description": "Azure tenant identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Azure tenant identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconContainerAzureAccount"
@@ -6804,8 +6684,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Azure tenant identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Azure tenant identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerAzureScript"
@@ -6982,8 +6861,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Sha256 hash value or MalQuery sample archive identifier",
-          "pattern": "^([A-Fa-f0-9]{64}|\\w{8}-\\w{4}-\\w{4}-\\w{4}-\\w{12})$"
+          "description": "Sha256 hash value or MalQuery sample archive identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconMalQuerySample"
@@ -7002,8 +6880,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Sha256 hash value",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Sha256 hash value"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconMalQuerySample"
@@ -7022,8 +6899,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Request identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Request identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconMalQuery"
@@ -7048,8 +6924,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Sha256 hash value",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Sha256 hash value"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Group-FalconMalQuerySample"
@@ -7146,8 +7021,7 @@
         {
           "name": "UserId",
           "type": "String",
-          "description": "User identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "User identifier"
         },
         {
           "name": "Id",
@@ -7195,14 +7069,12 @@
         {
           "name": "Path",
           "type": "String",
-          "description": "Path to local file",
-          "pattern": "\\.(bmp|csv|doc(x?)|gif|jp(e?)g|pdf|png|ppt(x?)|txt|xls(x?))$"
+          "description": "Path to local file"
         },
         {
           "name": "UserId",
           "type": "String",
-          "description": "User identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "User identifier"
         },
         {
           "name": "Id",
@@ -7247,8 +7119,7 @@
         {
           "name": "UserId",
           "type": "String",
-          "description": "User identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "User identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconCompleteCase"
@@ -7318,8 +7189,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Member CID identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Member CID identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconMemberCid"
@@ -7350,14 +7220,12 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "CID group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "CID group identifier"
         },
         {
           "name": "Cid",
           "type": "String[]",
-          "description": "Customer identifier",
-          "pattern": "^[a-fA-F0-9]{32}(-\\w{2})?$"
+          "description": "Customer identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Add-FalconCidGroupMember"
@@ -7382,8 +7250,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "CID group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "CID group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCidGroupMember"
@@ -7402,14 +7269,12 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "CID group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "CID group identifier"
         },
         {
           "name": "Cid",
           "type": "String[]",
-          "description": "Customer identifier",
-          "pattern": "^[a-fA-F0-9]{32}(-\\w{2})?$"
+          "description": "Customer identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconCidGroupMember"
@@ -7458,8 +7323,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "CID group",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "CID group"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconCidGroup"
@@ -7478,8 +7342,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "CID group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "CID group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconCidGroup"
@@ -7498,8 +7361,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "CID group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "CID group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCidGroup"
@@ -7518,8 +7380,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Combined group identifier [<cid_group_id>:<user_group_id>]",
-          "pattern": "^[a-fA-F0-9]{32}:[a-fA-F0-9]{32}$"
+          "description": "Combined group identifier [<cid_group_id>:<user_group_id>]"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconGroupRole"
@@ -7538,14 +7399,12 @@
         {
           "name": "CidGroupId",
           "type": "String",
-          "description": "CID group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "CID group identifier"
         },
         {
           "name": "UserGroupId",
           "type": "String",
-          "description": "User Group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "User Group identifier"
         },
         {
           "name": "RoleId",
@@ -7569,14 +7428,12 @@
         {
           "name": "CidGroupId",
           "type": "String",
-          "description": "CID group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "CID group identifier"
         },
         {
           "name": "UserGroupId",
           "type": "String",
-          "description": "User group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "User group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconGroupRole"
@@ -7601,14 +7458,12 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "User group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "User group identifier"
         },
         {
           "name": "UserId",
           "type": "String[]",
-          "description": "User identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "User identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Add-FalconUserGroupMember"
@@ -7627,14 +7482,12 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "User group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "User group identifier"
         },
         {
           "name": "UserId",
           "type": "String[]",
-          "description": "User identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "User identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconUserGroupMember"
@@ -7653,8 +7506,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "User group identifier, to find group members",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "User group identifier, to find group members"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconUserGroupMember"
@@ -7703,8 +7555,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "User group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "User group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconUserGroup"
@@ -7723,8 +7574,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "User group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "User group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconUserGroup"
@@ -7743,8 +7593,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "User group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "User group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconUserGroup"
@@ -7776,8 +7625,7 @@
         {
           "name": "Cid",
           "type": "String",
-          "description": "Customer identifier",
-          "pattern": "^[a-fA-F0-9]{32}(-\\w{2})?$"
+          "description": "Customer identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCidGroupMember"
@@ -7822,8 +7670,7 @@
         {
           "name": "UserId",
           "type": "String",
-          "description": "A user identifier, to find group membership",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "A user identifier, to find group membership"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconUserGroupMember"
@@ -7899,8 +7746,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Malicious file identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Malicious file identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconScanFile"
@@ -7919,8 +7765,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "On-demand scan identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "On-demand scan identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Stop-FalconScan"
@@ -8003,8 +7848,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Scan result identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Scan result identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconScan"
@@ -8023,8 +7867,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Scheduled scan identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Scheduled scan identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconScheduledScan"
@@ -8043,8 +7886,7 @@
         {
           "name": "StartTime",
           "type": "String",
-          "description": "Start time (yyyy-MM-ddThh:mm)",
-          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}$"
+          "description": "Start time (yyyy-MM-ddThh:mm)"
         },
         {
           "name": "Repeat",
@@ -8079,8 +7921,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Host group identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host group identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconScheduledScan"
@@ -8099,8 +7940,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Scheduled scan identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Scheduled scan identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconScheduledScan"
@@ -8411,8 +8251,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Host identifier",
-          "pattern": "^([a-fA-F0-9]{32}|MAINTENANCE)$"
+          "description": "Host identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconUninstallToken"
@@ -8544,8 +8383,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconDeviceControlPolicyAction"
@@ -8569,8 +8407,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifiers in desired precedence order",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifiers in desired precedence order"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconDeviceControlPrecedence"
@@ -8589,8 +8426,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDeviceControlPolicy"
@@ -8633,8 +8469,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDeviceControlPolicy"
@@ -8653,8 +8488,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDeviceControlPolicy"
@@ -8678,8 +8512,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconFirewallPolicyAction"
@@ -8703,8 +8536,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifiers in desired precedence order",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifiers in desired precedence order"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconFirewallPrecedence"
@@ -8723,8 +8555,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconFirewallPolicy"
@@ -8767,8 +8598,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconFirewallPolicy"
@@ -8787,8 +8617,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconFirewallPolicy"
@@ -8807,8 +8636,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Exclusion identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Exclusion identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIoaExclusion"
@@ -8832,8 +8660,7 @@
         {
           "name": "PatternId",
           "type": "String",
-          "description": "Indicator of Attack pattern identifier",
-          "pattern": "^\\d+$"
+          "description": "Indicator of Attack pattern identifier"
         },
         {
           "name": "PatternName",
@@ -8867,8 +8694,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Exclusion identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Exclusion identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconIoaExclusion"
@@ -8887,8 +8713,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Exclusion identifier",
-          "pattern": "^([a-fA-F0-9]{32}|all)$"
+          "description": "Exclusion identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconIoaExclusion"
@@ -8907,8 +8732,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Exclusion identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Exclusion identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconMlExclusion"
@@ -8956,8 +8780,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Exclusion identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Exclusion identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconMlExclusion"
@@ -8976,8 +8799,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Exclusion identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Exclusion identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconMlExclusion"
@@ -9001,8 +8823,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconPreventionPolicyAction"
@@ -9026,8 +8847,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifiers in desired precedence order",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifiers in desired precedence order"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconPreventionPrecedence"
@@ -9046,8 +8866,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconPreventionPolicy"
@@ -9090,8 +8909,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconPreventionPolicy"
@@ -9110,8 +8928,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconPreventionPolicy"
@@ -9135,8 +8952,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconResponsePolicyAction"
@@ -9160,8 +8976,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifiers in desired precedence order",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifiers in desired precedence order"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconResponsePrecedence"
@@ -9180,8 +8995,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconResponsePolicy"
@@ -9224,8 +9038,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconResponsePolicy"
@@ -9244,8 +9057,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconResponsePolicy"
@@ -9269,8 +9081,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconSensorUpdatePolicyAction"
@@ -9294,8 +9105,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifiers in desired precedence order",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifiers in desired precedence order"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconSensorUpdatePrecedence"
@@ -9326,8 +9136,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconSensorUpdatePolicy"
@@ -9352,8 +9161,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSensorUpdatePolicy"
@@ -9396,8 +9204,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Policy identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Policy identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconSensorUpdatePolicy"
@@ -9416,8 +9223,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Exclusion identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Exclusion identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSvExclusion"
@@ -9479,8 +9285,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Exclusion identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Exclusion identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconSvExclusion"
@@ -9687,8 +9492,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Process identifier",
-          "pattern": "^pid:[a-fA-F0-9]{32}:\\d+$"
+          "description": "Process identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIocProcess"
@@ -9732,8 +9536,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Quarantined file identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[A-Fa-f0-9]{64}$"
+          "description": "Quarantined file identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconQuarantine"
@@ -9757,8 +9560,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Quarantined file identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[A-Fa-f0-9]{64}$"
+          "description": "Quarantined file identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconQuarantineAction"
@@ -9844,8 +9646,7 @@
         {
           "name": "BatchId",
           "type": "String",
-          "description": "Batch session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Batch session identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconResponderCommand"
@@ -9869,8 +9670,7 @@
         {
           "name": "BatchId",
           "type": "String",
-          "description": "Batch session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Batch session identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconAdminCommand"
@@ -9894,8 +9694,7 @@
         {
           "name": "BatchId",
           "type": "String",
-          "description": "Batch session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Batch session identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconCommand"
@@ -9914,8 +9713,7 @@
         {
           "name": "BatchGetCmdReqId",
           "type": "String",
-          "description": "Batch 'get' command identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Batch 'get' command identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Confirm-FalconGetFile"
@@ -9939,8 +9737,7 @@
         {
           "name": "BatchId",
           "type": "String",
-          "description": "Batch session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Batch session identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconBatchGet"
@@ -9959,8 +9756,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Host identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Start-FalconSession"
@@ -9979,8 +9775,7 @@
         {
           "name": "BatchId",
           "type": "String",
-          "description": "Batch session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Batch session identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Update-FalconSession"
@@ -9999,8 +9794,7 @@
         {
           "name": "CloudRequestId",
           "type": "String",
-          "description": "Command request identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Command request identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Confirm-FalconResponderCommand"
@@ -10024,8 +9818,7 @@
         {
           "name": "SessionId",
           "type": "String",
-          "description": "Session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Session identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconResponderCommand"
@@ -10044,8 +9837,7 @@
         {
           "name": "CloudRequestId",
           "type": "String",
-          "description": "Command request identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Command request identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Confirm-FalconAdminCommand"
@@ -10069,8 +9861,7 @@
         {
           "name": "SessionId",
           "type": "String",
-          "description": "Session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Session identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconAdminCommand"
@@ -10089,8 +9880,7 @@
         {
           "name": "CloudRequestId",
           "type": "String",
-          "description": "Command request identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Command request identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Confirm-FalconCommand"
@@ -10114,8 +9904,7 @@
         {
           "name": "SessionId",
           "type": "String",
-          "description": "Session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Session identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconCommand"
@@ -10134,14 +9923,12 @@
         {
           "name": "Sha256",
           "type": "String",
-          "description": "Sha256 hash value",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Sha256 hash value"
         },
         {
           "name": "SessionId",
           "type": "String",
-          "description": "Session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Session identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconGetFile"
@@ -10191,8 +9978,7 @@
         {
           "name": "SessionId",
           "type": "String",
-          "description": "Session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Session identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Confirm-FalconGetFile"
@@ -10211,14 +9997,12 @@
         {
           "name": "SessionId",
           "type": "String",
-          "description": "Session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Session identifier"
         },
         {
           "name": "Id",
           "type": "String",
-          "description": "Real-time Response 'get' file identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Real-time Response 'get' file identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconGetFile"
@@ -10262,8 +10046,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Real-time Response 'put' file identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[a-fA-F0-9]{32}$"
+          "description": "Real-time Response 'put' file identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconPutFile"
@@ -10282,8 +10065,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "'Put' file identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[a-fA-F0-9]{32}$"
+          "description": "'Put' file identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconPutFile"
@@ -10310,8 +10092,7 @@
           {
             "name": "Id",
             "type": "String[]",
-            "description": "Session identifier",
-            "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+            "description": "Session identifier"
           },
           {
             "name": "Queue",
@@ -10336,14 +10117,12 @@
         {
           "name": "SessionId",
           "type": "String",
-          "description": "Session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Session identifier"
         },
         {
           "name": "CloudRequestId",
           "type": "String",
-          "description": "Cloud request identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Cloud request identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconCommand"
@@ -10362,8 +10141,7 @@
         {
           "name": "HostId",
           "type": "String",
-          "description": "Host identifier, for a single-host session",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host identifier, for a single-host session"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Update-FalconSession"
@@ -10417,8 +10195,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Script identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[a-fA-F0-9]{32}$"
+          "description": "Script identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconScript"
@@ -10442,8 +10219,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Script identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[a-fA-F0-9]{32}$"
+          "description": "Script identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconScript"
@@ -10462,8 +10238,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Script identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[a-fA-F0-9]{32}$"
+          "description": "Script identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconScript"
@@ -10482,8 +10257,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Session identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSession"
@@ -10502,8 +10276,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Host identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Start-FalconSession"
@@ -10522,8 +10295,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Session identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Session identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconSession"
@@ -10630,8 +10402,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Action identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Action identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconReconAction"
@@ -10650,8 +10421,7 @@
         {
           "name": "RuleId",
           "type": "String",
-          "description": "Monitoring rule identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Monitoring rule identifier"
         },
         {
           "name": "Type",
@@ -10685,8 +10455,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Action identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Action identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconReconAction"
@@ -10730,8 +10499,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Action identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Action identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconReconAction"
@@ -10851,8 +10619,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Notification identifier",
-          "pattern": "^\\w{76}$"
+          "description": "Notification identifier"
         },
         {
           "name": "Combined",
@@ -10876,8 +10643,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Notification identifier",
-          "pattern": "^\\w{76}$"
+          "description": "Notification identifier"
         },
         {
           "name": "Intel",
@@ -10901,8 +10667,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Exposed data record identifier",
-          "pattern": "^\\w{76}$"
+          "description": "Exposed data record identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconReconRecord"
@@ -10921,8 +10686,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Notification identifier",
-          "pattern": "^\\w{76}$"
+          "description": "Notification identifier"
         },
         {
           "name": "Translate",
@@ -10946,8 +10710,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Notification identifier",
-          "pattern": "^\\w{76}$"
+          "description": "Notification identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconReconNotification"
@@ -10966,8 +10729,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Notification identifier",
-          "pattern": "^\\w{76}$"
+          "description": "Notification identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconReconNotification"
@@ -10986,8 +10748,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "pSendStatus",
-          "pattern": "^\\w{76}$"
+          "description": "pSendStatus"
         },
         {
           "name": "Status",
@@ -10997,8 +10758,7 @@
         {
           "name": "AssignedToUuid",
           "type": "String",
-          "description": "User identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "User identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconReconNotification"
@@ -11017,8 +10777,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Monitoring rule identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Monitoring rule identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconReconRule"
@@ -11076,8 +10835,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Monitoring rule identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Monitoring rule identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconReconRule"
@@ -11096,8 +10854,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Monitoring rule identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Monitoring rule identifier"
         },
         {
           "name": "Name",
@@ -11188,8 +10945,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Report identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Report identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconScheduledReport"
@@ -11208,8 +10964,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Report identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Report identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Redo-FalconScheduledReport"
@@ -11228,8 +10983,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Scheduled report or scheduled search identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Scheduled report or scheduled search identifier"
         },
         {
           "name": "Execution",
@@ -11253,8 +11007,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Report identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Report identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconScheduledReport"
@@ -11273,8 +11026,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Scheduled report or scheduled search identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Scheduled report or scheduled search identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconScheduledReport"
@@ -11348,8 +11100,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Sha256 hash value",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Sha256 hash value"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconSample"
@@ -11387,8 +11138,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Sha256 hash value",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Sha256 hash value"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconSample"
@@ -11407,8 +11157,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Sha256 hash value",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Sha256 hash value"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSample"
@@ -11433,8 +11182,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "QuickScan identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[a-fA-F0-9]{32}$"
+          "description": "QuickScan identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconQuickScan"
@@ -11453,8 +11201,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Sha256 hash value",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Sha256 hash value"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconQuickScan"
@@ -11520,8 +11267,7 @@
         {
           "name": "AppId",
           "type": "String",
-          "description": "Connection label",
-          "pattern": "^\\w{1,32}$"
+          "description": "Connection label"
         },
         {
           "name": "Partition",
@@ -11575,8 +11321,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Sha256 hash value",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Sha256 hash value"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconInstaller"
@@ -11601,8 +11346,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Sha256 hash value",
-          "pattern": "^[A-Fa-f0-9]{64}$"
+          "description": "Sha256 hash value"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconInstaller"
@@ -11946,8 +11690,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Vulnerability identifier",
-          "pattern": "^[a-fA-F0-9]{32}_[a-fA-F0-9]{32}$"
+          "description": "Vulnerability identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconVulnerability"
@@ -12120,8 +11863,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Tailored intelligence event identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Tailored intelligence event identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconTailoredEvent"
@@ -12153,8 +11895,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Tailored intelligence rule identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "Tailored intelligence rule identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconTailoredRule"
@@ -12186,8 +11927,7 @@
         {
           "name": "UserId",
           "type": "String",
-          "description": "User identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "User identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconRole"
@@ -12230,8 +11970,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "User identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "User identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconUserAction"
@@ -12251,14 +11990,12 @@
           {
             "name": "UserId",
             "type": "String",
-            "description": "User identifier",
-            "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+            "description": "User identifier"
           },
           {
             "name": "Cid",
             "type": "String",
-            "description": "Customer identifier",
-            "pattern": "^[a-fA-F0-9]{32}(-\\w{2})?$"
+            "description": "Customer identifier"
           },
           {
             "name": "Id",
@@ -12276,14 +12013,12 @@
           {
             "name": "UserId",
             "type": "String",
-            "description": "User identifier",
-            "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+            "description": "User identifier"
           },
           {
             "name": "Cid",
             "type": "String",
-            "description": "Customer identifier",
-            "pattern": "^[a-fA-F0-9]{32}(-\\w{2})?$"
+            "description": "Customer identifier"
           },
           {
             "name": "Id",
@@ -12308,8 +12043,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "User identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "User identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconUser"
@@ -12347,8 +12081,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "User identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "User identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconUser"
@@ -12367,8 +12100,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "User identifier",
-          "pattern": "^[a-fA-F0-9]{8}-([a-fA-F0-9]{4}-){3}[a-fA-F0-9]{12}$"
+          "description": "User identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconUser"
@@ -12543,8 +12275,7 @@
         {
           "name": "Id",
           "type": "String",
-          "description": "Workflow identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Workflow identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Export-FalconWorkflow"
@@ -12563,8 +12294,7 @@
         {
           "name": "Path",
           "type": "String",
-          "description": "Path to Falcon Fusion workflow YAML",
-          "pattern": "\\.(yaml|yml)$"
+          "description": "Path to Falcon Fusion workflow YAML"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Import-FalconWorkflow"
@@ -12600,8 +12330,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Workflow identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Workflow identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconWorkflow"
@@ -12620,8 +12349,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Workflow identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Workflow identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Redo-FalconWorkflow"
@@ -12640,8 +12368,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Workflow execution identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Workflow execution identifier"
         },
         {
           "name": "Execution",
@@ -12665,8 +12392,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Human input identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Human input identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconWorkflowInput"
@@ -12715,8 +12441,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "Host identifier",
-          "pattern": "^[a-fA-F0-9]{32}$"
+          "description": "Host identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconZta"
