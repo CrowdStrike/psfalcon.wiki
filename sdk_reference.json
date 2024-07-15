@@ -1093,133 +1093,529 @@
     "collection": "container-compliance",
     "operationId": "extAggregateClusterAssessments",
     "path": "/container-compliance/aggregates/compliance-by-clusters/v2",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-compliance"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "compliance-by-clusters"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "container-compliance",
     "operationId": "extAggregateImageAssessments",
     "path": "/container-compliance/aggregates/compliance-by-images/v2",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-compliance"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "compliance-by-images"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "container-compliance",
     "operationId": "extAggregateRulesAssessments",
     "path": "/container-compliance/aggregates/compliance-by-rules/v2",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-compliance"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "compliance-by-rules"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "container-compliance",
     "operationId": "extAggregateFailedContainersByRulesPath",
     "path": "/container-compliance/aggregates/failed-containers-by-rules/v2",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-compliance"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "failed-containers-by-rules"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "container-compliance",
     "operationId": "extAggregateFailedContainersCountBySeverity",
     "path": "/container-compliance/aggregates/failed-containers-count-by-severity/v2",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-compliance"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "failed-containers-count-by-severity"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "container-compliance",
     "operationId": "extAggregateFailedImagesByRulesPath",
     "path": "/container-compliance/aggregates/failed-images-by-rules/v2",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-compliance"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "failed-images-by-rules"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "container-compliance",
     "operationId": "extAggregateFailedImagesCountBySeverity",
     "path": "/container-compliance/aggregates/failed-images-count-by-severity/v2",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-compliance"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "failed-images-count-by-severity"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "container-compliance",
     "operationId": "extAggregateFailedRulesByClusters",
     "path": "/container-compliance/aggregates/failed-rules-by-clusters/v2",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-compliance"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "failed-rules-by-clusters"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "container-compliance",
     "operationId": "extAggregateFailedRulesByImages",
     "path": "/container-compliance/aggregates/failed-rules-by-images/v2",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-compliance"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "failed-rules-by-images"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "container-compliance",
     "operationId": "extAggregateFailedRulesCountBySeverity",
     "path": "/container-compliance/aggregates/failed-rules-count-by-severity/v2",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-compliance"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "failed-rules-count-by-severity"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "container-compliance",
     "operationId": "extAggregateRulesByStatus",
     "path": "/container-compliance/aggregates/rules-by-status/v2",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-compliance"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "rules-by-status"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadClustersByDateRangeCount",
     "path": "/container-security/aggregates/clusters/count-by-date/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "clusters"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-date"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadClustersByKubernetesVersionCount",
     "path": "/container-security/aggregates/clusters/count-by-kubernetes-version/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "clusters"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-kubernetes-version"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadClustersByStatusCount",
     "path": "/container-security/aggregates/clusters/count-by-status/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "clusters"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-status"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadClusterCount",
     "path": "/container-security/aggregates/clusters/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "clusters"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadContainerAlertsCountBySeverity",
     "path": "/container-security/aggregates/container-alerts/count-by-severity/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-alerts"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-severity"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadContainerAlertsCount",
     "path": "/container-security/aggregates/container-alerts/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "container-alerts"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadContainersByDateRangeCount",
     "path": "/container-security/aggregates/containers/count-by-date/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "containers"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-date"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadContainerCountByRegistry",
     "path": "/container-security/aggregates/containers/count-by-registry/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "containers"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-registry"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "FindContainersCountAffectedByZeroDayVulnerabilities",
     "path": "/container-security/aggregates/containers/count-by-zero-day/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "containers"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-zero-day"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadVulnerableContainerImageCount",
     "path": "/container-security/aggregates/containers/count-vulnerable-images/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "containers"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-vulnerable-images"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadContainerCount",
     "path": "/container-security/aggregates/containers/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "containers"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
@@ -1231,73 +1627,289 @@
     "collection": "falcon-container",
     "operationId": "GroupContainersByManaged",
     "path": "/container-security/aggregates/containers/group-by-managed/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "containers"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "group-by-managed"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadContainerImageDetectionsCountByDate",
     "path": "/container-security/aggregates/containers/image-detections-count-by-date/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "containers"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "image-detections-count-by-date"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadContainerImagesByState",
     "path": "/container-security/aggregates/containers/images-by-state/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "containers"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "images-by-state"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadContainersSensorCoverage",
     "path": "/container-security/aggregates/containers/sensor-coverage/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "containers"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "sensor-coverage"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadContainerVulnerabilitiesBySeverityCount",
     "path": "/container-security/aggregates/containers/vulnerability-count-by-severity/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "containers"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "vulnerability-count-by-severity"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadDeploymentsByDateRangeCount",
     "path": "/container-security/aggregates/deployments/count-by-date/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "deployments"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-date"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadDeploymentCount",
     "path": "/container-security/aggregates/deployments/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "deployments"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadDetectionsCountBySeverity",
     "path": "/container-security/aggregates/detections/count-by-severity/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "detections"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-severity"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadDetectionsCountByType",
     "path": "/container-security/aggregates/detections/count-by-type/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "detections"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-type"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadDetectionsCount",
     "path": "/container-security/aggregates/detections/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "detections"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "GetDriftIndicatorsValuesByDate",
     "path": "/container-security/aggregates/drift-indicators/count-by-date/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "drift-indicators"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-date"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadDriftIndicatorsCount",
     "path": "/container-security/aggregates/drift-indicators/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "drift-indicators"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
@@ -1333,145 +1945,577 @@
     "collection": "falcon-container",
     "operationId": "AggregateImageAssessmentHistory",
     "path": "/container-security/aggregates/images/assessment-history/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "images"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "assessment-history"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadDistinctContainerImageCount",
     "path": "/container-security/aggregates/images/count-by-distinct/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "images"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-distinct"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "AggregateImageCountByBaseOS",
     "path": "/container-security/aggregates/images/count-by-os-distribution/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "images"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-os-distribution"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "AggregateImageCountByState",
     "path": "/container-security/aggregates/images/count-by-state/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "images"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-state"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "AggregateImageCount",
     "path": "/container-security/aggregates/images/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "images"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadContainerImagesByMostUsed",
     "path": "/container-security/aggregates/images/most-used/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "images"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "most-used"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadKubernetesIomByDateRange",
     "path": "/container-security/aggregates/kubernetes-ioms/count-by-date/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "kubernetes-ioms"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-date"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadKubernetesIomCount",
     "path": "/container-security/aggregates/kubernetes-ioms/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "kubernetes-ioms"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadNamespacesByDateRangeCount",
     "path": "/container-security/aggregates/namespaces/count-by-date/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "namespaces"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-date"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadNamespaceCount",
     "path": "/container-security/aggregates/namespaces/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "namespaces"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadNodesByCloudCount",
     "path": "/container-security/aggregates/nodes/count-by-cloud/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "nodes"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-cloud"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadNodesByContainerEngineVersionCount",
     "path": "/container-security/aggregates/nodes/count-by-container-engine-version/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "nodes"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-container-engine-version"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadNodesByDateRangeCount",
     "path": "/container-security/aggregates/nodes/count-by-date/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "nodes"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-date"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadNodeCount",
     "path": "/container-security/aggregates/nodes/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "nodes"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadPackagesCountByZeroDay",
     "path": "/container-security/aggregates/packages/count-by-zero-day/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "packages"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-zero-day"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadPodsByDateRangeCount",
     "path": "/container-security/aggregates/pods/count-by-date/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "pods"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-date"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadPodCount",
     "path": "/container-security/aggregates/pods/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "pods"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadUnidentifiedContainersByDateRangeCount",
     "path": "/container-security/aggregates/unidentified-containers/count-by-date/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "unidentified-containers"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-date"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadUnidentifiedContainersCount",
     "path": "/container-security/aggregates/unidentified-containers/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "unidentified-containers"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadVulnerabilityCountByActivelyExploited",
     "path": "/container-security/aggregates/vulnerabilities/count-by-actively-exploited/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "vulnerabilities"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-actively-exploited"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadVulnerabilityCountByCPSRating",
     "path": "/container-security/aggregates/vulnerabilities/count-by-cps-rating/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "vulnerabilities"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-cps-rating"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadVulnerabilityCountByCVSSScore",
     "path": "/container-security/aggregates/vulnerabilities/count-by-cvss-score/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "vulnerabilities"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-cvss-score"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadVulnerabilityCountBySeverity",
     "path": "/container-security/aggregates/vulnerabilities/count-by-severity/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "vulnerabilities"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count-by-severity"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadVulnerabilityCount",
     "path": "/container-security/aggregates/vulnerabilities/count/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "vulnerabilities"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
   },
   {
     "collection": "falcon-container",
