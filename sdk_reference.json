@@ -2534,13 +2534,27 @@
     "collection": "falcon-container",
     "operationId": "SearchAndReadContainerAlerts",
     "path": "/container-security/combined/container-alerts/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerAlert",
+      "synopsis": "Search for Falcon Container Security container alerts",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerAlert"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "ReadRunningContainerImages",
     "path": "/container-security/combined/container-images/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerImage",
+      "synopsis": "Search for Falcon Cloud Security container images",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerImage"
+    }
   },
   {
     "collection": "falcon-container",
@@ -2623,7 +2637,20 @@
     "collection": "falcon-container",
     "operationId": "CombinedImageDetail",
     "path": "/container-security/combined/images/detail/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerImage",
+      "synopsis": "Search for Falcon Cloud Security container images",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "WithConfig",
+          "type": "Boolean",
+          "description": "Include container image configuration detail"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerImage"
+    }
   },
   {
     "collection": "falcon-container",
