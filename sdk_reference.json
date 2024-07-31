@@ -236,139 +236,139 @@
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "PUT_/business_applications",
+    "operationId": "UpsertBusinessApplications",
     "path": "/aspm-api-gateway/api/v1/business_applications",
     "method": "put"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "GET_/executor_nodes",
+    "operationId": "GetExecutorNodes",
     "path": "/aspm-api-gateway/api/v1/executor_nodes",
     "method": "get"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "PUT_/executor_nodes",
+    "operationId": "UpdateExecutorNode",
     "path": "/aspm-api-gateway/api/v1/executor_nodes",
     "method": "put"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "POST_/executor_nodes",
+    "operationId": "CreateExecutorNode",
     "path": "/aspm-api-gateway/api/v1/executor_nodes",
     "method": "post"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "DELETE_/executor_nodes/{ID:[0_9]+}",
+    "operationId": "DeleteExecutorNode",
     "path": "/aspm-api-gateway/api/v1/executor_nodes/{ID}",
     "method": "delete"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "GET_/integration_tasks",
+    "operationId": "GetIntegrationTasks",
     "path": "/aspm-api-gateway/api/v1/integration_tasks",
     "method": "get"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "POST_/integration_tasks",
+    "operationId": "CreateIntegrationTask",
     "path": "/aspm-api-gateway/api/v1/integration_tasks",
     "method": "post"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "PUT_/integration_tasks/{ID:[0_9]+}",
+    "operationId": "UpdateIntegrationTask",
     "path": "/aspm-api-gateway/api/v1/integration_tasks/{ID}",
     "method": "put"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "DELETE_/integration_tasks/{ID:[0_9]+}",
+    "operationId": "DeleteIntegrationTask",
     "path": "/aspm-api-gateway/api/v1/integration_tasks/{ID}",
     "method": "delete"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "POST_/integration_tasks/{ID:[0_9]+}/run",
+    "operationId": "RunIntegrationTask",
     "path": "/aspm-api-gateway/api/v1/integration_tasks/{ID}/run",
     "method": "post"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "GET_/integration_types",
+    "operationId": "GetIntegrationTypes",
     "path": "/aspm-api-gateway/api/v1/integration_types",
     "method": "get"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "GET_/integrations",
+    "operationId": "GetIntegrations",
     "path": "/aspm-api-gateway/api/v1/integrations",
     "method": "get"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "POST_/integrations",
+    "operationId": "CreateIntegration",
     "path": "/aspm-api-gateway/api/v1/integrations",
     "method": "post"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "PUT_/integrations/{ID:[0_9]+}",
+    "operationId": "UpdateIntegration",
     "path": "/aspm-api-gateway/api/v1/integrations/{ID}",
     "method": "put"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "DELETE_/integrations/{ID:[0_9]+}",
+    "operationId": "DeleteIntegration",
     "path": "/aspm-api-gateway/api/v1/integrations/{ID}",
     "method": "delete"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "POST_/query",
+    "operationId": "ExecuteQuery",
     "path": "/aspm-api-gateway/api/v1/query",
     "method": "post"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "GET_/servicenow/deployments",
+    "operationId": "ServiceNowGetDeployments",
     "path": "/aspm-api-gateway/api/v1/servicenow/deployments",
     "method": "get"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "GET_/servicenow/services",
+    "operationId": "ServiceNowGetServices",
     "path": "/aspm-api-gateway/api/v1/servicenow/services",
     "method": "get"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "POST_/services/count",
+    "operationId": "GetServicesCount",
     "path": "/aspm-api-gateway/api/v1/services/count",
     "method": "post"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "GET_/services/violations/types",
+    "operationId": "GetServiceViolationTypes",
     "path": "/aspm-api-gateway/api/v1/services/violations/types",
     "method": "get"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "GET_/tags",
+    "operationId": "GetTags",
     "path": "/aspm-api-gateway/api/v1/tags",
     "method": "get"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "PUT_/tags",
+    "operationId": "UpsertTags",
     "path": "/aspm-api-gateway/api/v1/tags",
     "method": "put"
   },
   {
     "collection": "aspm-api-gateway",
-    "operationId": "POST_/tags",
+    "operationId": "DeleteTags",
     "path": "/aspm-api-gateway/api/v1/tags",
     "method": "post"
   },
@@ -2519,6 +2519,12 @@
   },
   {
     "collection": "falcon-container",
+    "operationId": "CombinedBaseImages",
+    "path": "/container-security/combined/base-images/v1",
+    "method": "get"
+  },
+  {
+    "collection": "falcon-container",
     "operationId": "ReadClusterCombined",
     "path": "/container-security/combined/clusters/v1",
     "method": "get",
@@ -2807,6 +2813,18 @@
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerVulnerability"
     }
+  },
+  {
+    "collection": "falcon-container",
+    "operationId": "CreateBaseImagesEntities",
+    "path": "/container-security/entities/base-images/v1",
+    "method": "post"
+  },
+  {
+    "collection": "falcon-container",
+    "operationId": "DeleteBaseImages",
+    "path": "/container-security/entities/base-images/v1",
+    "method": "delete"
   },
   {
     "collection": "falcon-container",
@@ -12639,7 +12657,7 @@
   },
   {
     "collection": "snapshots",
-    "operationId": "GetCredentialsMixin0Mixin60",
+    "operationId": "GetCredentialsMixin0Mixin61",
     "path": "/snapshots/entities/image-registry-credentials/v1",
     "method": "get"
   },
