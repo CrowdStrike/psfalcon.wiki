@@ -3311,6 +3311,43 @@
     "method": "patch"
   },
   {
+    "collection": "delivery-settings",
+    "operationId": "GetDeliverySettings",
+    "path": "/delivery-settings/entities/delivery-settings/v1",
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconChannelControl",
+      "synopsis": "List Falcon channel file update control settings",
+      "description": "Requires 'Channel File Control Settings: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconChannelControl"
+    }
+  },
+  {
+    "collection": "delivery-settings",
+    "operationId": "PostDeliverySettings",
+    "path": "/delivery-settings/entities/delivery-settings/v1",
+    "method": "post",
+    "psfalcon": {
+      "command": "Set-FalconChannelControl",
+      "synopsis": "Configure Falcon channel file update control settings",
+      "description": "Requires 'Channel File Control Settings: Write'.",
+      "required_parameters": [
+        {
+          "name": "Type",
+          "type": "String",
+          "description": "Channel file type"
+        },
+        {
+          "name": "Cadence",
+          "type": "String",
+          "description": "Channel file delivery cadence"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconChannelControl"
+    }
+  },
+  {
     "collection": "detects",
     "operationId": "GetAggregateDetects",
     "path": "/detects/aggregates/detects/GET/v1",
@@ -12657,7 +12694,7 @@
   },
   {
     "collection": "snapshots",
-    "operationId": "GetCredentialsMixin0Mixin61",
+    "operationId": "GetCredentialsMixin0Mixin60",
     "path": "/snapshots/entities/image-registry-credentials/v1",
     "method": "get"
   },
