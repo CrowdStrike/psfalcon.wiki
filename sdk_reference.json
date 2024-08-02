@@ -6047,25 +6047,133 @@
     "collection": "host-migration",
     "operationId": "HostMigrationsActionsV1",
     "path": "/host-migration/entities/host-migrations-actions/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Invoke-FalconMigrationAction",
+      "synopsis": "Perform actions on host migration jobs",
+      "description": "Requires 'Host Migration: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Host migration job identifier"
+        },
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Action to perform"
+        },
+        {
+          "name": "HostId",
+          "type": "String[]",
+          "description": "Host identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconMigrationAction"
+    }
   },
   {
     "collection": "host-migration",
     "operationId": "GetHostMigrationsV1",
     "path": "/host-migration/entities/host-migrations/GET/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Get-FalconMigrationHost",
+      "synopsis": "Search for hosts in a Falcon host migration job",
+      "description": "Requires 'Host Migration: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Host identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconMigrationHost"
+    }
   },
   {
     "collection": "host-migration",
     "operationId": "GetMigrationDestinationsV1",
     "path": "/host-migration/entities/migration-destinations/GET/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Get-FalconMigrationCid",
+      "synopsis": "Search for available Falcon host migration destination CIDs",
+      "description": "Requires 'Host Migration: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Host identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconMigrationCid"
+    }
   },
   {
     "collection": "host-migration",
     "operationId": "MigrationsActionsV1",
     "path": "/host-migration/entities/migrations-actions/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": [
+      {
+        "command": "Remove-FalconMigration",
+        "synopsis": "Remove Falcon host migration jobs",
+        "description": "Requires 'Host Migration: Write'.",
+        "required_parameters": [
+          {
+            "name": "Id",
+            "type": "String[]",
+            "description": "Host migration job identifier"
+          }
+        ],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconMigration"
+      },
+      {
+        "command": "Rename-FalconMigration",
+        "synopsis": "Rename a Falcon host migration job",
+        "description": "Requires 'Host Migration: Write'.",
+        "required_parameters": [
+          {
+            "name": "Name",
+            "type": "String",
+            "description": "Host migration job name"
+          },
+          {
+            "name": "Id",
+            "type": "String",
+            "description": "Host migration job identifier"
+          }
+        ],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/Rename-FalconMigration"
+      },
+      {
+        "command": "Start-FalconMigration",
+        "synopsis": "Start Falcon host migration jobs",
+        "description": "Requires 'Host Migration: Write'.",
+        "required_parameters": [
+          {
+            "name": "Id",
+            "type": "String[]",
+            "description": "Host migration job identifier"
+          }
+        ],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/Start-FalconMigration"
+      },
+      {
+        "command": "Stop-FalconMigration",
+        "synopsis": "Cancel Falcon host migration jobs that haven't started or stop started jobs",
+        "description": "Requires 'Host Migration: Write'.",
+        "required_parameters": [
+          {
+            "name": "Id",
+            "type": "String[]",
+            "description": "Host migration job identifier"
+          }
+        ],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/Stop-FalconMigration"
+      }
+    ]
   },
   {
     "collection": "host-migration",
@@ -6090,13 +6198,39 @@
     "collection": "host-migration",
     "operationId": "CreateMigrationV1",
     "path": "/host-migration/entities/migrations/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconMigration",
+      "synopsis": "Create a Falcon host migration job",
+      "description": "Requires 'Host Migration: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Migration job name"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconMigration"
+    }
   },
   {
     "collection": "host-migration",
     "operationId": "GetHostMigrationIDsV1",
     "path": "/host-migration/queries/host-migrations/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconMigrationHost",
+      "synopsis": "Search for hosts in a Falcon host migration job",
+      "description": "Requires 'Host Migration: Read'.",
+      "required_parameters": [
+        {
+          "name": "JobId",
+          "type": "String",
+          "description": "Host migration job identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconMigrationHost"
+    }
   },
   {
     "collection": "host-migration",
