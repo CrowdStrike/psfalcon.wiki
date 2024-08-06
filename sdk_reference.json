@@ -2925,12 +2925,12 @@
         {
           "name": "Name",
           "type": "String",
-          "description": ""
+          "description": "Policy name"
         },
         {
           "name": "Description",
           "type": "String",
-          "description": ""
+          "description": "Policy description"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconContainerPolicy"
@@ -3002,9 +3002,14 @@
           "description": "Image group name"
         },
         {
-          "name": "Description",
+          "name": "PolicyId",
           "type": "String",
-          "description": "Image group description"
+          "description": "Container image policy identifier"
+        },
+        {
+          "name": "Condition",
+          "type": "Hashtable[]",
+          "description": "One or more hashtables containing policy image group \"prop\" and \"value\" conditions"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconContainerPolicyGroup"
@@ -3043,21 +3048,6 @@
           "name": "Id",
           "type": "String",
           "description": "Image group identifier"
-        },
-        {
-          "name": "Description",
-          "type": "String",
-          "description": "Image group description"
-        },
-        {
-          "name": "Name",
-          "type": "String",
-          "description": "Image group name"
-        },
-        {
-          "name": "PolicyGroupData",
-          "type": "Object",
-          "description": ""
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconContainerPolicyGroup"
@@ -3149,12 +3139,12 @@
         {
           "name": "Url",
           "type": "String",
-          "description": "UniquenessKey\r\nRegistry URL alias\r\n\r\nAvailable with Docker Hub, Google Artifact Registry, Google Container Registry, IBM Cloud, and Oracle"
+          "description": "UniquenessKey\r\nRegistry URL alias"
         },
         {
           "name": "Credential",
           "type": "Hashtable",
-          "description": "A hashtable containing credentials to access the registry"
+          "description": "A hashtable containing username and password used to access the registry"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconContainerRegistry"
@@ -7221,7 +7211,7 @@
     "psfalcon": {
       "command": "New-FalconIoaRule",
       "synopsis": "Create a custom Indicator of Attack rule within a rule group",
-      "description": "'RuleTypeId' and 'DispositionId' values can be found using 'Get-FalconIoaType -Detailed' under the 'id' and\r\n'disposition_map' properties.\r\n\r\nRequires 'Custom IOA rules: Write'.",
+      "description": "Requires 'Custom IOA rules: Write'.",
       "required_parameters": [
         {
           "name": "Name",
