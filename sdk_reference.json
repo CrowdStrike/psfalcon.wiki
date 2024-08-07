@@ -2928,9 +2928,9 @@
           "description": "Policy name"
         },
         {
-          "name": "Description",
-          "type": "String",
-          "description": "Policy description"
+          "name": "Enabled",
+          "type": "Boolean",
+          "description": "Policy enablement"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconContainerPolicy"
@@ -2960,14 +2960,9 @@
       "description": "Requires 'Falcon Container Image: Write'.",
       "required_parameters": [
         {
-          "name": "Prop",
-          "type": "String",
-          "description": ""
-        },
-        {
-          "name": "Value",
-          "type": "String[]",
-          "description": ""
+          "name": "Condition",
+          "type": "Hashtable[]",
+          "description": "One or more hashtables containing \"prop\", \"value\", \"description\", and \"ttl\" values"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconContainerPolicyExclusion"
@@ -3061,7 +3056,7 @@
     "psfalcon": {
       "command": "Set-FalconContainerPolicyPrecedence",
       "synopsis": "Set Falcon Cloud Security container image assessment policy precedence",
-      "description": "Requires 'Falcon Container Image: Write'.",
+      "description": "All policy identifiers must be supplied in order to define policy precedence.\r\n\r\nRequires 'Falcon Container Image: Write'.",
       "required_parameters": [
         {
           "name": "Id",
