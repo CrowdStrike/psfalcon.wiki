@@ -4125,7 +4125,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconCertificateExclusion",
-      "synopsis": "Search for certificate-based exclusions",
+      "synopsis": "Search for certificate-based Machine Learning exclusions",
       "description": "Requires 'Machine Learning exclusions: Read'.",
       "required_parameters": [
         {
@@ -4144,13 +4144,13 @@
     "method": "post",
     "psfalcon": {
       "command": "New-FalconCertificateExclusion",
-      "synopsis": "Create new Certificate Based Exclusions.",
+      "synopsis": "Create a certificate-based Machine Learning exclusion",
       "description": "Requires 'Machine Learning exclusions: Write'.",
       "required_parameters": [
         {
           "name": "Name",
           "type": "String",
-          "description": ""
+          "description": "Exclusion name"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconCertificateExclusion"
@@ -4163,7 +4163,7 @@
     "method": "delete",
     "psfalcon": {
       "command": "Remove-FalconCertificateExclusion",
-      "synopsis": "Delete the exclusions by id",
+      "synopsis": "Remove certificate-based Machine Learning exclusions",
       "description": "Requires 'Machine Learning exclusions: Write'.",
       "required_parameters": [
         {
@@ -4182,13 +4182,13 @@
     "method": "patch",
     "psfalcon": {
       "command": "Edit-FalconCertificateExclusion",
-      "synopsis": "Updates existing Certificate Based Exclusions",
+      "synopsis": "Modify a certificate-based Machine Learning exclusion",
       "description": "Requires 'Machine Learning exclusions: Write'.",
       "required_parameters": [
         {
           "name": "Id",
           "type": "String",
-          "description": "XXX identifier"
+          "description": "Exclusion identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconCertificateExclusion"
@@ -4201,7 +4201,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconCertificate",
-      "synopsis": "Retrieves certificate signing information for a file",
+      "synopsis": "Retrieve certificate signing information for a file",
       "description": "Requires 'Machine Learning exclusions: Read'.",
       "required_parameters": [
         {
@@ -4220,7 +4220,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconCertificateExclusion",
-      "synopsis": "Search for certificate-based exclusions",
+      "synopsis": "Search for certificate-based Machine Learning exclusions",
       "description": "Requires 'Machine Learning exclusions: Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCertificateExclusion"
