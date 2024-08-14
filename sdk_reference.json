@@ -829,7 +829,7 @@
     "method": "post",
     "psfalcon": {
       "command": "New-FalconCloudGcpAccount",
-      "synopsis": "Creates a new GCP account with newly-uploaded service account or connects with existing service account with only\nthe following fields: parent_id, parent_type and service_account_id",
+      "synopsis": "Create a Falcon Cloud Security GCP account",
       "description": "Requires 'CSPM registration: Write'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconCloudGcpAccount"
@@ -874,43 +874,43 @@
     "method": "patch",
     "psfalcon": {
       "command": "Edit-FalconCloudGcpServiceAccount",
-      "synopsis": "Patches the service account key for external clients.",
+      "synopsis": "Modify a Falcon Cloud Security GCP service account",
       "description": "Requires 'CSPM registration: Write'.",
       "required_parameters": [
         {
-          "name": "ClientEmail",
-          "type": "String",
-          "description": ""
+          "name": "ServiceAccountId",
+          "type": "Int32",
+          "description": "Service account identifier"
         },
         {
-          "name": "ClientId",
-          "type": "String",
-          "description": ""
-        },
-        {
-          "name": "PrivateKey",
-          "type": "String",
-          "description": "Id"
-        },
-        {
-          "name": "PrivateKeyId",
-          "type": "String",
-          "description": ""
+          "name": "ServiceAccountCondition",
+          "type": "Hashtable[]",
+          "description": "Service account conditions"
         },
         {
           "name": "ProjectId",
           "type": "String",
-          "description": ""
+          "description": "Project identifier"
         },
         {
-          "name": "ServiceAccountCondition",
-          "type": "Object",
-          "description": ""
+          "name": "ClientId",
+          "type": "String",
+          "description": "Client identifier"
         },
         {
-          "name": "ServiceAccountId",
-          "type": "Int32",
-          "description": ""
+          "name": "ClientEmail",
+          "type": "String",
+          "description": "Client email"
+        },
+        {
+          "name": "PrivateKeyId",
+          "type": "String",
+          "description": "Private key identifier"
+        },
+        {
+          "name": "PrivateKey",
+          "type": "String",
+          "description": "Private key"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconCloudGcpServiceAccount"
@@ -927,39 +927,39 @@
       "description": "Requires 'CSPM registration: Write'.",
       "required_parameters": [
         {
-          "name": "ClientEmail",
-          "type": "String",
-          "description": ""
+          "name": "ServiceAccountId",
+          "type": "Int32",
+          "description": "Service account identifier"
         },
         {
-          "name": "ClientId",
-          "type": "String",
-          "description": ""
-        },
-        {
-          "name": "PrivateKey",
-          "type": "String",
-          "description": "Id"
-        },
-        {
-          "name": "PrivateKeyId",
-          "type": "String",
-          "description": ""
+          "name": "ServiceAccountCondition",
+          "type": "Hashtable[]",
+          "description": "Service account conditions"
         },
         {
           "name": "ProjectId",
           "type": "String",
-          "description": ""
+          "description": "Project identifier"
         },
         {
-          "name": "ServiceAccountCondition",
-          "type": "Object",
-          "description": ""
+          "name": "ClientId",
+          "type": "String",
+          "description": "Client identifier"
         },
         {
-          "name": "ServiceAccountId",
-          "type": "Int32",
-          "description": ""
+          "name": "ClientEmail",
+          "type": "String",
+          "description": "Client email"
+        },
+        {
+          "name": "PrivateKeyId",
+          "type": "String",
+          "description": "Private key identifier"
+        },
+        {
+          "name": "PrivateKey",
+          "type": "String",
+          "description": "Private key"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Test-FalconCloudGcpServiceAccount"
