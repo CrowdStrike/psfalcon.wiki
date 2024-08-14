@@ -788,14 +788,7 @@
     "collection": "cloud-connect-cspm-gcp",
     "operationId": "CreateCSPMGCPAccount",
     "path": "/cloud-connect-cspm-gcp/entities/account/v1",
-    "method": "post",
-    "psfalcon": {
-      "command": "New-FalconCloudGcpAccount",
-      "synopsis": "Provision a Falcon Cloud Security GCP account",
-      "description": "Requires 'CSPM registration: Write'.",
-      "required_parameters": [],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconCloudGcpAccount"
-    }
+    "method": "post"
   },
   {
     "collection": "cloud-connect-cspm-gcp",
@@ -833,7 +826,14 @@
     "collection": "cloud-connect-cspm-gcp",
     "operationId": "ConnectCSPMGCPAccount",
     "path": "/cloud-connect-cspm-gcp/entities/account/v2",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconCloudGcpAccount",
+      "synopsis": "Creates a new GCP account with newly-uploaded service account or connects with existing service account with only\nthe following fields: parent_id, parent_type and service_account_id",
+      "description": "Requires 'CSPM registration: Write'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconCloudGcpAccount"
+    }
   },
   {
     "collection": "cloud-connect-cspm-gcp",
