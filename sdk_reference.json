@@ -2818,13 +2818,59 @@
     "collection": "falcon-container",
     "operationId": "CreateBaseImagesEntities",
     "path": "/container-security/entities/base-images/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconContainerImage",
+      "synopsis": "Create a Falcon Cloud Security base container image",
+      "description": "Requires 'Falcon Container Image: Write'.",
+      "required_parameters": [
+        {
+          "name": "ImageId",
+          "type": "String",
+          "description": "Container image identifier"
+        },
+        {
+          "name": "ImageDigest",
+          "type": "String",
+          "description": "Container image digest"
+        },
+        {
+          "name": "Registry",
+          "type": "String",
+          "description": "Container registry"
+        },
+        {
+          "name": "Repository",
+          "type": "String",
+          "description": "Container repository"
+        },
+        {
+          "name": "Tag",
+          "type": "String",
+          "description": "Container tag"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconContainerImage"
+    }
   },
   {
     "collection": "falcon-container",
     "operationId": "DeleteBaseImages",
     "path": "/container-security/entities/base-images/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconContainerImage",
+      "synopsis": "Remove a Falcon Cloud Security base container image",
+      "description": "Requires 'Falcon Container Image: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Container image identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconContainerImage"
+    }
   },
   {
     "collection": "falcon-container",
@@ -12813,7 +12859,7 @@
   },
   {
     "collection": "snapshots",
-    "operationId": "GetCredentialsMixin0Mixin60",
+    "operationId": "GetCredentialsMixin0Mixin61",
     "path": "/snapshots/entities/image-registry-credentials/v1",
     "method": "get"
   },
