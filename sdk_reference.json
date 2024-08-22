@@ -7082,6 +7082,30 @@
     }
   },
   {
+    "collection": "intercept",
+    "operationId": "UploadFileMixin0Mixin93",
+    "path": "/intercept/entities/files/v1",
+    "method": "post"
+  },
+  {
+    "collection": "intercept",
+    "operationId": "GetScanResult",
+    "path": "/intercept/entities/scans/v1",
+    "method": "get"
+  },
+  {
+    "collection": "intercept",
+    "operationId": "LaunchScan",
+    "path": "/intercept/entities/scans/v1",
+    "method": "post"
+  },
+  {
+    "collection": "intercept",
+    "operationId": "QueryScanResults",
+    "path": "/intercept/queries/scans/v1",
+    "method": "get"
+  },
+  {
     "collection": "custom-ioa",
     "operationId": "get_patterns",
     "path": "/ioarules/entities/pattern-severities/v1",
