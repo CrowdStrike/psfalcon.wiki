@@ -1052,7 +1052,7 @@
     }
   },
   {
-    "collection": "spotlight-evaluation-logic",
+    "collection": "configuration-assessment-evaluation-logic",
     "operationId": "getEvaluationLogicMixin0",
     "path": "/configuration-assessment/entities/evaluation-logic/v1",
     "method": "get",
@@ -1450,7 +1450,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-alerts",
     "operationId": "ReadContainerAlertsCountBySeverity",
     "path": "/container-security/aggregates/container-alerts/count-by-severity/v1",
     "method": "get",
@@ -1474,7 +1474,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-alerts",
     "operationId": "ReadContainerAlertsCount",
     "path": "/container-security/aggregates/container-alerts/count/v1",
     "method": "get",
@@ -1792,7 +1792,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-detections",
     "operationId": "ReadDetectionsCountBySeverity",
     "path": "/container-security/aggregates/detections/count-by-severity/v1",
     "method": "get",
@@ -1816,7 +1816,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-detections",
     "operationId": "ReadDetectionsCountByType",
     "path": "/container-security/aggregates/detections/count-by-type/v1",
     "method": "get",
@@ -1840,7 +1840,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-detections",
     "operationId": "ReadDetectionsCount",
     "path": "/container-security/aggregates/detections/count/v1",
     "method": "get",
@@ -1864,7 +1864,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "drift-indicators",
     "operationId": "GetDriftIndicatorsValuesByDate",
     "path": "/container-security/aggregates/drift-indicators/count-by-date/v1",
     "method": "get",
@@ -1888,7 +1888,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "drift-indicators",
     "operationId": "ReadDriftIndicatorsCount",
     "path": "/container-security/aggregates/drift-indicators/count/v1",
     "method": "get",
@@ -1942,7 +1942,7 @@
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-images",
     "operationId": "AggregateImageAssessmentHistory",
     "path": "/container-security/aggregates/images/assessment-history/v1",
     "method": "get",
@@ -1966,7 +1966,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-images",
     "operationId": "ReadDistinctContainerImageCount",
     "path": "/container-security/aggregates/images/count-by-distinct/v1",
     "method": "get",
@@ -1990,7 +1990,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-images",
     "operationId": "AggregateImageCountByBaseOS",
     "path": "/container-security/aggregates/images/count-by-os-distribution/v1",
     "method": "get",
@@ -2014,7 +2014,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-images",
     "operationId": "AggregateImageCountByState",
     "path": "/container-security/aggregates/images/count-by-state/v1",
     "method": "get",
@@ -2038,7 +2038,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-images",
     "operationId": "AggregateImageCount",
     "path": "/container-security/aggregates/images/count/v1",
     "method": "get",
@@ -2062,7 +2062,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-images",
     "operationId": "ReadContainerImagesByMostUsed",
     "path": "/container-security/aggregates/images/most-used/v1",
     "method": "get",
@@ -2278,7 +2278,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-packages",
     "operationId": "ReadPackagesCountByZeroDay",
     "path": "/container-security/aggregates/packages/count-by-zero-day/v1",
     "method": "get",
@@ -2350,7 +2350,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "unidentified-containers",
     "operationId": "ReadUnidentifiedContainersByDateRangeCount",
     "path": "/container-security/aggregates/unidentified-containers/count-by-date/v1",
     "method": "get",
@@ -2374,7 +2374,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "unidentified-containers",
     "operationId": "ReadUnidentifiedContainersCount",
     "path": "/container-security/aggregates/unidentified-containers/count/v1",
     "method": "get",
@@ -2398,7 +2398,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-vulnerabilities",
     "operationId": "ReadVulnerabilityCountByActivelyExploited",
     "path": "/container-security/aggregates/vulnerabilities/count-by-actively-exploited/v1",
     "method": "get",
@@ -2422,7 +2422,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-vulnerabilities",
     "operationId": "ReadVulnerabilityCountByCPSRating",
     "path": "/container-security/aggregates/vulnerabilities/count-by-cps-rating/v1",
     "method": "get",
@@ -2446,7 +2446,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-vulnerabilities",
     "operationId": "ReadVulnerabilityCountByCVSSScore",
     "path": "/container-security/aggregates/vulnerabilities/count-by-cvss-score/v1",
     "method": "get",
@@ -2470,7 +2470,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-vulnerabilities",
     "operationId": "ReadVulnerabilityCountBySeverity",
     "path": "/container-security/aggregates/vulnerabilities/count-by-severity/v1",
     "method": "get",
@@ -2494,7 +2494,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-vulnerabilities",
     "operationId": "ReadVulnerabilityCount",
     "path": "/container-security/aggregates/vulnerabilities/count/v1",
     "method": "get",
@@ -2537,7 +2537,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-alerts",
     "operationId": "SearchAndReadContainerAlerts",
     "path": "/container-security/combined/container-alerts/v1",
     "method": "get",
@@ -2589,7 +2589,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-detections",
     "operationId": "ReadCombinedDetections",
     "path": "/container-security/combined/detections/v1",
     "method": "get",
@@ -2602,7 +2602,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "drift-indicators",
     "operationId": "SearchAndReadDriftIndicatorEntities",
     "path": "/container-security/combined/drift-indicators/v1",
     "method": "get",
@@ -2621,7 +2621,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-images",
     "operationId": "GetCombinedImages",
     "path": "/container-security/combined/image-assessment/images/v1",
     "method": "get",
@@ -2634,13 +2634,13 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-images",
     "operationId": "CombinedImageByVulnerabilityCount",
     "path": "/container-security/combined/images/by-vulnerability-count/v1",
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-images",
     "operationId": "CombinedImageDetail",
     "path": "/container-security/combined/images/detail/v1",
     "method": "get",
@@ -2659,19 +2659,19 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-images",
     "operationId": "ReadCombinedImagesExport",
     "path": "/container-security/combined/images/export/v1",
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-images",
     "operationId": "CombinedImageIssuesSummary",
     "path": "/container-security/combined/images/issues-summary/v1",
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-images",
     "operationId": "CombinedImageVulnerabilitySummary",
     "path": "/container-security/combined/images/vulnerabilities-summary/v1",
     "method": "get"
@@ -2709,25 +2709,25 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-packages",
     "operationId": "ReadPackagesByFixableVulnCount",
     "path": "/container-security/combined/packages/app-by-fixable-vulnerability-count/v1",
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-packages",
     "operationId": "ReadPackagesByVulnCount",
     "path": "/container-security/combined/packages/by-vulnerability-count/v1",
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-packages",
     "operationId": "ReadPackagesCombinedExport",
     "path": "/container-security/combined/packages/export/v1",
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-packages",
     "operationId": "ReadPackagesCombined",
     "path": "/container-security/combined/packages/v1",
     "method": "get",
@@ -2759,31 +2759,31 @@
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "unidentified-containers",
     "operationId": "SearchAndReadUnidentifiedContainers",
     "path": "/container-security/combined/unidentified-containers/v1",
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-vulnerabilities",
     "operationId": "ReadVulnerabilitiesByImageCount",
     "path": "/container-security/combined/vulnerabilities/by-image-count/v1",
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-vulnerabilities",
     "operationId": "ReadVulnerabilitiesPublicationDate",
     "path": "/container-security/combined/vulnerabilities/by-published-date/v1",
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-vulnerabilities",
     "operationId": "ReadCombinedVulnerabilitiesDetails",
     "path": "/container-security/combined/vulnerabilities/details/v1",
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-vulnerabilities",
     "operationId": "ReadCombinedVulnerabilitiesInfo",
     "path": "/container-security/combined/vulnerabilities/info/v1",
     "method": "get",
@@ -2802,7 +2802,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-vulnerabilities",
     "operationId": "ReadCombinedVulnerabilities",
     "path": "/container-security/combined/vulnerabilities/v1",
     "method": "get",
@@ -2873,13 +2873,13 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-detections",
     "operationId": "ReadDetections",
     "path": "/container-security/entities/detections/v1",
     "method": "get"
   },
   {
-    "collection": "falcon-container",
+    "collection": "drift-indicators",
     "operationId": "ReadDriftIndicatorEntities",
     "path": "/container-security/entities/drift-indicators/v1",
     "method": "get",
@@ -3230,7 +3230,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "container-detections",
     "operationId": "SearchDetections",
     "path": "/container-security/queries/detections/v1",
     "method": "get",
@@ -3243,7 +3243,7 @@
     }
   },
   {
-    "collection": "falcon-container",
+    "collection": "drift-indicators",
     "operationId": "SearchDriftIndicators",
     "path": "/container-security/queries/drift-indicators/v1",
     "method": "get",
@@ -3282,37 +3282,37 @@
     }
   },
   {
-    "collection": "customobjects",
+    "collection": "custom-storage",
     "operationId": "ListObjects",
     "path": "/customobjects/v1/collections/{collection_name}/objects",
     "method": "get"
   },
   {
-    "collection": "customobjects",
+    "collection": "custom-storage",
     "operationId": "SearchObjects",
     "path": "/customobjects/v1/collections/{collection_name}/objects",
     "method": "post"
   },
   {
-    "collection": "customobjects",
+    "collection": "custom-storage",
     "operationId": "GetObject",
     "path": "/customobjects/v1/collections/{collection_name}/objects/{object_key}",
     "method": "get"
   },
   {
-    "collection": "customobjects",
+    "collection": "custom-storage",
     "operationId": "PutObject",
     "path": "/customobjects/v1/collections/{collection_name}/objects/{object_key}",
     "method": "put"
   },
   {
-    "collection": "customobjects",
+    "collection": "custom-storage",
     "operationId": "DeleteObject",
     "path": "/customobjects/v1/collections/{collection_name}/objects/{object_key}",
     "method": "delete"
   },
   {
-    "collection": "customobjects",
+    "collection": "custom-storage",
     "operationId": "GetObjectMetadata",
     "path": "/customobjects/v1/collections/{collection_name}/objects/{object_key}/metadata",
     "method": "get"
@@ -4742,25 +4742,25 @@
     }
   },
   {
-    "collection": "fem",
+    "collection": "exposure-management",
     "operationId": "aggregate_external_assets",
     "path": "/fem/aggregates/external-assets/v1",
     "method": "post"
   },
   {
-    "collection": "fem",
+    "collection": "exposure-management",
     "operationId": "blob_download_external_assets",
     "path": "/fem/entities/blobs-download/v1",
     "method": "get"
   },
   {
-    "collection": "fem",
+    "collection": "exposure-management",
     "operationId": "blob_preview_external_assets",
     "path": "/fem/entities/blobs-preview/v1",
     "method": "get"
   },
   {
-    "collection": "fem",
+    "collection": "exposure-management",
     "operationId": "get_external_assets",
     "path": "/fem/entities/external-assets/v1",
     "method": "get",
@@ -4784,7 +4784,7 @@
     }
   },
   {
-    "collection": "fem",
+    "collection": "exposure-management",
     "operationId": "patch_external_assets",
     "path": "/fem/entities/external-assets/v1",
     "method": "patch",
@@ -4808,7 +4808,7 @@
     }
   },
   {
-    "collection": "fem",
+    "collection": "exposure-management",
     "operationId": "query_external_assets",
     "path": "/fem/queries/external-assets/v1",
     "method": "get",
@@ -8006,7 +8006,7 @@
     }
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "ListReposV1",
     "path": "/loggingapi/combined/repos/v1",
     "method": "get",
@@ -8019,55 +8019,55 @@
     }
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "IngestDataAsyncV1",
     "path": "/loggingapi/entities/data-ingestion/ingest-async/v1",
     "method": "post"
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "IngestDataV1",
     "path": "/loggingapi/entities/data-ingestion/ingest/v1",
     "method": "post"
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "CreateSavedSearchesDynamicExecuteAltV1",
     "path": "/loggingapi/entities/saved-searches-dynamic-execute/v1",
     "method": "post"
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "GetSavedSearchesExecuteAltV1",
     "path": "/loggingapi/entities/saved-searches-execute/v1",
     "method": "get"
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "CreateSavedSearchesExecuteAltV1",
     "path": "/loggingapi/entities/saved-searches-execute/v1",
     "method": "post"
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "CreateSavedSearchesIngestAltV1",
     "path": "/loggingapi/entities/saved-searches-ingest/v1",
     "method": "post"
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "GetSavedSearchesJobResultsDownloadAltV1",
     "path": "/loggingapi/entities/saved-searches-job-results-download/v1",
     "method": "get"
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "CreateSavedSearchesDynamicExecuteV1",
     "path": "/loggingapi/entities/saved-searches/execute-dynamic/v1",
     "method": "post"
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "GetSavedSearchesExecuteV1",
     "path": "/loggingapi/entities/saved-searches/execute/v1",
     "method": "get",
@@ -8086,25 +8086,25 @@
     }
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "CreateSavedSearchesExecuteV1",
     "path": "/loggingapi/entities/saved-searches/execute/v1",
     "method": "post"
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "CreateSavedSearchesIngestV1",
     "path": "/loggingapi/entities/saved-searches/ingest/v1",
     "method": "post"
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "GetSavedSearchesJobResultsDownloadV1",
     "path": "/loggingapi/entities/saved-searches/job-results-download/v1",
     "method": "get"
   },
   {
-    "collection": "loggingapi",
+    "collection": "foundry-logscale",
     "operationId": "ListViewV1",
     "path": "/loggingapi/entities/views/v1",
     "method": "get",
@@ -9383,7 +9383,7 @@
     }
   },
   {
-    "collection": "plugins",
+    "collection": "api-integrations",
     "operationId": "GetCombinedPluginConfigs",
     "path": "/plugins/combined/configs/v1",
     "method": "get",
@@ -9396,7 +9396,7 @@
     }
   },
   {
-    "collection": "plugins",
+    "collection": "api-integrations",
     "operationId": "ExecuteCommand",
     "path": "/plugins/entities/execute/v1",
     "method": "post"
@@ -12816,7 +12816,7 @@
     }
   },
   {
-    "collection": "snapshots",
+    "collection": "cloud-snapshots",
     "operationId": "ReadDeploymentsCombined",
     "path": "/snapshots/combined/deployments/v1",
     "method": "get",
@@ -12829,13 +12829,13 @@
     }
   },
   {
-    "collection": "snapshots",
+    "collection": "cloud-snapshots",
     "operationId": "RegisterCspmSnapshotAccount",
     "path": "/snapshots/entities/accounts/v1",
     "method": "post"
   },
   {
-    "collection": "snapshots",
+    "collection": "cloud-snapshots",
     "operationId": "ReadDeploymentsEntities",
     "path": "/snapshots/entities/deployments/v1",
     "method": "get",
@@ -12848,7 +12848,7 @@
     }
   },
   {
-    "collection": "snapshots",
+    "collection": "cloud-snapshots",
     "operationId": "CreateDeploymentEntity",
     "path": "/snapshots/entities/deployments/v1",
     "method": "post",
@@ -12882,13 +12882,13 @@
     }
   },
   {
-    "collection": "snapshots",
+    "collection": "cloud-snapshots",
     "operationId": "GetCredentialsMixin0Mixin61",
     "path": "/snapshots/entities/image-registry-credentials/v1",
     "method": "get"
   },
   {
-    "collection": "snapshots",
+    "collection": "cloud-snapshots",
     "operationId": "GetScanReport",
     "path": "/snapshots/entities/scanreports/v1",
     "method": "get",
