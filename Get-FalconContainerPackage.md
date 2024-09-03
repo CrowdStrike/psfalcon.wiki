@@ -6,7 +6,7 @@ Requires 'Falcon Container Image: Read'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
-|Filter|String|Falcon Query Language expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
 |Sort|String|Property and direction to sort results|||`license.asc`<BR>`license.desc`<BR>`package_name_version.asc`<BR>`package_name_version.desc`<BR>`type.asc`<BR>`type.desc`|||
 |Limit|Int32|Maximum number of results per request||||||
 |OnlyZeroDayAffected|Boolean|Only return packages with zero days [default: false]||||||

@@ -7,7 +7,7 @@ Requires 'Machine Learning exclusions: Read'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String[]|Exclusion identifier||||X|X|
-|Filter|String|Falcon Query Language expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
 |Sort|String|Property and direction to sort results|||`created_by.asc`<BR>`created_by.desc`<BR>`created_on.asc`<BR>`created_on.desc`<BR>`modified_by.asc`<BR>`modified_by.desc`<BR>`modified_on.asc`<BR>`modified_on.desc`<BR>`name.asc`<BR>`name.desc`|||
 |Limit|Int32|Maximum number of results per request [default: 100]|`1`|`100`||||
 |Offset|Int32|Position to begin retrieving results||||||

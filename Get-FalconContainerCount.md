@@ -6,7 +6,7 @@ Requires 'Falcon Container Image: Read'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
-|Filter|String|Falcon Query Language expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
 |Resource|String|Falcon Cloud Security resource to count [default: containers]||||||
 |Type|String|Retrieve specific counts by type [default: count]||||||
 ## SYNTAX

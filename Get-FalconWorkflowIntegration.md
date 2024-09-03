@@ -6,7 +6,7 @@ Requires 'API integrations: Read'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
-|Filter|String|Falcon Query Language expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
 |Sort|String|Property and direction to sort results||||||
 |Limit|Int32|Maximum number of results per request [default: 100]|`1`|`500`||||
 |Offset|Int32|Position to begin retrieving results||||||

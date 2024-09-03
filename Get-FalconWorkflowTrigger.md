@@ -6,7 +6,7 @@ Requires 'Workflow: Read'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
-|Filter|String|Falcon Query Language expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
 ## SYNTAX
 ```powershell
 Get-FalconWorkflowTrigger [[-Filter] <String>] [-WhatIf] [-Confirm] [<CommonParameters>]

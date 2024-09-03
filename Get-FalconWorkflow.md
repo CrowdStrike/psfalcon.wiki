@@ -7,7 +7,7 @@ Requires 'Workflow: Read'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String[]|Workflow execution identifier||||X|X|
-|Filter|String|Falcon Query Language expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
 |Sort|String|Property and direction to sort results||||||
 |Limit|Int32|Maximum number of results per request|`1`|`500`||||
 |Offset|String|Position to begin retrieving results||||||

@@ -7,7 +7,7 @@ Requires 'Falcon Container Image: Read'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String[]|Falcon Cloud Security Kubernetes IOM identifier||||X|X|
-|Filter|String|Falcon Query Language expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
 |Sort|String|Property and direction to sort results||||||
 |Limit|Int32|Maximum number of results per request||||||
 |Offset|Int32|Position to begin retrieving results||||||

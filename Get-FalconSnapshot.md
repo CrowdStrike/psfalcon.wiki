@@ -7,7 +7,7 @@ Requires 'Snapshot: Read'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String[]|Falcon Cloud Security snapshot identifier||||X|X|
-|Filter|String|Falcon Query Language expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
 |Sort|String|Property and direction to sort results|||`account_id.asc`<BR>`account_id.desc`<BR>`asset_identifier.asc`<BR>`asset_identifier.desc`<BR>`cloud_provider.asc`<BR>`cloud_provider.desc`<BR>`instance_type.asc`<BR>`instance_type.desc`<BR>`last_updated_timestamp.asc`<BR>`last_updated_timestamp.desc`<BR>`region.asc`<BR>`region.desc`<BR>`status.asc`<BR>`status.desc`|||
 |Limit|Int32|Maximum number of results per request||||||
 |Offset|Int32|Position to begin retrieving results||||||

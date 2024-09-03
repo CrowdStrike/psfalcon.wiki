@@ -6,7 +6,7 @@ Requires 'Falcon Container Image: Read'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
-|Filter|String|Falcon Query Language expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
 |Sort|String|Property and direction to sort results|||`first_seen.asc`<BR>`first_seen.desc`<BR>`highest_detection_severity.asc`<BR>`highest_detection_severity.desc`<BR>`highest_vulnerability_severity.asc`<BR>`highest_vulnerability_severity.desc`<BR>`image_digest.asc`<BR>`image_digest.desc`<BR>`image_id.asc`<BR>`image_id.desc`<BR>`registry.asc`<BR>`registry.desc`<BR>`repository.asc`<BR>`repository.desc`<BR>`tag.asc`<BR>`tag.desc`|||
 |Limit|Int32|Maximum number of results per request|`1`|`100`||||
 |Offset|Int32|Position to begin retrieving results||||||

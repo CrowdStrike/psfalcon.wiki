@@ -7,7 +7,7 @@ Requires 'Host Migration: Read'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String[]|Falcon host migration job identifier||||X|X|
-|Filter|String|Falcon Query Language expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
 |Sort|String|Property and direction to sort results|||`created_by\|asc`<BR>`created_by\|desc`<BR>`created_time\|asc`<BR>`created_time\|desc`<BR>`id\|asc`<BR>`id\|desc`<BR>`migration_id\|asc`<BR>`migration_id\|desc`<BR>`migration_status\|asc`<BR>`migration_status\|desc`<BR>`name\|asc`<BR>`name\|desc`<BR>`status\|asc`<BR>`status\|desc`<BR>`target_cid\|asc`<BR>`target_cid\|desc`|||
 |Limit|Int32|Maximum number of results per request|`1`|`10000`||||
 |Offset|Int32|Position to begin retrieving results||||||

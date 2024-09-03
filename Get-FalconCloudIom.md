@@ -7,7 +7,7 @@ Requires 'CSPM registration: Read'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String[]|Falcon Cloud Security Indicator of Misconfiguration identifier||||X|X|
-|Filter|String|Falcon Query Language expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
 |Sort|String|Property and direction to sort results|||`account_name.asc`<BR>`account_name.desc`<BR>`account_id.asc`<BR>`account_id.desc`<BR>`attack_types.asc`<BR>`attack_types.desc`<BR>`azure_subscription_id.asc`<BR>`azure_subscription_id.desc`<BR>`cloud_provider.asc`<BR>`cloud_provider.desc`<BR>`cloud_service_keyword.asc`<BR>`cloud_service_keyword.desc`<BR>`status.asc`<BR>`status.desc`<BR>`is_managed.asc`<BR>`is_managed.desc`<BR>`policy_id.asc`<BR>`policy_id.desc`<BR>`policy_type.asc`<BR>`policy_type.desc`<BR>`resource_id.asc`<BR>`resource_id.desc`<BR>`region.asc`<BR>`region.desc`<BR>`scan_time.asc`<BR>`scan_time.desc`<BR>`severity.asc`<BR>`severity.desc`<BR>`severity_string.asc`<BR>`severity_string.desc`<BR>`timestamp.asc`<BR>`timestamp.desc`|||
 |Limit|Int32|Maximum number of results per request|`1`|`1000`||||
 |Offset|Int32|Position to begin retrieving results||||||
