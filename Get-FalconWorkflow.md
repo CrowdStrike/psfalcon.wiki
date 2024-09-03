@@ -7,7 +7,7 @@ Requires 'Workflow: Read'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String[]|Workflow execution identifier||||X|X|
-|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results<BR><BR>`activities`<BR>`activity_id`<BR>`change_log`<BR>`description`<BR>`enabled`<BR>`id`<BR>`input_field_types`<BR>`last_modified_by_email`<BR>`last_modified_by_timestamp`<BR>`name`<BR>`template.id`<BR>`trigger`<BR>`trigger.id`<BR>`trigger.type`<BR>`version`||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results<BR><BR>`activities`<BR>`activity_id`<BR>`change_log`<BR>`description`<BR>`enabled`<BR>`id`<BR>`input_field_types`<BR>`last_modified_by_email`<BR>`last_modified_by_timestamp`<BR>`name`<BR>`template.id`<BR>`trigger`<BR>`trigger.id`<BR>`trigger.type`<BR>`version`<BR><BR>Execution:<BR><BR>`activity_names`<BR>`cid`<BR>`completed_timestamp`<BR>`customer_name`<BR>`definition_id`<BR>`definition_name`<BR>`definition_version`<BR>`id`<BR>`last_modified_by_email`<BR>`source_event_id`<BR>`source_event_url`<BR>`started_timestamp`<BR>`status`<BR>`step`<BR>`trigger_name`<BR>`ui_status`||||||
 |Sort|String|Property and direction to sort results||||||
 |Limit|Int32|Maximum number of results per request|`1`|`500`||||
 |Offset|String|Position to begin retrieving results||||||
