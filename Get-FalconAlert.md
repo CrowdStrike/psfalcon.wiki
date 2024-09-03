@@ -1,4 +1,4 @@
-﻿# Get-FalconAlert
+# Get-FalconAlert
 ## SYNOPSIS
 Search for alerts
 ## DESCRIPTION
@@ -7,6 +7,7 @@ Requires 'Alerts: Read'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String[]|Alert identifier||||X|X|
+|IncludeHidden|Boolean|Include hidden alerts when retrieving results by identifier||||||
 |Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
 |Query|String|Perform a generic substring search across available fields||||||
 |Sort|String|Property and direction to sort results||||||
@@ -20,8 +21,16 @@ Requires 'Alerts: Read'.
 Get-FalconAlert [[-Filter] <String>] [[-Query] <String>] [[-Sort] <String>] [[-Limit] <Int32>] [-Offset <Int32>] [-Detailed] [-All] [-Total] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
-Get-FalconAlert -Id <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
+Get-FalconAlert -Id <String[]> [[-IncludeHidden] <Boolean>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
+## REFERENCE
+### Endpoints
+```
+GET /alerts/queries/alerts/v2
+POST /alerts/entities/alerts/v2
+```
+### falconpy
+[GetQueriesAlertsV2](https://github.com/CrowdStrike/falconpy/wiki/alerts#GetQueriesAlertsV2)<BR>[PostEntitiesAlertsV2](https://github.com/CrowdStrike/falconpy/wiki/alerts#PostEntitiesAlertsV2)
 ## USAGE
 ### Get Identity Alerts
 ```powershell
@@ -41,4 +50,5 @@ POST /alerts/entities/alerts/v2
 [GetQueriesAlertsV1](https://github.com/CrowdStrike/falconpy/wiki/alerts#GetQueriesAlertsV1)<BR>[PostEntitiesAlertsV2](https://github.com/CrowdStrike/falconpy/wiki/alerts#PostEntitiesAlertsV2)
 ## USAGE
 
-_2023-11-27: PSFalcon v2.2.6_
+
+_2024-09-03: PSFalcon v2.2.7_
