@@ -7,7 +7,7 @@ Requires 'Falcon Container Image: Read'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String[]|Falcon Cloud Security drift indicator||||X|X|
-|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results<BR><BR>`cid`<BR>`cloud_name`<BR>`command_line`<BR>`container_id`<BR>`file_name`<BR>`file_sha256`<BR>`host_id`<BR>`indicator_process_id`<BR>`namespace`<BR>`occurred_at`<BR>`parent_process_id`<BR>`pod_name`<BR>`prevented`<BR>`scheduler_name`<BR>`severity`<BR>`worker_node_name`||||||
 |Sort|String|Property and direction to sort results||||||
 |Limit|Int32|Maximum number of results per request||||||
 |Offset|Int32|Position to begin retrieving results||||||

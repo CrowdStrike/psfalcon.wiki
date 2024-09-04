@@ -8,7 +8,7 @@ Requires 'Host Migration: Read'.
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String[]|Host identifier||||X|X|
 |JobId|String|Host migration job identifier||||||
-|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results<BR><BR>`hostgroups`<BR>`hostname`<BR>`status`<BR>`host_migration_id`<BR>`id`<BR>`created_time`<BR>`groups`<BR>`static_host_groups`<BR>`target_cid`<BR>`source_cid`<BR>`migration_id`||||||
 |Sort|String|Property and direction to sort results|||`id\|asc`<BR>`id\|desc`<BR>`created_time\|asc`<BR>`created_time\|desc`<BR>`groups\|asc`<BR>`groups\|desc`<BR>`static_host_groups\|asc`<BR>`static_host_groups\|desc`<BR>`target_cid\|asc`<BR>`target_cid\|desc`<BR>`source_cid\|asc`<BR>`source_cid\|desc`<BR>`migration_id\|asc`<BR>`migration_id\|desc`<BR>`hostgroups\|asc`<BR>`hostgroups\|desc`<BR>`hostname\|asc`<BR>`hostname\|desc`<BR>`status\|asc`<BR>`status\|desc`<BR>`host_migration_id\|asc`<BR>`host_migration_id\|desc`|||
 |Limit|Int32|Maximum number of results per request|`1`|`10000`||||
 |Offset|Int32|Position to begin retrieving results||||||

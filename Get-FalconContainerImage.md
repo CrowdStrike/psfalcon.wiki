@@ -6,7 +6,7 @@ Requires 'Falcon Container Image: Read'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
-|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results<BR><BR>`cid`<BR>`cluster_id`<BR>`cluster_name`<BR>`hosts`<BR>`image_digest`<BR>`image_has_been_assessed`<BR>`image_id`<BR>`image_name`<BR>`image_registry`<BR>`image_repository`<BR>`image_tag`<BR>`last_seen`<BR>`running_status`||||||
 |Sort|String|Property and direction to sort results||||||
 |Limit|Int32|Maximum number of results per request||||||
 |WithConfig|Boolean|Include container image configuration detail||||||

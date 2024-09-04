@@ -6,7 +6,7 @@ Requires 'Falcon Container Image: Read'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
-|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results<BR><BR>`last_seen`||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results<BR><BR>`access`<BR>`agent_status`<BR>`cid`<BR>`cloud_account_id`<BR>`cloud_name`<BR>`cloud_region`<BR>`cluster_id`<BR>`cluster_name`<BR>`cluster_status`<BR>`container_count`<BR>`iar_coverage`<BR>`kubernetes_version`<BR>`last_seen`<BR>`management_status`<BR>`node_count`<BR>`pod_count`<BR>`tags`||||||
 |Sort|String|Property and direction to sort results||||||
 |Limit|Int32|Maximum number of results per request||||||
 |Offset|Int32|Position to begin retrieving results||||||

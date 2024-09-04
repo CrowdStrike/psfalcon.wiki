@@ -7,7 +7,7 @@ Requires 'On-demand scans (ODS): Read'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String[]|Scan result identifier||||X|X|
-|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results<BR><BR>`id`<BR>`profile_id`<BR>`description.keyword`<BR>`initiated_from`<BR>`filecount.scanned`<BR>`filecount.malicious`<BR>`filecount.quarantined`<BR>`filecount.skipped`<BR>`affected_hosts_count`<BR>`status`<BR>`severity`<BR>`scan_started_on`<BR>`scan_completed_on`<BR>`created_on`<BR>`created_by`<BR>`last_updated`<BR>`targeted_host_count`<BR>`missing_host_count`||||||
 |Sort|String|Property and direction to sort results|||`id\|asc`<BR>`id\|desc`<BR>`initiated_from\|asc`<BR>`initiated_from\|desc`<BR>`description.keyword\|asc`<BR>`description.keyword\|desc`<BR>`filecount.scanned\|asc`<BR>`filecount.scanned\|desc`<BR>`filecount.malicious\|asc`<BR>`filecount.malicious\|desc`<BR>`filecount.quarantined\|asc`<BR>`filecount.quarantined\|desc`<BR>`filecount.skipped\|asc`<BR>`filecount.skipped\|desc`<BR>`affected_hosts_count\|asc`<BR>`affected_hosts_count\|desc`<BR>`status\|asc`<BR>`status\|desc`<BR>`severity\|asc`<BR>`severity\|desc`<BR>`scan_started_on\|asc`<BR>`scan_started_on\|desc`<BR>`scan_completed_on\|asc`<BR>`scan_completed_on\|desc`<BR>`created_on\|asc`<BR>`created_on\|desc`<BR>`created_by\|asc`<BR>`created_by\|desc`<BR>`last_updated\|asc`<BR>`last_updated\|desc`|||
 |Limit|Int32|Maximum number of results per request|`1`|`500`||||
 |Include|String[]|Include additional properties|||`scan_file`|||
