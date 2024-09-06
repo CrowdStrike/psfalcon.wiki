@@ -12883,7 +12883,7 @@
   },
   {
     "collection": "cloud-snapshots",
-    "operationId": "GetCredentialsMixin0Mixin61",
+    "operationId": "GetCredentialsMixin0Mixin60",
     "path": "/snapshots/entities/image-registry-credentials/v1",
     "method": "get"
   },
