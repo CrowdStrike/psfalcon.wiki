@@ -1033,6 +1033,42 @@
     "method": "get"
   },
   {
+    "collection": "cloud-security-registration-aws",
+    "operationId": "cloud_registration_aws_get_accounts",
+    "path": "/cloud-security-registration-aws/entities/account/v1",
+    "method": "get"
+  },
+  {
+    "collection": "cloud-security-registration-aws",
+    "operationId": "cloud_registration_aws_create_account",
+    "path": "/cloud-security-registration-aws/entities/account/v1",
+    "method": "post"
+  },
+  {
+    "collection": "cloud-security-registration-aws",
+    "operationId": "cloud_registration_aws_delete_account",
+    "path": "/cloud-security-registration-aws/entities/account/v1",
+    "method": "delete"
+  },
+  {
+    "collection": "cloud-security-registration-aws",
+    "operationId": "cloud_registration_aws_update_account",
+    "path": "/cloud-security-registration-aws/entities/account/v1",
+    "method": "patch"
+  },
+  {
+    "collection": "cloud-security-registration-aws",
+    "operationId": "cloud_registration_aws_validate_accounts",
+    "path": "/cloud-security-registration-aws/entities/account/validate/v1",
+    "method": "post"
+  },
+  {
+    "collection": "cloud-security-registration-aws",
+    "operationId": "cloud_registration_aws_query_accounts",
+    "path": "/cloud-security-registration-aws/queries/account/v1",
+    "method": "get"
+  },
+  {
     "collection": "configuration-assessment",
     "operationId": "getCombinedAssessmentsQuery",
     "path": "/configuration-assessment/combined/assessments/v1",
@@ -3280,6 +3316,18 @@
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerRegistry"
     }
+  },
+  {
+    "collection": "csdownloads",
+    "operationId": "DownloadFile",
+    "path": "/csdownloads/entities/files/download/v1",
+    "method": "get"
+  },
+  {
+    "collection": "csdownloads",
+    "operationId": "EnumerateFile",
+    "path": "/csdownloads/entities/files/enumerate/v1",
+    "method": "get"
   },
   {
     "collection": "custom-storage",
@@ -7080,30 +7128,6 @@
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCve"
     }
-  },
-  {
-    "collection": "intercept",
-    "operationId": "UploadFileMixin0Mixin93",
-    "path": "/intercept/entities/files/v1",
-    "method": "post"
-  },
-  {
-    "collection": "intercept",
-    "operationId": "GetScanResult",
-    "path": "/intercept/entities/scans/v1",
-    "method": "get"
-  },
-  {
-    "collection": "intercept",
-    "operationId": "LaunchScan",
-    "path": "/intercept/entities/scans/v1",
-    "method": "post"
-  },
-  {
-    "collection": "intercept",
-    "operationId": "QueryScanResults",
-    "path": "/intercept/queries/scans/v1",
-    "method": "get"
   },
   {
     "collection": "custom-ioa",
@@ -10917,6 +10941,42 @@
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconQuarantineAction"
     }
+  },
+  {
+    "collection": "quickscanpro",
+    "operationId": "UploadFileMixin0Mixin93",
+    "path": "/quickscanpro/entities/files/v1",
+    "method": "post"
+  },
+  {
+    "collection": "quickscanpro",
+    "operationId": "DeleteFile",
+    "path": "/quickscanpro/entities/files/v1",
+    "method": "delete"
+  },
+  {
+    "collection": "quickscanpro",
+    "operationId": "GetScanResult",
+    "path": "/quickscanpro/entities/scans/v1",
+    "method": "get"
+  },
+  {
+    "collection": "quickscanpro",
+    "operationId": "LaunchScan",
+    "path": "/quickscanpro/entities/scans/v1",
+    "method": "post"
+  },
+  {
+    "collection": "quickscanpro",
+    "operationId": "DeleteScanResult",
+    "path": "/quickscanpro/entities/scans/v1",
+    "method": "delete"
+  },
+  {
+    "collection": "quickscanpro",
+    "operationId": "QueryScanResults",
+    "path": "/quickscanpro/queries/scans/v1",
+    "method": "get"
   },
   {
     "collection": "real-time-response-audit",
