@@ -43,7 +43,7 @@ Get-FalconAlert -Filter "data_domains:'Endpoint'" [-Detailed] [-All]
 ## REFERENCE
 ### Endpoints
 ```
-GET /alerts/queries/alerts/v1
+GET /alerts/queries/alerts/v2
 POST /alerts/entities/alerts/v2
 ```
 ### falconpy
