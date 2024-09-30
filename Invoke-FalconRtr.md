@@ -55,8 +55,8 @@ $Json = [PSCustomObject]@{ Path = 'C:\windows\system32\notepad.exe' } | ConvertT
 Invoke-FalconRtr -Command falconscript -Argument ('-Name="FileInfo" -JsonInput=```' + "'$Json'" + '```') -HostId <id>
 ```
 
-_See [Upload and execute a local script](https://github.com/CrowdStrike/psfalcon/blob/master/samples/real-time_response/upload-and-execute-a-local-script.ps1)_.
+_See [Upload and execute a local script](https://github.com/CrowdStrike/psfalcon/blob/master/samples/real-time-response/upload-and-execute-a-local-script.ps1)_.
 
-_See [Upload and execute a local script as a secondary process](https://github.com/CrowdStrike/psfalcon/blob/master/samples/real-time_response/upload-and-execute-a-local-script-as-a-secondary-process.ps1)_.
+_See [Upload and execute a local script as a secondary process](https://github.com/CrowdStrike/psfalcon/blob/master/samples/real-time-response/upload-and-execute-a-local-script-as-a-secondary-process.ps1)_.
 
 _2024-02-08: PSFalcon v2.2.6_
