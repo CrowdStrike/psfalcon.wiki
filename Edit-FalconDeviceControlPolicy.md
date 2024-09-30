@@ -142,6 +142,6 @@ Edit-FalconDeviceControlPolicy -Id <id> -Setting $Setting
 $Policy = Get-FalconDeviceControlPolicy -Id <id>
 $Policy.settings.classes.Where({ $_.id -eq 'MASS_STORAGE' }).exceptions
 ```
-_See [Create CSVs containing Device Control policy details and exceptions](https://github.com/CrowdStrike/psfalcon/blob/master/samples/policies/create-csvs-containing-device-control-policy-details-and-exceptions.ps1)._
+_See [Create CSVs containing Device Control policy details and exceptions](https://github.com/CrowdStrike/psfalcon/blob/master/samples/policy-device-control/create-csvs-containing-device-control-policy-details-and-exceptions.ps1)._
 
 _2024-09-03: PSFalcon v2.2.7_
