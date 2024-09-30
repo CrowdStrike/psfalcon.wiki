@@ -3366,6 +3366,42 @@
     "method": "get"
   },
   {
+    "collection": "custom-storage",
+    "operationId": "ListObjectsByVersion",
+    "path": "/customobjects/v1/collections/{collection_name}/{collection_version}/objects",
+    "method": "get"
+  },
+  {
+    "collection": "custom-storage",
+    "operationId": "SearchObjectsByVersion",
+    "path": "/customobjects/v1/collections/{collection_name}/{collection_version}/objects",
+    "method": "post"
+  },
+  {
+    "collection": "custom-storage",
+    "operationId": "GetVersionedObject",
+    "path": "/customobjects/v1/collections/{collection_name}/{collection_version}/objects/{object_key}",
+    "method": "get"
+  },
+  {
+    "collection": "custom-storage",
+    "operationId": "PutObjectByVersion",
+    "path": "/customobjects/v1/collections/{collection_name}/{collection_version}/objects/{object_key}",
+    "method": "put"
+  },
+  {
+    "collection": "custom-storage",
+    "operationId": "DeleteVersionedObject",
+    "path": "/customobjects/v1/collections/{collection_name}/{collection_version}/objects/{object_key}",
+    "method": "delete"
+  },
+  {
+    "collection": "custom-storage",
+    "operationId": "GetVersionedObjectMetadata",
+    "path": "/customobjects/v1/collections/{collection_name}/{collection_version}/objects/{object_key}/metadata",
+    "method": "get"
+  },
+  {
     "collection": "data-security-dspm",
     "operationId": "get_image_registry_credentials",
     "path": "/data-security-dspm/entities/image-registry-credentials/v1",
