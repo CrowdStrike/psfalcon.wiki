@@ -131,7 +131,7 @@ $Setting = @{
 }
 Edit-FalconDeviceControlPolicy -Id <id> -Setting $Setting
 ```
-_See [Add a list of combined_id exceptions to a Device Control policy](https://github.com/CrowdStrike/psfalcon/blob/master/samples/policies/add-a-list-of-combined_id-exceptions-to-a-device-control-policy.ps1)._
+_See [Add a list of combined_id exceptions to a Device Control policy](https://github.com/CrowdStrike/psfalcon/blob/master/samples/policy-device-control/add-a-list-of-combined_id-exceptions-to-a-device-control-policy.ps1)._
 ### Remove exceptions from a policy
 ```powershell
 $Setting = @{ delete_exceptions = @('id', 'id') }
