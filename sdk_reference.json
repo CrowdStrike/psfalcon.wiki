@@ -373,6 +373,12 @@
     "method": "post"
   },
   {
+    "collection": "billing-dashboards-usage",
+    "operationId": "GetSensorUsageWeekly",
+    "path": "/billing-dashboards-usage/aggregates/weekly-average/v1",
+    "method": "get"
+  },
+  {
     "collection": "cloud-connect-aws",
     "operationId": "QueryAWSAccounts",
     "path": "/cloud-connect-aws/combined/accounts/v1",
@@ -6385,6 +6391,30 @@
     "method": "get"
   },
   {
+    "collection": "humio",
+    "operationId": "StartSearchStreamingV1",
+    "path": "/humio/api/v1/repositories/{repository}/query",
+    "method": "post"
+  },
+  {
+    "collection": "humio",
+    "operationId": "StartSearchV1",
+    "path": "/humio/api/v1/repositories/{repository}/queryjobs",
+    "method": "post"
+  },
+  {
+    "collection": "humio",
+    "operationId": "GetSearchStatusV1",
+    "path": "/humio/api/v1/repositories/{repository}/queryjobs/{id}",
+    "method": "get"
+  },
+  {
+    "collection": "humio",
+    "operationId": "StopSearchV1",
+    "path": "/humio/api/v1/repositories/{repository}/queryjobs/{id}",
+    "method": "delete"
+  },
+  {
     "collection": "iac",
     "operationId": "GetCredentialsMixin0",
     "path": "/iac/entities/image-registry-credentials/v1",
@@ -6423,6 +6453,24 @@
   },
   {
     "collection": "identity-protection",
+    "operationId": "api_preempt_proxy_get_policy_rules",
+    "path": "/identity-protection/entities/policy-rules/v1",
+    "method": "get"
+  },
+  {
+    "collection": "identity-protection",
+    "operationId": "api_preempt_proxy_post_policy_rules",
+    "path": "/identity-protection/entities/policy-rules/v1",
+    "method": "post"
+  },
+  {
+    "collection": "identity-protection",
+    "operationId": "api_preempt_proxy_delete_policy_rules",
+    "path": "/identity-protection/entities/policy-rules/v1",
+    "method": "delete"
+  },
+  {
+    "collection": "identity-protection",
     "operationId": "QuerySensorsByFilter",
     "path": "/identity-protection/queries/devices/v1",
     "method": "get",
@@ -6433,6 +6481,12 @@
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIdentityHost"
     }
+  },
+  {
+    "collection": "identity-protection",
+    "operationId": "api_preempt_proxy_get_policy_rules_query",
+    "path": "/identity-protection/queries/policy-rules/v1",
+    "method": "get"
   },
   {
     "collection": "image-assessment",
@@ -10982,37 +11036,115 @@
     "collection": "quickscanpro",
     "operationId": "UploadFileMixin0Mixin93",
     "path": "/quickscanpro/entities/files/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Send-FalconQuickScanFile",
+      "synopsis": "Upload a file for submission to Falcon QuickScan Pro",
+      "description": "Requires 'QuickScan Pro: Write'. Maximum file size is 256MB.",
+      "required_parameters": [
+        {
+          "name": "Path",
+          "type": "String",
+          "description": "Path to local file"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Send-FalconQuickScanFile"
+    }
   },
   {
     "collection": "quickscanpro",
     "operationId": "DeleteFile",
     "path": "/quickscanpro/entities/files/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconQuickScanFile",
+      "synopsis": "Remove a file previously uploaded to Falcon QuickScan Pro",
+      "description": "Requires 'QuickScan Pro: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Sample identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconQuickScanFile"
+    }
   },
   {
     "collection": "quickscanpro",
     "operationId": "GetScanResult",
     "path": "/quickscanpro/entities/scans/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconQuickScan",
+      "synopsis": "Search for Falcon QuickScan Pro results",
+      "description": "Requires 'QuickScan Pro: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "<#\n.SYNOPSIS\nSearch for Falcon QuickScan Pro results\n.DESCRIPTION\nRequires 'QuickScan Pro: Read'."
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconQuickScan"
+    }
   },
   {
     "collection": "quickscanpro",
     "operationId": "LaunchScan",
     "path": "/quickscanpro/entities/scans/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconQuickScan",
+      "synopsis": "Scan a file with Falcon QuickScan Pro",
+      "description": "Requires 'QuickScan Pro: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Sha256 hash value"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconQuickScan"
+    }
   },
   {
     "collection": "quickscanpro",
     "operationId": "DeleteScanResult",
     "path": "/quickscanpro/entities/scans/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconQuickScan",
+      "synopsis": "Remove Falcon QuickScan Pro results",
+      "description": "Requires 'QuickScan Pro: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Scan identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconQuickScan"
+    }
   },
   {
     "collection": "quickscanpro",
     "operationId": "QueryScanResults",
     "path": "/quickscanpro/queries/scans/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconQuickScan",
+      "synopsis": "Search for Falcon QuickScan Pro results",
+      "description": "Requires 'QuickScan Pro: Read'.",
+      "required_parameters": [
+        {
+          "name": "Filter",
+          "type": "String",
+          "description": "Falcon Query Language expression to limit results"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconQuickScan"
+    }
   },
   {
     "collection": "real-time-response-audit",
@@ -12584,61 +12716,19 @@
     "collection": "quick-scan",
     "operationId": "GetScans",
     "path": "/scanner/entities/scans/v1",
-    "method": "get",
-    "psfalcon": {
-      "command": "Get-FalconQuickScan",
-      "synopsis": "Search for Falcon QuickScan results",
-      "description": "Requires 'Quick Scan (Falcon Intelligence): Read'.",
-      "required_parameters": [
-        {
-          "name": "Id",
-          "type": "String[]",
-          "description": "QuickScan identifier"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconQuickScan"
-    }
+    "method": "get"
   },
   {
     "collection": "quick-scan",
     "operationId": "ScanSamples",
     "path": "/scanner/entities/scans/v1",
-    "method": "post",
-    "psfalcon": {
-      "command": "New-FalconQuickScan",
-      "synopsis": "Submit a volume of files to Falcon QuickScan",
-      "description": "'Id' values (Sha256 hashes) are retrieved from files that are uploaded using 'Send-FalconSample'. Files must be\r\nuploaded before they can be used with Falcon QuickScan.\r\n\r\nTime required for analysis increases with the number of samples in a volume but usually takes less than 1 minute.\r\n\r\nRequires 'Quick Scan (Falcon Intelligence): Write'.",
-      "required_parameters": [
-        {
-          "name": "Id",
-          "type": "String[]",
-          "description": "Sha256 hash value"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconQuickScan"
-    }
+    "method": "post"
   },
   {
     "collection": "quick-scan",
     "operationId": "QuerySubmissionsMixin0",
     "path": "/scanner/queries/scans/v1",
-    "method": "get",
-    "psfalcon": [
-      {
-        "command": "Get-FalconQuickScan",
-        "synopsis": "Search for Falcon QuickScan results",
-        "description": "Requires 'Quick Scan (Falcon Intelligence): Read'.",
-        "required_parameters": [],
-        "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconQuickScan"
-      },
-      {
-        "command": "Get-FalconQuickScanQuota",
-        "synopsis": "Display monthly Falcon QuickScan quota",
-        "description": "Requires 'Quick Scan (Falcon Intelligence): Read'.",
-        "required_parameters": [],
-        "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconQuickScanQuota"
-      }
-    ]
+    "method": "get"
   },
   {
     "collection": "sensor-download",
@@ -12979,7 +13069,7 @@
   },
   {
     "collection": "cloud-snapshots",
-    "operationId": "GetCredentialsMixin0Mixin60",
+    "operationId": "GetCredentialsMixin0Mixin61",
     "path": "/snapshots/entities/image-registry-credentials/v1",
     "method": "get"
   },
