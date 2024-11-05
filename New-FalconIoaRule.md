@@ -43,4 +43,4 @@ $FieldValue = [PSCustomObject]@{
 New-FalconIoaRule -RulegroupId $Group.id -Name 'BugRule' -PatternSeverity critical -RuletypeId 5 -DispositionId 30 -FieldValue $FieldValue
 ```
 
-_2024-09-03: PSFalcon v2.2.7_
+_2024-11-05: PSFalcon v2.2.7_
