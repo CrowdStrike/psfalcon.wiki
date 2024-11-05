@@ -29,7 +29,7 @@ POST /ioarules/entities/rules/v1
 ### Create custom IOA rules
 ```powershell
 $Group = Get-FalconIoaGroup -Filter "name:'updatedRuleGroup'" -Detailed
-$FieldValue = @{
+$FieldValue = [PSCustomObject]@{
     label = 'Grandparent Image Filename'
     name = 'GrandparentImageFilename'
     type = 'excludable'
