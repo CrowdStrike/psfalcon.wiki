@@ -278,6 +278,12 @@
   },
   {
     "collection": "aspm-api-gateway",
+    "operationId": "GetIntegrationTasksMetadata",
+    "path": "/aspm-api-gateway/api/v1/integration_tasks/metadata",
+    "method": "get"
+  },
+  {
+    "collection": "aspm-api-gateway",
     "operationId": "UpdateIntegrationTask",
     "path": "/aspm-api-gateway/api/v1/integration_tasks/{ID}",
     "method": "put"
@@ -376,7 +382,14 @@
     "collection": "billing-dashboards-usage",
     "operationId": "GetSensorUsageWeekly",
     "path": "/billing-dashboards-usage/aggregates/weekly-average/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconHostAverage",
+      "synopsis": "List Falcon weekly average host count",
+      "description": "Requires 'Sensor Usage: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconHostAverage"
+    }
   },
   {
     "collection": "cloud-connect-aws",
@@ -479,12 +492,6 @@
     "operationId": "UpdateDiscoverCloudAzureAccountClientID",
     "path": "/cloud-connect-azure/entities/client-id/v1",
     "method": "patch"
-  },
-  {
-    "collection": "d4c-registration",
-    "operationId": "DiscoverCloudAzureDownloadCertificate",
-    "path": "/cloud-connect-azure/entities/download-certificate/v1",
-    "method": "get"
   },
   {
     "collection": "d4c-registration",
@@ -757,6 +764,12 @@
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconCloudAzureGroup"
     }
+  },
+  {
+    "collection": "cspm-registration",
+    "operationId": "AzureRefreshCertificate",
+    "path": "/cloud-connect-cspm-azure/entities/refresh-certificate/v1",
+    "method": "post"
   },
   {
     "collection": "cspm-registration",
@@ -1036,6 +1049,18 @@
     "collection": "d4c-registration",
     "operationId": "GetD4CGCPUserScripts",
     "path": "/cloud-connect-gcp/entities/user-scripts/v1",
+    "method": "get"
+  },
+  {
+    "collection": "cloud-security-assets",
+    "operationId": "cspm_resources_entities_get",
+    "path": "/cloud-security-assets/entities/resources/v1",
+    "method": "get"
+  },
+  {
+    "collection": "cloud-security-assets",
+    "operationId": "cspm_resources_queries",
+    "path": "/cloud-security-assets/queries/resources/v1",
     "method": "get"
   },
   {
@@ -2941,6 +2966,24 @@
   },
   {
     "collection": "falcon-container",
+    "operationId": "DownloadExportFile",
+    "path": "/container-security/entities/exports/files/v1",
+    "method": "get"
+  },
+  {
+    "collection": "falcon-container",
+    "operationId": "ReadExportJobs",
+    "path": "/container-security/entities/exports/v1",
+    "method": "get"
+  },
+  {
+    "collection": "falcon-container",
+    "operationId": "LaunchExportJob",
+    "path": "/container-security/entities/exports/v1",
+    "method": "post"
+  },
+  {
+    "collection": "falcon-container",
     "operationId": "ReadPolicies",
     "path": "/container-security/entities/image-assessment-policies/v1",
     "method": "get",
@@ -3299,6 +3342,12 @@
   },
   {
     "collection": "falcon-container",
+    "operationId": "QueryExportJobs",
+    "path": "/container-security/queries/exports/v1",
+    "method": "get"
+  },
+  {
+    "collection": "falcon-container",
     "operationId": "SearchKubernetesIoms",
     "path": "/container-security/queries/kubernetes-ioms/v1",
     "method": "get",
@@ -3321,6 +3370,76 @@
       "description": "Requires 'Falcon Container Image: Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerRegistry"
+    }
+  },
+  {
+    "collection": "correlation-rules",
+    "operationId": "combined_rules_get_v1",
+    "path": "/correlation-rules/combined/rules/v1",
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconCorrelationRule",
+      "synopsis": "Search for Falcon NGSIEM correlation rules",
+      "description": "Requires 'Correlation Rules: Read'.",
+      "required_parameters": [
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCorrelationRule"
+    }
+  },
+  {
+    "collection": "correlation-rules",
+    "operationId": "entities_rules_get_v1",
+    "path": "/correlation-rules/entities/rules/v1",
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconCorrelationRule",
+      "synopsis": "Search for Falcon NGSIEM correlation rules",
+      "description": "Requires 'Correlation Rules: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Correlation rule identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCorrelationRule"
+    }
+  },
+  {
+    "collection": "correlation-rules",
+    "operationId": "entities_rules_delete_v1",
+    "path": "/correlation-rules/entities/rules/v1",
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconCorrelationRule",
+      "synopsis": "Delete rules by IDs",
+      "description": "Requires 'Correlation Rules: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Correlation rule identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconCorrelationRule"
+    }
+  },
+  {
+    "collection": "correlation-rules",
+    "operationId": "queries_rules_get_v1",
+    "path": "/correlation-rules/queries/rules/v1",
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconCorrelationRule",
+      "synopsis": "Search for Falcon NGSIEM correlation rules",
+      "description": "Requires 'Correlation Rules: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCorrelationRule"
     }
   },
   {
@@ -3580,6 +3699,38 @@
       "description": "Requires 'CSPM registration: Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCloudIom"
+    }
+  },
+  {
+    "collection": "device-content",
+    "operationId": "entities_states_v1",
+    "path": "/device-content/entities/states/v1",
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconChannelState",
+      "synopsis": "Search for host channel content states",
+      "description": "Requires 'Device Content: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Host identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconChannelState"
+    }
+  },
+  {
+    "collection": "device-content",
+    "operationId": "queries_states_v1",
+    "path": "/device-content/queries/states/v1",
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconChannelState",
+      "synopsis": "Search for host channel content states",
+      "description": "Requires 'Device Content: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconChannelState"
     }
   },
   {
@@ -4839,6 +4990,12 @@
   },
   {
     "collection": "exposure-management",
+    "operationId": "combined_ecosystem_subsidiaries",
+    "path": "/fem/combined/ecosystem-subsidiaries/v1",
+    "method": "get"
+  },
+  {
+    "collection": "exposure-management",
     "operationId": "blob_download_external_assets",
     "path": "/fem/entities/blobs-download/v1",
     "method": "get"
@@ -4848,6 +5005,18 @@
     "operationId": "blob_preview_external_assets",
     "path": "/fem/entities/blobs-preview/v1",
     "method": "get"
+  },
+  {
+    "collection": "exposure-management",
+    "operationId": "get_ecosystem_subsidiaries",
+    "path": "/fem/entities/ecosystem-subsidiaries/v1",
+    "method": "get"
+  },
+  {
+    "collection": "exposure-management",
+    "operationId": "post_external_assets_inventory_v1",
+    "path": "/fem/entities/external-asset-inventory/v1",
+    "method": "post"
   },
   {
     "collection": "exposure-management",
@@ -4875,6 +5044,12 @@
   },
   {
     "collection": "exposure-management",
+    "operationId": "delete_external_assets",
+    "path": "/fem/entities/external-assets/v1",
+    "method": "delete"
+  },
+  {
+    "collection": "exposure-management",
     "operationId": "patch_external_assets",
     "path": "/fem/entities/external-assets/v1",
     "method": "patch",
@@ -4896,6 +5071,12 @@
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconAsset"
     }
+  },
+  {
+    "collection": "exposure-management",
+    "operationId": "query_ecosystem_subsidiaries",
+    "path": "/fem/queries/ecosystem-subsidiaries/v1",
+    "method": "get"
   },
   {
     "collection": "exposure-management",
@@ -6392,15 +6573,27 @@
   },
   {
     "collection": "humio",
-    "operationId": "StartSearchStreamingV1",
-    "path": "/humio/api/v1/repositories/{repository}/query",
-    "method": "post"
-  },
-  {
-    "collection": "humio",
     "operationId": "StartSearchV1",
     "path": "/humio/api/v1/repositories/{repository}/queryjobs",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Invoke-FalconEventSearchJob",
+      "synopsis": "Initiate search",
+      "description": "Requires 'NGSIEM: Write'.",
+      "required_parameters": [
+        {
+          "name": "Repository",
+          "type": "String",
+          "description": "Repository name"
+        },
+        {
+          "name": "Json",
+          "type": "String",
+          "description": "<#\n.SYNOPSIS\nInitiate search\n.DESCRIPTION\nRequires 'NGSIEM: Write'."
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconEventSearchJob"
+    }
   },
   {
     "collection": "humio",
@@ -6455,7 +6648,20 @@
     "collection": "identity-protection",
     "operationId": "api_preempt_proxy_get_policy_rules",
     "path": "/identity-protection/entities/policy-rules/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconIdentityRule",
+      "synopsis": "Search for Falcon Identity Protection policy rules",
+      "description": "Requires 'Identity Protection Policy Rules: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Falcon Identity Protection policy rule identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIdentityRule"
+    }
   },
   {
     "collection": "identity-protection",
@@ -6486,7 +6692,14 @@
     "collection": "identity-protection",
     "operationId": "api_preempt_proxy_get_policy_rules_query",
     "path": "/identity-protection/queries/policy-rules/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconIdentityRule",
+      "synopsis": "Search for Falcon Identity Protection policy rules",
+      "description": "Requires 'Identity Protection Policy Rules: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIdentityRule"
+    }
   },
   {
     "collection": "image-assessment",
@@ -6900,6 +7113,12 @@
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIndicator"
     }
+  },
+  {
+    "collection": "intel",
+    "operationId": "GetMalwareMitreReport",
+    "path": "/intel/entities/malware-mitre-reports/v1",
+    "method": "get"
   },
   {
     "collection": "intel",
@@ -8143,6 +8362,24 @@
     "operationId": "IngestDataV1",
     "path": "/loggingapi/entities/data-ingestion/ingest/v1",
     "method": "post"
+  },
+  {
+    "collection": "foundry-logscale",
+    "operationId": "DownloadFileV1",
+    "path": "/loggingapi/entities/lookup-files/download/v1",
+    "method": "get"
+  },
+  {
+    "collection": "foundry-logscale",
+    "operationId": "CreateFileV1",
+    "path": "/loggingapi/entities/lookup-files/v1",
+    "method": "post"
+  },
+  {
+    "collection": "foundry-logscale",
+    "operationId": "UpdateFileV1",
+    "path": "/loggingapi/entities/lookup-files/v1",
+    "method": "patch"
   },
   {
     "collection": "foundry-logscale",
@@ -9511,9 +9748,27 @@
   },
   {
     "collection": "api-integrations",
+    "operationId": "ExecuteCommandProxy",
+    "path": "/plugins/entities/execute-proxy/v1",
+    "method": "post"
+  },
+  {
+    "collection": "api-integrations",
     "operationId": "ExecuteCommand",
     "path": "/plugins/entities/execute/v1",
     "method": "post"
+  },
+  {
+    "collection": "policy",
+    "operationId": "queryCombinedContentUpdatePolicyMembers",
+    "path": "/policy/combined/content-update-members/v1",
+    "method": "get"
+  },
+  {
+    "collection": "policy",
+    "operationId": "queryCombinedContentUpdatePolicies",
+    "path": "/policy/combined/content-update/v1",
+    "method": "get"
   },
   {
     "collection": "device-control-policies",
@@ -9755,6 +10010,42 @@
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSensorUpdatePolicy"
     }
+  },
+  {
+    "collection": "policy",
+    "operationId": "performContentUpdatePoliciesAction",
+    "path": "/policy/entities/content-update-actions/v1",
+    "method": "post"
+  },
+  {
+    "collection": "policy",
+    "operationId": "setContentUpdatePoliciesPrecedence",
+    "path": "/policy/entities/content-update-precedence/v1",
+    "method": "post"
+  },
+  {
+    "collection": "policy",
+    "operationId": "getContentUpdatePolicies",
+    "path": "/policy/entities/content-update/v1",
+    "method": "get"
+  },
+  {
+    "collection": "policy",
+    "operationId": "createContentUpdatePolicies",
+    "path": "/policy/entities/content-update/v1",
+    "method": "post"
+  },
+  {
+    "collection": "policy",
+    "operationId": "deleteContentUpdatePolicies",
+    "path": "/policy/entities/content-update/v1",
+    "method": "delete"
+  },
+  {
+    "collection": "policy",
+    "operationId": "updateContentUpdatePolicies",
+    "path": "/policy/entities/content-update/v1",
+    "method": "patch"
   },
   {
     "collection": "device-control-policies",
@@ -10721,6 +11012,18 @@
     }
   },
   {
+    "collection": "policy",
+    "operationId": "queryContentUpdatePolicyMembers",
+    "path": "/policy/queries/content-update-members/v1",
+    "method": "get"
+  },
+  {
+    "collection": "policy",
+    "operationId": "queryContentUpdatePolicies",
+    "path": "/policy/queries/content-update/v1",
+    "method": "get"
+  },
+  {
     "collection": "device-control-policies",
     "operationId": "queryDeviceControlPolicyMembers",
     "path": "/policy/queries/device-control-members/v1",
@@ -11034,7 +11337,7 @@
   },
   {
     "collection": "quickscanpro",
-    "operationId": "UploadFileMixin0Mixin93",
+    "operationId": "UploadFileQuickScanPro",
     "path": "/quickscanpro/entities/files/v1",
     "method": "post",
     "psfalcon": {
