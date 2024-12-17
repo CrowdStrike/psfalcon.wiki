@@ -6649,13 +6649,59 @@
     "collection": "identity-protection",
     "operationId": "api_preempt_proxy_post_policy_rules",
     "path": "/identity-protection/entities/policy-rules/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconIdentityRule",
+      "synopsis": "Create Falcon Identity Protection policy rules",
+      "description": "Requires 'Identity Protection Policy Rules: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": ""
+        },
+        {
+          "name": "Action",
+          "type": "String",
+          "description": ""
+        },
+        {
+          "name": "Trigger",
+          "type": "String",
+          "description": ""
+        },
+        {
+          "name": "Enabled",
+          "type": "Boolean",
+          "description": ""
+        },
+        {
+          "name": "SimulationMode",
+          "type": "Boolean",
+          "description": ""
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconIdentityRule"
+    }
   },
   {
     "collection": "identity-protection",
     "operationId": "api_preempt_proxy_delete_policy_rules",
     "path": "/identity-protection/entities/policy-rules/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconIdentityRule",
+      "synopsis": "Remove Falcon Identity Protection policy rules",
+      "description": "Requires 'Identity Protection Policy Rules: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Policy rule identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconIdentityRule"
+    }
   },
   {
     "collection": "identity-protection",
@@ -10049,7 +10095,7 @@
     "path": "/policy/entities/content-update-precedence/v1",
     "method": "post",
     "psfalcon": {
-      "command": "Set-FalconContentPolicyPrecedence",
+      "command": "Set-FalconContentPrecedence",
       "synopsis": "Set Content Update policy precedence",
       "description": "All policy identifiers must be supplied in order (with the exception of the 'platform_default' policy) to define\r\npolicy precedence.\r\n\r\nRequires 'Content Update Policies: Write'.",
       "required_parameters": [
@@ -10059,7 +10105,7 @@
           "description": "Policy identifiers in desired precedence order"
         }
       ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconContentPolicyPrecedence"
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconContentPrecedence"
     }
   },
   {
@@ -10095,11 +10141,6 @@
           "name": "Name",
           "type": "String",
           "description": "Policy name"
-        },
-        {
-          "name": "PlatformName",
-          "type": "String",
-          "description": "Operating system platform"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconContentPolicy"
