@@ -3417,7 +3417,7 @@
     "method": "delete",
     "psfalcon": {
       "command": "Remove-FalconCorrelationRule",
-      "synopsis": "Delete rules by IDs",
+      "synopsis": "Remove Falcon NGSIEM correlation rules",
       "description": "Requires 'Correlation Rules: Write'.",
       "required_parameters": [
         {
@@ -3556,11 +3556,11 @@
     "path": "/delivery-settings/entities/delivery-settings/v1",
     "method": "get",
     "psfalcon": {
-      "command": "Get-FalconChannelControl",
-      "synopsis": "List Falcon channel file update control settings",
+      "command": "Get-FalconContentControl",
+      "synopsis": "List Falcon content file update control settings",
       "description": "Requires 'Channel File Control Settings: Read'.",
       "required_parameters": [],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconChannelControl"
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContentControl"
     }
   },
   {
@@ -3569,8 +3569,8 @@
     "path": "/delivery-settings/entities/delivery-settings/v1",
     "method": "post",
     "psfalcon": {
-      "command": "Set-FalconChannelControl",
-      "synopsis": "Configure Falcon channel file update control settings",
+      "command": "Set-FalconContentControl",
+      "synopsis": "Configure Falcon content file update control settings",
       "description": "Requires 'Channel File Control Settings: Write'.",
       "required_parameters": [
         {
@@ -3584,7 +3584,7 @@
           "description": "Channel file delivery cadence"
         }
       ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconChannelControl"
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconContentControl"
     }
   },
   {
@@ -3707,8 +3707,8 @@
     "path": "/device-content/entities/states/v1",
     "method": "get",
     "psfalcon": {
-      "command": "Get-FalconChannelState",
-      "synopsis": "Search for host channel content states",
+      "command": "Get-FalconContentState",
+      "synopsis": "Search for host content file states",
       "description": "Requires 'Device Content: Read'.",
       "required_parameters": [
         {
@@ -3717,7 +3717,7 @@
           "description": "Host identifier"
         }
       ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconChannelState"
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContentState"
     }
   },
   {
@@ -3726,11 +3726,11 @@
     "path": "/device-content/queries/states/v1",
     "method": "get",
     "psfalcon": {
-      "command": "Get-FalconChannelState",
-      "synopsis": "Search for host channel content states",
+      "command": "Get-FalconContentState",
+      "synopsis": "Search for host content file states",
       "description": "Requires 'Device Content: Read'.",
       "required_parameters": [],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconChannelState"
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContentState"
     }
   },
   {
@@ -6575,25 +6575,7 @@
     "collection": "humio",
     "operationId": "StartSearchV1",
     "path": "/humio/api/v1/repositories/{repository}/queryjobs",
-    "method": "post",
-    "psfalcon": {
-      "command": "Invoke-FalconEventSearchJob",
-      "synopsis": "Initiate search",
-      "description": "Requires 'NGSIEM: Write'.",
-      "required_parameters": [
-        {
-          "name": "Repository",
-          "type": "String",
-          "description": "Repository name"
-        },
-        {
-          "name": "Json",
-          "type": "String",
-          "description": "<#\n.SYNOPSIS\nInitiate search\n.DESCRIPTION\nRequires 'NGSIEM: Write'."
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconEventSearchJob"
-    }
+    "method": "post"
   },
   {
     "collection": "humio",
@@ -9762,13 +9744,39 @@
     "collection": "policy",
     "operationId": "queryCombinedContentUpdatePolicyMembers",
     "path": "/policy/combined/content-update-members/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContentPolicyMember",
+      "synopsis": "Search for Content Update policy members",
+      "description": "Requires 'Content Update Policies: Read'.",
+      "required_parameters": [
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContentPolicyMember"
+    }
   },
   {
     "collection": "policy",
     "operationId": "queryCombinedContentUpdatePolicies",
     "path": "/policy/combined/content-update/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContentPolicy",
+      "synopsis": "Search for Content Update policies",
+      "description": "Requires 'Content Update Policies: Read'.",
+      "required_parameters": [
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContentPolicy"
+    }
   },
   {
     "collection": "device-control-policies",
@@ -10015,37 +10023,125 @@
     "collection": "policy",
     "operationId": "performContentUpdatePoliciesAction",
     "path": "/policy/entities/content-update-actions/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Invoke-FalconContentPolicyAction",
+      "synopsis": "Perform actions on Content Update policies",
+      "description": "Requires 'Content Update Policies: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Action to perform"
+        },
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Policy identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconContentPolicyAction"
+    }
   },
   {
     "collection": "policy",
     "operationId": "setContentUpdatePoliciesPrecedence",
     "path": "/policy/entities/content-update-precedence/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Set-FalconContentPolicyPrecedence",
+      "synopsis": "Set Content Update policy precedence",
+      "description": "All policy identifiers must be supplied in order (with the exception of the 'platform_default' policy) to define\r\npolicy precedence.\r\n\r\nRequires 'Content Update Policies: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Policy identifiers in desired precedence order"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconContentPolicyPrecedence"
+    }
   },
   {
     "collection": "policy",
     "operationId": "getContentUpdatePolicies",
     "path": "/policy/entities/content-update/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContentPolicy",
+      "synopsis": "Search for Content Update policies",
+      "description": "Requires 'Content Update Policies: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Policy identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContentPolicy"
+    }
   },
   {
     "collection": "policy",
     "operationId": "createContentUpdatePolicies",
     "path": "/policy/entities/content-update/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconContentPolicy",
+      "synopsis": "Create Content Update policies",
+      "description": "Requires 'Content Update Policies: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Policy name"
+        },
+        {
+          "name": "PlatformName",
+          "type": "String",
+          "description": "Operating system platform"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconContentPolicy"
+    }
   },
   {
     "collection": "policy",
     "operationId": "deleteContentUpdatePolicies",
     "path": "/policy/entities/content-update/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconContentPolicy",
+      "synopsis": "Remove Content Update policies",
+      "description": "Requires 'Content Update Policies: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Policy identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconContentPolicy"
+    }
   },
   {
     "collection": "policy",
     "operationId": "updateContentUpdatePolicies",
     "path": "/policy/entities/content-update/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconContentPolicy",
+      "synopsis": "Modify Content Update policies",
+      "description": "Requires 'Content Update Policies: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Policy identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconContentPolicy"
+    }
   },
   {
     "collection": "device-control-policies",
@@ -11015,13 +11111,27 @@
     "collection": "policy",
     "operationId": "queryContentUpdatePolicyMembers",
     "path": "/policy/queries/content-update-members/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContentPolicyMember",
+      "synopsis": "Search for Content Update policy members",
+      "description": "Requires 'Content Update Policies: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContentPolicyMember"
+    }
   },
   {
     "collection": "policy",
     "operationId": "queryContentUpdatePolicies",
     "path": "/policy/queries/content-update/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContentPolicy",
+      "synopsis": "Search for Content Update policies",
+      "description": "Requires 'Content Update Policies: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContentPolicy"
+    }
   },
   {
     "collection": "device-control-policies",
