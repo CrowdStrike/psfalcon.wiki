@@ -260,6 +260,12 @@
   },
   {
     "collection": "aspm-api-gateway",
+    "operationId": "GetExecutorNodesMetadata",
+    "path": "/aspm-api-gateway/api/v1/executor_nodes/metadata",
+    "method": "get"
+  },
+  {
+    "collection": "aspm-api-gateway",
     "operationId": "DeleteExecutorNode",
     "path": "/aspm-api-gateway/api/v1/executor_nodes/{ID}",
     "method": "delete"
@@ -2805,6 +2811,12 @@
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerPackage"
     }
+  },
+  {
+    "collection": "container-packages",
+    "operationId": "ReadPackagesCombinedV2",
+    "path": "/container-security/combined/packages/v2",
+    "method": "get"
   },
   {
     "collection": "falcon-container",
@@ -6658,27 +6670,27 @@
         {
           "name": "Name",
           "type": "String",
-          "description": ""
+          "description": "Rule name"
         },
         {
           "name": "Action",
           "type": "String",
-          "description": ""
+          "description": "Rule action"
         },
         {
           "name": "Trigger",
           "type": "String",
-          "description": ""
+          "description": "Rule trigger"
         },
         {
           "name": "Enabled",
           "type": "Boolean",
-          "description": ""
+          "description": "Rule enablement status"
         },
         {
           "name": "SimulationMode",
           "type": "Boolean",
-          "description": ""
+          "description": "Enable simulation mode"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconIdentityRule"
@@ -12843,39 +12855,48 @@
     "operationId": "UpdateRulesV1",
     "path": "/recon/entities/rules/v1",
     "method": "patch",
-    "psfalcon": {
-      "command": "Edit-FalconReconRule",
-      "synopsis": "Modify a Falcon Intelligence Recon monitoring rule",
-      "description": "Requires 'Monitoring rules (Falcon Intelligence Recon): Write'.",
-      "required_parameters": [
-        {
-          "name": "Id",
-          "type": "String",
-          "description": "Monitoring rule identifier"
-        },
-        {
-          "name": "Name",
-          "type": "String",
-          "description": "Monitoring rule name"
-        },
-        {
-          "name": "Filter",
-          "type": "String",
-          "description": "Monitoring rule filter"
-        },
-        {
-          "name": "Priority",
-          "type": "String",
-          "description": "Monitoring rule priority"
-        },
-        {
-          "name": "Permission",
-          "type": "String",
-          "description": "Permission level [public: 'All Intel users', private: 'Recon Admins']"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconReconRule"
-    }
+    "psfalcon": [
+      {
+        "command": "Edit-FalconReconRule",
+        "synopsis": "Modify a Falcon Intelligence Recon monitoring rule",
+        "description": "Requires 'Monitoring rules (Falcon Intelligence Recon): Write'.",
+        "required_parameters": [
+          {
+            "name": "Id",
+            "type": "String",
+            "description": "Monitoring rule identifier"
+          },
+          {
+            "name": "Name",
+            "type": "String",
+            "description": "Monitoring rule name"
+          },
+          {
+            "name": "Filter",
+            "type": "String",
+            "description": "Monitoring rule filter"
+          },
+          {
+            "name": "Priority",
+            "type": "String",
+            "description": "Monitoring rule priority"
+          },
+          {
+            "name": "Permission",
+            "type": "String",
+            "description": "Permission level [public: 'All Intel users', private: 'Recon Admins']"
+          }
+        ],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconReconRule"
+      },
+      {
+        "command": "New-FalconReconRule",
+        "synopsis": "Create Falcon Intelligence Recon monitoring rules",
+        "description": "Requires 'Monitoring rules (Falcon Intelligence Recon): Write'.",
+        "required_parameters": [],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconReconRule"
+      }
+    ]
   },
   {
     "collection": "recon",
