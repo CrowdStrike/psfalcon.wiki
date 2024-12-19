@@ -13493,7 +13493,14 @@
     "collection": "cloud-snapshots",
     "operationId": "RegisterCspmSnapshotAccount",
     "path": "/snapshots/entities/accounts/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconSnapshotAwsAccount",
+      "synopsis": "Add an AWS account for Falcon Cloud Security snapshot scanning",
+      "description": "Requires 'Snapshot: Write'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconSnapshotAwsAccount"
+    }
   },
   {
     "collection": "cloud-snapshots",
@@ -13504,7 +13511,13 @@
       "command": "Get-FalconSnapshot",
       "synopsis": "Search for Falcon Cloud Security snapshots",
       "description": "Requires 'Snapshot: Read'.",
-      "required_parameters": [],
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Falcon Cloud Security snapshot identifier"
+        }
+      ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSnapshot"
     }
   },
@@ -13546,7 +13559,14 @@
     "collection": "cloud-snapshots",
     "operationId": "GetCredentialsMixin0Mixin61",
     "path": "/snapshots/entities/image-registry-credentials/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconSnapshotCredential",
+      "synopsis": "Gets the registry credentials",
+      "description": "Requires 'Snapshot Scanner Image Download: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSnapshotCredential"
+    }
   },
   {
     "collection": "cloud-snapshots",
