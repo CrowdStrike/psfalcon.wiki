@@ -18,7 +18,7 @@ Requires 'Snapshot: Read'.
 Get-FalconSnapshot [[-Filter] <String>] [[-Sort] <String>] [[-Limit] <Int32>] [-Offset <Int32>] [-All] [-Total] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
-Get-FalconSnapshot [-Id <String[]>] [-WhatIf] [-Confirm] [<CommonParameters>]
+Get-FalconSnapshot -Id <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ## REFERENCE
 ### Endpoints
@@ -30,4 +30,4 @@ GET /snapshots/entities/deployments/v1
 [ReadDeploymentsCombined](https://github.com/CrowdStrike/falconpy/wiki/cloud-snapshots#ReadDeploymentsCombined)<BR>[ReadDeploymentsEntities](https://github.com/CrowdStrike/falconpy/wiki/cloud-snapshots#ReadDeploymentsEntities)
 ## USAGE
 
-_2024-09-03: PSFalcon v2.2.7_
+_2024-12-19: PSFalcon v2.2.8_

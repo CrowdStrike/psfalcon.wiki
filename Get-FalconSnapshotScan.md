@@ -9,7 +9,7 @@ Requires 'Snapshot: Read'.
 |Id|String[]|Asset identifier||||X|X|
 ## SYNTAX
 ```powershell
-Get-FalconSnapshotScan -Id <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
+Get-FalconSnapshotScan [-Id] <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ## REFERENCE
 ### Endpoints
@@ -20,4 +20,4 @@ GET /snapshots/entities/scanreports/v1
 [GetScanReport](https://github.com/CrowdStrike/falconpy/wiki/cloud-snapshots#GetScanReport)
 ## USAGE
 
-_2024-09-03: PSFalcon v2.2.7_
+_2024-12-19: PSFalcon v2.2.8_

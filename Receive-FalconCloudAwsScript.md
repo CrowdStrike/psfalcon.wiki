@@ -15,12 +15,15 @@ Requires 'CSPM registration: Read'.
 |CustomRole|String|Custom IAM role to be use during registration||||||
 |BehaviorAssessment|Boolean|Enable behavior assessment||||||
 |SensorManagement|Boolean|Enable sensor management||||||
-|ExistingCloudtrail|Boolean|Use existing Cloudtraile||||||
+|ExistingCloudtrail|Boolean|Use existing Cloudtrail||||||
+|DspmEnabled|Boolean|Enable DSPM||||||
+|DspmRole|String|DSPM role||||||
+|DspmRegion|String[]|||||||
 |Path|String|Destination path||||||
 |Force|Switch|Overwrite existing file when present||||||
 ## SYNTAX
 ```powershell
-Receive-FalconCloudAwsScript [[-Id] <String[]>] [[-OrganizationId] <String>] [[-Template] <String>] [[-Account] <String[]>] [[-AccountType] <String>] [[-AwsProfile] <String>] [[-CustomRole] <String>] [[-BehaviorAssessment] <Boolean>] [[-SensorManagement] <Boolean>] [[-ExistingCloudtrail] <Boolean>] [-Path] <String> [-Force] [-WhatIf] [-Confirm] [<CommonParameters>]
+Receive-FalconCloudAwsScript [[-Id] <String[]>] [[-OrganizationId] <String>] [[-Template] <String>] [[-Account] <String[]>] [[-AccountType] <String>] [[-AwsProfile] <String>] [[-CustomRole] <String>] [[-BehaviorAssessment] <Boolean>] [[-SensorManagement] <Boolean>] [[-ExistingCloudtrail] <Boolean>] [[-DspmEnabled] <Boolean>] [[-DspmRole] <String>] [[-DspmRegion] <String[]>] [-Path] <String> [-Force] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ## REFERENCE
 ### Endpoints
@@ -31,4 +34,4 @@ GET /cloud-connect-cspm-aws/entities/user-scripts-download/v1
 [GetCSPMAwsAccountScriptsAttachment](https://github.com/CrowdStrike/falconpy/wiki/cspm-registration#GetCSPMAwsAccountScriptsAttachment)
 ## USAGE
 
-_2024-09-03: PSFalcon v2.2.7_
+_2024-12-19: PSFalcon v2.2.8_

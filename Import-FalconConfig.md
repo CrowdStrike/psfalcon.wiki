@@ -12,8 +12,8 @@ parameters are included.
 |----|----|-----------|---|---|-------|--------|--------------|
 |Path|String|FalconConfig archive path||||||
 |AssignExisting|Switch|Assign existing host groups with identical names to imported items||||||
-|ModifyDefault|String[]|Modify specified 'platform_default' policies to match import|||`DeviceControlPolicy`<BR>`PreventionPolicy`<BR>`ResponsePolicy`<BR>`SensorUpdatePolicy`|||
-|ModifyExisting|String[]|Modify existing specified items to match import|||`DeviceControlPolicy`<BR>`FileVantagePolicy`<BR>`FileVantageRuleGroup`<BR>`FirewallGroup`<BR>`FirewallPolicy`<BR>`HostGroup`<BR>`IoaExclusion`<BR>`IoaGroup`<BR>`Ioc`<BR>`MlExclusion`<BR>`PreventionPolicy`<BR>`ResponsePolicy`<BR>`Script`<BR>`SensorUpdatePolicy`<BR>`SvExclusion`|||
+|ModifyDefault|String[]|Modify specified 'platform_default' policies to match import|||`ContentPolicy`<BR>`DeviceControlPolicy`<BR>`PreventionPolicy`<BR>`ResponsePolicy`<BR>`SensorUpdatePolicy`|||
+|ModifyExisting|String[]|Modify existing specified items to match import|||`ContentPolicy`<BR>`DeviceControlPolicy`<BR>`FileVantagePolicy`<BR>`FileVantageRuleGroup`<BR>`FirewallGroup`<BR>`FirewallPolicy`<BR>`HostGroup`<BR>`IoaExclusion`<BR>`IoaGroup`<BR>`Ioc`<BR>`MlExclusion`<BR>`PreventionPolicy`<BR>`ResponsePolicy`<BR>`Script`<BR>`SensorUpdatePolicy`<BR>`SvExclusion`|||
 ## SYNTAX
 ```powershell
 Import-FalconConfig [-Path] <String> [-AssignExisting] [-ModifyDefault <String[]>] [-ModifyExisting <String[]>] [-WhatIf] [-Confirm] [<CommonParameters>]
@@ -58,4 +58,4 @@ If `ModifyDefault` is not specified, `platform_default` policies will not be mod
 
 _See [Export-FalconConfig](Export-FalconConfig)_.
 
-_2024-09-03: PSFalcon v2.2.7_
+_2024-12-19: PSFalcon v2.2.8_

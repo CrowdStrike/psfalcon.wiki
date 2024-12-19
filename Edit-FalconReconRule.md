@@ -15,9 +15,10 @@ Requires 'Monitoring rules (Falcon Intelligence Recon): Write'.
 |BreachMonitoring|Boolean|Monitor for breach data||||||
 |BreachMonitorOnly|Boolean|Monitor only for breach data.  Must be accompanied by BreachMonitoring: True.||||||
 |SubstringMatching|Boolean|Monitor for substring matches. Only available for the 'Typosquatting' topic.||||||
+|MatchOnTsqResultType|String[]|Monitor for basedomains and/or subdomains. Only available for the 'Typosquatting' topic.|||`basedomains`<BR>`subdomains`|||
 ## SYNTAX
 ```powershell
-Edit-FalconReconRule [-Id] <String> [-Name] <String> [-Filter] <String> [-Priority] <String> [-Permission] <String> [[-BreachMonitoring] <Boolean>] [[-BreachMonitorOnly] <Boolean>] [[-SubstringMatching] <Boolean>] [-WhatIf] [-Confirm] [<CommonParameters>]
+Edit-FalconReconRule [-Id] <String> [-Name] <String> [-Filter] <String> [-Priority] <String> [-Permission] <String> [[-BreachMonitoring] <Boolean>] [[-BreachMonitorOnly] <Boolean>] [[-SubstringMatching] <Boolean>] [[-MatchOnTsqResultType] <String[]>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
 Edit-FalconReconRule -InputObject <Object[]> [-WhatIf] [-Confirm] [<CommonParameters>]
@@ -49,4 +50,4 @@ $Array = @(
 Edit-FalconReconRule -Array $Array
 ```
 
-_2024-09-03: PSFalcon v2.2.7_
+_2024-12-19: PSFalcon v2.2.8_

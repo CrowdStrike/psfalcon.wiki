@@ -15,6 +15,7 @@ Requires 'Monitoring rules (Falcon Intelligence Recon): Write'.
 |BreachMonitoring|Boolean|Monitor for breach data||||||
 |BreachMonitorOnly|Boolean|Monitor only for breach data.  Must be accompanied by BreachMonitoring: True.||||||
 |SubstringMatching|Boolean|Monitor for substring matches. Only available for the 'Typosquatting' topic.||||||
+|MatchOnTsqResultType|String[]|Monitor for basedomains and/or subdomains. Only available for the 'Typosquatting' topic.|||`basedomains`<BR>`subdomains`|||
 |OriginatingTemplateId|String|Identifier of originating rule template, if based on one||||||
 ## SYNTAX
 ```powershell
@@ -23,13 +24,17 @@ New-FalconReconRule [-Name] <String> [-Topic] <String> [-Filter] <String> [-Prio
 ```powershell
 New-FalconReconRule -InputObject <Object[]> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
+```powershell
+New-FalconReconRule [[-MatchOnTsqResultType] <String[]>] [-WhatIf] [-Confirm] [<CommonParameters>]
+```
 ## REFERENCE
 ### Endpoints
 ```
+PATCH /recon/entities/rules/v1
 POST /recon/entities/rules/v1
 ```
 ### falconpy
-[CreateRulesV1](https://github.com/CrowdStrike/falconpy/wiki/recon#CreateRulesV1)
+[CreateRulesV1](https://github.com/CrowdStrike/falconpy/wiki/recon#CreateRulesV1)<BR>[UpdateRulesV1](https://github.com/CrowdStrike/falconpy/wiki/recon#UpdateRulesV1)
 ## USAGE
 ### Creating a monitoring rule
 ```powershell
@@ -56,4 +61,4 @@ $Array = @(
 New-FalconReconRule -Array $Array
 ```
 
-_2024-09-03: PSFalcon v2.2.7_
+_2024-12-19: PSFalcon v2.2.8_
