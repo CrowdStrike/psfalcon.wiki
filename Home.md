@@ -19,4 +19,4 @@ Individual commands and their required permissions are listed in their relevant 
 * [Export](Export-FalconConfig) configured items, then [restore or re-create](Import-FalconConfig) them
 * [Example code](Code-Examples) to help with building scripts using PowerShell and PSFalcon
 * [Samples](https://github.com/CrowdStrike/psfalcon/tree/master/samples) designed to fulfill various goals using PSFalcon
-* Send PSFalcon objects to [Humio or a webhook](Third-party-ingestion)
+* Send PSFalcon objects to [LogScale/NGSIEM](Script-logging) or a [webhook](Third-party-ingestion)
