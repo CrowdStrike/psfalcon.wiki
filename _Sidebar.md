@@ -13,7 +13,6 @@
     + [Content Update Policies](Content-Update-Policies)
     + [Correlation Rules](Correlation-Rules)
     + [CSPM registration](CSPM-registration)
-    + [CSV creation](CSV-creation)
     + [Custom IOA rules](Custom-IOA-rules)
     + [Detections](Detections)
     + [Device Content](Device-Content)
@@ -75,6 +74,7 @@
     + [Zero Trust Assessment](Zero-Trust-Assessment)
 * __Other Commands__
     + [Configuration Import/Export](Configuration-Import-Export)
+    + [CSV creation](CSV-creation)
     + [Indicator Graph](Indicator-Graph)
     + [Module detail](Module-detail)
     + [Script logging](Script-logging)
