@@ -83,7 +83,6 @@
     + [Code Examples](Code-Examples)
     + [Samples](https://github.com/CrowdStrike/psfalcon/tree/master/samples)
 * __CrowdStrike SDKs__
-    + [PSFalcon](https://github.com/CrowdStrike/psfalcon/wiki) - PowerShell
     + [FalconPy](https://github.com/CrowdStrike/falconpy/wiki) - Python 3
     + [goFalcon](https://pkg.go.dev/github.com/crowdstrike/gofalcon) - Go
     + [Rusty Falcon](https://docs.rs/rusty_falcon/latest/rusty_falcon) - Rust
