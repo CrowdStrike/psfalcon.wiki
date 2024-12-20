@@ -92,7 +92,7 @@ Json.
 ```powershell
 <command> [-Detailed] [-All] | ConvertTo-Json -Depth 16 | Out-File -FilePath .\example.json
 ```
-If dealing with simple results, `Export-FalconReport` creates a modified `[PSCustomObject]` that will work within
+If dealing with simple results, [Export-FalconReport](https://github.com/CrowdStrike/psfalcon/wiki/Export-FalconReport) creates a modified `[PSCustomObject]` that will work within
 a CSV.
 ```powershell
 <command> [-Detailed] [-All] | Export-FalconReport -Path .\example.csv
