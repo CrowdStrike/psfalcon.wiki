@@ -74,7 +74,6 @@
     + [Workflow](Workflow)
     + [Zero Trust Assessment](Zero-Trust-Assessment)
 * __Other Commands__
-    + [Authorization](Authorization)
     + [Configuration Import/Export](Configuration-Import-Export)
     + [Indicator Graph](Indicator-Graph)
     + [Module detail](Module-detail)
