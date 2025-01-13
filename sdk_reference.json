@@ -1059,13 +1059,13 @@
   },
   {
     "collection": "cloud-security-assets",
-    "operationId": "cspm_resources_entities_get",
+    "operationId": "cloud_security_assets_entities_get",
     "path": "/cloud-security-assets/entities/resources/v1",
     "method": "get"
   },
   {
     "collection": "cloud-security-assets",
-    "operationId": "cspm_resources_queries",
+    "operationId": "cloud_security_assets_queries",
     "path": "/cloud-security-assets/queries/resources/v1",
     "method": "get"
   },
@@ -3424,6 +3424,12 @@
   },
   {
     "collection": "correlation-rules",
+    "operationId": "entities_rules_post_v1",
+    "path": "/correlation-rules/entities/rules/v1",
+    "method": "post"
+  },
+  {
+    "collection": "correlation-rules",
     "operationId": "entities_rules_delete_v1",
     "path": "/correlation-rules/entities/rules/v1",
     "method": "delete",
@@ -3598,6 +3604,36 @@
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconContentControl"
     }
+  },
+  {
+    "collection": "deployment-coordinator",
+    "operationId": "CombinedReleaseNotesV1",
+    "path": "/deployment-coordinator/combined/release-notes/v1",
+    "method": "get"
+  },
+  {
+    "collection": "deployment-coordinator",
+    "operationId": "CombinedReleasesV1Mixin0",
+    "path": "/deployment-coordinator/combined/releases/v1",
+    "method": "get"
+  },
+  {
+    "collection": "deployment-coordinator",
+    "operationId": "GetDeploymentsExternalV1",
+    "path": "/deployment-coordinator/entities/deployments/external/v1",
+    "method": "get"
+  },
+  {
+    "collection": "deployment-coordinator",
+    "operationId": "GetEntityIDsByQueryPOST",
+    "path": "/deployment-coordinator/entities/release-notes/GET/v1",
+    "method": "post"
+  },
+  {
+    "collection": "deployment-coordinator",
+    "operationId": "QueryReleaseNotesV1",
+    "path": "/deployment-coordinator/queries/release-notes/v1",
+    "method": "get"
   },
   {
     "collection": "detects",
@@ -8405,12 +8441,6 @@
   },
   {
     "collection": "foundry-logscale",
-    "operationId": "DownloadFileV1",
-    "path": "/loggingapi/entities/lookup-files/download/v1",
-    "method": "get"
-  },
-  {
-    "collection": "foundry-logscale",
     "operationId": "CreateFileV1",
     "path": "/loggingapi/entities/lookup-files/v1",
     "method": "post"
@@ -9416,7 +9446,7 @@
     "psfalcon": {
       "command": "Request-FalconToken",
       "synopsis": "Request an OAuth2 access token",
-      "description": "If successful, your credentials ('ClientId', 'ClientSecret', 'MemberCid' and 'Cloud'/'CustomUrl'/'Hostname') and\r\ntoken are cached for re-use.\r\n\r\nIf an active OAuth2 access token is due to expire in less than 60 seconds, a new token will automatically be\r\nrequested using your cached credentials.\r\n\r\nThe 'Collector' parameter allows for the submission of a [System.Collections.Hashtable] object containing the\r\nparameters included with a 'Register-FalconEventCollector' command ('Path', 'Token' and 'Enable') in order to\r\nlog an initial OAuth2 access token request.",
+      "description": "If successful, your credentials ('ClientId', 'ClientSecret', 'MemberCid' and 'Cloud'/'CustomUrl'/'Hostname') and\r\ntoken are cached for re-use.\r\n\r\nIf an active OAuth2 access token is due to expire in less than 240 seconds, a new token will automatically\r\nbe requested using your cached credentials.\r\n\r\nThe 'Collector' parameter allows for the submission of a [System.Collections.Hashtable] object containing the\r\nparameters included with a 'Register-FalconEventCollector' command ('Path', 'Token' and 'Enable') in order to\r\nlog an initial OAuth2 access token request.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Request-FalconToken"
     }
