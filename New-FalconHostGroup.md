@@ -38,6 +38,6 @@ New-FalconHostGroup -GroupType dynamic -Name 'Dynamic group' -Description 'examp
 ```powershell
 New-FalconHostGroup -GroupType static -Name 'Test Group 45' -Description 'A demo group'
 ```
-_See [Create a host group and add a list of devices by hostname](https://github.com/CrowdStrike/psfalcon/blob/master/samples/host_groups/create-a-host-group-and-add-a-list-of-devices-by-hostname.ps1)._
+_See [Create a host group and add a list of devices by hostname](https://github.com/CrowdStrike/psfalcon/blob/master/samples/devices/create-a-host-group-and-add-a-list-of-devices-by-hostname.ps1)._
 
 _2024-09-03: PSFalcon v2.2.7_
