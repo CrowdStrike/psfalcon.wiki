@@ -13,6 +13,12 @@
   },
   {
     "collection": "alerts",
+    "operationId": "PostCombinedAlertsV1",
+    "path": "/alerts/combined/alerts/v1",
+    "method": "post"
+  },
+  {
+    "collection": "alerts",
     "operationId": "PostEntitiesAlertsV1",
     "path": "/alerts/entities/alerts/v1",
     "method": "post"
@@ -1104,6 +1110,12 @@
     "operationId": "cloud_registration_aws_query_accounts",
     "path": "/cloud-security-registration-aws/queries/account/v1",
     "method": "get"
+  },
+  {
+    "collection": "cloud-security-registration-azure",
+    "operationId": "cloud_registration_azure_download_script",
+    "path": "/cloud-security-registration-azure/entities/scripts/v1",
+    "method": "post"
   },
   {
     "collection": "configuration-assessment",
@@ -3405,6 +3417,12 @@
   },
   {
     "collection": "correlation-rules",
+    "operationId": "entities_rule_versions_delete_v1",
+    "path": "/correlation-rules/entities/rule-versions/v1",
+    "method": "delete"
+  },
+  {
+    "collection": "correlation-rules",
     "operationId": "entities_rules_get_v1",
     "path": "/correlation-rules/entities/rules/v1",
     "method": "get",
@@ -3446,6 +3464,12 @@
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconCorrelationRule"
     }
+  },
+  {
+    "collection": "correlation-rules",
+    "operationId": "entities_rules_patch_v1",
+    "path": "/correlation-rules/entities/rules/v1",
+    "method": "patch"
   },
   {
     "collection": "correlation-rules",
@@ -6135,6 +6159,11 @@
           "name": "Enabled",
           "type": "Boolean",
           "description": "Rule group status"
+        },
+        {
+          "name": "Platform",
+          "type": "String",
+          "description": "Operating system platform [default: windows]"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconFirewallGroup"
@@ -6202,6 +6231,11 @@
           "name": "Enabled",
           "type": "Boolean",
           "description": "Rule group status"
+        },
+        {
+          "name": "Platform",
+          "type": "String",
+          "description": "Operating system platform [default: windows]"
         },
         {
           "name": "Validate",
@@ -8413,6 +8447,12 @@
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerAzureScript"
     }
+  },
+  {
+    "collection": "lambdas",
+    "operationId": "GetCombinedVulnerabilitiesSARIF",
+    "path": "/lambdas/combined/vulnerabilities/sarif/v1",
+    "method": "get"
   },
   {
     "collection": "foundry-logscale",
@@ -14242,6 +14282,12 @@
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconWorkflowAction"
     }
+  },
+  {
+    "collection": "workflows",
+    "operationId": "WorkflowActivitiesContentCombined",
+    "path": "/workflows/combined/activity-content/v1",
+    "method": "get"
   },
   {
     "collection": "workflows",
