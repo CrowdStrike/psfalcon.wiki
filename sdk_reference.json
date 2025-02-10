@@ -15,7 +15,25 @@
     "collection": "alerts",
     "operationId": "PostCombinedAlertsV1",
     "path": "/alerts/combined/alerts/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Get-FalconAlert",
+      "synopsis": "Search for alerts",
+      "description": "Requires 'Alerts: Read'.",
+      "required_parameters": [
+        {
+          "name": "Filter",
+          "type": "String",
+          "description": "Falcon Query Language expression to limit results"
+        },
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconAlert"
+    }
   },
   {
     "collection": "alerts",
@@ -90,6 +108,36 @@
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconAlert"
     }
+  },
+  {
+    "collection": "application-security",
+    "operationId": "ExecuteFunctionDataQueryCount",
+    "path": "/application-security/aggregates/query-function-data-count/v1",
+    "method": "get"
+  },
+  {
+    "collection": "application-security",
+    "operationId": "ExecuteFunctionsQueryCount",
+    "path": "/application-security/aggregates/query-functions-count/v1",
+    "method": "get"
+  },
+  {
+    "collection": "application-security",
+    "operationId": "ExecuteFunctionDataQuery",
+    "path": "/application-security/combined/query-function-data/v1",
+    "method": "get"
+  },
+  {
+    "collection": "application-security",
+    "operationId": "ExecuteFunctionsQueryOvertime",
+    "path": "/application-security/combined/query-functions-overtime/v1",
+    "method": "get"
+  },
+  {
+    "collection": "application-security",
+    "operationId": "ExecuteFunctionsQuery",
+    "path": "/application-security/combined/query-functions/v1",
+    "method": "get"
   },
   {
     "collection": "archives",
@@ -245,6 +293,18 @@
     "operationId": "UpsertBusinessApplications",
     "path": "/aspm-api-gateway/api/v1/business_applications",
     "method": "put"
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "GetCloudSecurityIntegrationState",
+    "path": "/aspm-api-gateway/api/v1/cloud_security_config",
+    "method": "get"
+  },
+  {
+    "collection": "aspm-api-gateway",
+    "operationId": "SetCloudSecurityIntegrationState",
+    "path": "/aspm-api-gateway/api/v1/cloud_security_config",
+    "method": "post"
   },
   {
     "collection": "aspm-api-gateway",
@@ -1067,13 +1127,33 @@
     "collection": "cloud-security-assets",
     "operationId": "cloud_security_assets_entities_get",
     "path": "/cloud-security-assets/entities/resources/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconCloudAsset",
+      "synopsis": "Search for Falcon Cloud Security assets",
+      "description": "Requires 'Cloud Security API Assets: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Asset identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCloudAsset"
+    }
   },
   {
     "collection": "cloud-security-assets",
     "operationId": "cloud_security_assets_queries",
     "path": "/cloud-security-assets/queries/resources/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconCloudAsset",
+      "synopsis": "Search for Falcon Cloud Security assets",
+      "description": "Requires 'Cloud Security API Assets: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCloudAsset"
+    }
   },
   {
     "collection": "cloud-security-registration-aws",
@@ -14277,7 +14357,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconWorkflowAction",
-      "synopsis": "Search for Falcon Fusion workflow actions",
+      "synopsis": "Search for Falcon Fusion SOAR workflow actions",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconWorkflowAction"
@@ -14287,7 +14367,20 @@
     "collection": "workflows",
     "operationId": "WorkflowActivitiesContentCombined",
     "path": "/workflows/combined/activity-content/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconWorkflowAction",
+      "synopsis": "Search for Falcon Fusion SOAR workflow actions",
+      "description": "Requires 'Workflow: Read'.",
+      "required_parameters": [
+        {
+          "name": "Library",
+          "type": "Switch",
+          "description": "<#\r\n.SYNOPSIS\r\nSearch for Falcon Fusion SOAR workflow actions\r\n.DESCRIPTION\r\nRequires 'Workflow: Read'."
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconWorkflowAction"
+    }
   },
   {
     "collection": "workflows",
@@ -14296,7 +14389,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconWorkflow",
-      "synopsis": "Search for Falcon Fusion workflows",
+      "synopsis": "Search for Falcon Fusion SOAR workflows",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconWorkflow"
@@ -14309,7 +14402,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconWorkflow",
-      "synopsis": "Search for Falcon Fusion workflows",
+      "synopsis": "Search for Falcon Fusion SOAR workflows",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [
         {
@@ -14328,7 +14421,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconWorkflowTrigger",
-      "synopsis": "Search for Falcon Fusion workflow triggers",
+      "synopsis": "Search for Falcon Fusion SOAR workflow triggers",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconWorkflowTrigger"
@@ -14341,7 +14434,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Export-FalconWorkflow",
-      "synopsis": "Export a Falcon Fusion workflow YAML",
+      "synopsis": "Export a Falcon Fusion SOAR workflow YAML",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [
         {
@@ -14360,13 +14453,13 @@
     "method": "post",
     "psfalcon": {
       "command": "Import-FalconWorkflow",
-      "synopsis": "Import a Falcon Fusion workflow YAML",
+      "synopsis": "Import a Falcon Fusion SOAR workflow YAML",
       "description": "Requires 'Workflow: Write'.",
       "required_parameters": [
         {
           "name": "Path",
           "type": "String",
-          "description": "Path to Falcon Fusion workflow YAML"
+          "description": "Path to Falcon Fusion SOAR workflow YAML"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Import-FalconWorkflow"
@@ -14391,7 +14484,7 @@
     "method": "post",
     "psfalcon": {
       "command": "Invoke-FalconWorkflow",
-      "synopsis": "Execute an on-demand Falcon Fusion workflow",
+      "synopsis": "Execute an on-demand Falcon Fusion SOAR workflow",
       "description": "Requires 'Workflow: Write'.",
       "required_parameters": [
         {
@@ -14415,7 +14508,7 @@
     "method": "post",
     "psfalcon": {
       "command": "Redo-FalconWorkflow",
-      "synopsis": "Resume or retry a failed Falcon Fusion workflow execution",
+      "synopsis": "Resume or retry a failed Falcon Fusion SOAR workflow execution",
       "description": "Requires 'Workflow: Write'.",
       "required_parameters": [
         {
@@ -14434,7 +14527,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconWorkflow",
-      "synopsis": "Search for Falcon Fusion workflows",
+      "synopsis": "Search for Falcon Fusion SOAR workflows",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [
         {
@@ -14458,7 +14551,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconWorkflowInput",
-      "synopsis": "Retrieve information about Falcon Fusion workflow human inputs",
+      "synopsis": "Retrieve information about Falcon Fusion SOAR workflow human inputs",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [
         {
