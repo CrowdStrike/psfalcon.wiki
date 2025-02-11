@@ -2444,6 +2444,30 @@
   },
   {
     "collection": "container-packages",
+    "operationId": "ReadPackagesByImageCount",
+    "path": "/container-security/aggregates/packages/by-image-count/v1",
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContainerCount",
+      "synopsis": "List resource counts from Falcon Cloud Security",
+      "description": "Requires 'Falcon Container Image: Read'.",
+      "required_parameters": [
+        {
+          "name": "Resource",
+          "type": "String",
+          "value": "packages"
+        },
+        {
+          "name": "Type",
+          "type": "String",
+          "value": "by-image-count"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContainerCount"
+    }
+  },
+  {
+    "collection": "container-packages",
     "operationId": "ReadPackagesCountByZeroDay",
     "path": "/container-security/aggregates/packages/count-by-zero-day/v1",
     "method": "get",
@@ -3524,7 +3548,40 @@
     "collection": "correlation-rules",
     "operationId": "entities_rules_post_v1",
     "path": "/correlation-rules/entities/rules/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconCorrelationRule",
+      "synopsis": "Create Falcon NGSIEM correlation rules",
+      "description": "Requires 'Correlation Rules: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Correlation rule name"
+        },
+        {
+          "name": "Severity",
+          "type": "Int32",
+          "description": "Correlation rule severity"
+        },
+        {
+          "name": "Search",
+          "type": "Object",
+          "description": "Search properties ('filter', 'lookback', 'outcome', 'trigger_mode')"
+        },
+        {
+          "name": "Operation",
+          "type": "Object",
+          "description": "Operation properties ('schedule', 'start_on', 'stop_on')"
+        },
+        {
+          "name": "Status",
+          "type": "String",
+          "description": "Correlation rule status"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconCorrelationRule"
+    }
   },
   {
     "collection": "correlation-rules",
@@ -3549,7 +3606,20 @@
     "collection": "correlation-rules",
     "operationId": "entities_rules_patch_v1",
     "path": "/correlation-rules/entities/rules/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconCorrelationRule",
+      "synopsis": "Modify Falcon NGSIEM correlation rules",
+      "description": "Requires 'Correlation Rules: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Correlation rule identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconCorrelationRule"
+    }
   },
   {
     "collection": "correlation-rules",
