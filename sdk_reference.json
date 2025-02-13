@@ -3521,12 +3521,6 @@
   },
   {
     "collection": "correlation-rules",
-    "operationId": "entities_rule_versions_delete_v1",
-    "path": "/correlation-rules/entities/rule-versions/v1",
-    "method": "delete"
-  },
-  {
-    "collection": "correlation-rules",
     "operationId": "entities_rules_get_v1",
     "path": "/correlation-rules/entities/rules/v1",
     "method": "get",
@@ -13777,7 +13771,7 @@
   },
   {
     "collection": "cloud-snapshots",
-    "operationId": "GetCredentialsMixin0Mixin61",
+    "operationId": "GetCredentialsMixin0Mixin60",
     "path": "/snapshots/entities/image-registry-credentials/v1",
     "method": "get",
     "psfalcon": {
