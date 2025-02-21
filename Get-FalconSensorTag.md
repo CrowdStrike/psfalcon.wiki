@@ -15,9 +15,8 @@ Get-FalconSensorTag [-Id] <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ## USAGE
 ### Retrieving Sensor grouping tags
-`Get-FalconSensorTag` uses Real-time Response to retrieve tags from the target host(s).
 ```powershell
-Get-FalconSensorTag -Id <id>, <id> -Tag tag1, tag2 [-QueueOffline]
+Get-FalconSensorTag -Id <id>, <id>
 ```
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-02-21: PSFalcon v2.2.7_
