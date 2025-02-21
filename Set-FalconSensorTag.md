@@ -24,4 +24,4 @@ Set-FalconSensorTag [-Tag] <String[]> [[-QueueOffline] <Boolean>] [-Id] <String[
 Set-FalconSensorTag -Id <id>, <id> -Tag SensorGroupingTags/tag1, SensorGroupingTags/tag2 [-QueueOffline]
 ```
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-02-21: PSFalcon v2.2.7_
