@@ -88,5 +88,13 @@ $Family = ($Rule | Where-Object { $_.name -eq 'my target rule' }).family
 $Index = $Group.rule_ids.IndexOf($Family)
 Edit-FalconFirewallGroup -Id $Group.id -DiffOperation @{ op = 'replace'; path = "/rules/$Index/name"; value = 'my new rule name' }
 ```
-
-_2024-09-03: PSFalcon v2.2.7_
+### Enable all of the disabled rules inside of a group
+```powershell
+$Group = Get-FalconFirewallGroup -Filter "name:'my_group'" -Detailed
+$Rule = Get-FalconFirewallRule -Id $Group.rule_ids
+$Diff = @($Rule).foreach{
+  if ($_.enabled -eq $false) { @{ op = 'replace'; path = "/rules/$($Rule.IndexOf($_))/enabled"; value = $true }}
+}
+if ($Diff) { Edit-FalconFirewallGroup -Id $Group.id -DiffOperation $Diff }
+```
+_2025-03-28: PSFalcon v2.2.8_
