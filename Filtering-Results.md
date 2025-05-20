@@ -25,6 +25,8 @@ Comparison operators can be combined, depending on context.
 * `>`: Occurred after following value
 * `!`: Does not include following value
 * `*`: Include following value as partial match
+* `~`: Text match following value and ignore spaces, case, and punctuation
+
 ```powershell
 -Filter "last_seen:>'YYYY-MM-DD'"
 ```
@@ -35,7 +37,10 @@ Comparison operators can be combined, depending on context.
 -Filter "hostname:!'EXAMPLE-PC'"
 ```
 ```powershell
--Filter "name:*'*partial*'"
+-Filter "name:*'*partial'"
+```
+```powershell
+-Filter "name:~'partial*'"
 ```
 ```powershell
 -Filter "assigned_to_uid:null"
