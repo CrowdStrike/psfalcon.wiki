@@ -58,7 +58,7 @@ enclosed in quotes.
 -Filter "name:['My','Example']"
 ```
 ## Timestamps
-Timestamp filters use ISO 8601 format (`YYYY-MM-DDTHH:mm:ss.sssZ`). The timezone is always UTC (as denoted by "Z").
+Timestamp filters use ISO 8601 format (`YYYY-MM-DDTHH:mm:ss.sssZ`). The timezone is always UTC (as denoted by `Z`).
 
 When entering a timestamp value, the full timestamp is not required. You can supply various full and partial date
 and time combinations.
