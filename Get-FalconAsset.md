@@ -97,5 +97,8 @@ Get-FalconAsset -Filter "entity_type:'managed'+product_type_desc:'Workstation'+p
 ```powershell
 Get-FalconAsset -Id <id>, <id>
 ```
-
-_2024-09-03: PSFalcon v2.2.7_
+### List assets found by Falcon Network Scanning
+```powershell
+Get-FalconAsset -Filter "entity_type:'unsupported'+data_providers:'Falcon network scan'" -Detailed -All
+```
+_2025-06-04: PSFalcon v2.2.8_
