@@ -36,4 +36,4 @@ Find-FalconDuplicate | Export-Csv .\duplicates.csv
 ```
 _See [Find duplicate hosts and hide them](https://github.com/CrowdStrike/psfalcon/blob/master/samples/devices/find-duplicate-hosts-and-hide-them.ps1)._
 
-_2023-04-25: PSFalcon v2.2.5_
+_2025-07-02: PSFalcon v2.2.8_
