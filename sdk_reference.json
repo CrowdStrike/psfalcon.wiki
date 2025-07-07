@@ -5323,6 +5323,12 @@
     "collection": "falcon-complete-dashboard",
     "operationId": "QueryAlertIdsByFilter",
     "path": "/falcon-complete-dashboards/queries/alerts/v1",
+    "method": "get"
+  },
+  {
+    "collection": "falcon-complete-dashboard",
+    "operationId": "QueryAlertIdsByFilterV2",
+    "path": "/falcon-complete-dashboards/queries/alerts/v2",
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconCompleteAlert",
@@ -5331,12 +5337,6 @@
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCompleteAlert"
     }
-  },
-  {
-    "collection": "falcon-complete-dashboard",
-    "operationId": "QueryAlertIdsByFilterV2",
-    "path": "/falcon-complete-dashboards/queries/alerts/v2",
-    "method": "get"
   },
   {
     "collection": "falcon-complete-dashboard",
