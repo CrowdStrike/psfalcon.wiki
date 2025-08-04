@@ -49,7 +49,11 @@ Get-FalconIndicator -Id <id>, <id>
 ```powershell
 Get-FalconIndicator -Filter "last_updated:>=1427846400" -Sort "last_updated|asc" -Detailed [-All]
 ```
-### Search for specific domain indicators
+### Search a specific domain indicator
+```powershell
+Get-FalconIndicator -Filter "type:'domain'+indicator:'example.com'" -Detailed
+```
+### Search for multiple domain indicators
 ```powershell
 Get-FalconIndicator -Filter "type:'domain'+indicator:['example.com','example2.com']" -Detailed
 ```
