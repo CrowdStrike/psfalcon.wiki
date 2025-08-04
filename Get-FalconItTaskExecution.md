@@ -2,7 +2,7 @@
 ## SYNOPSIS
 Search for Falcon for IT task executions
 ## DESCRIPTION
-Requires 'IT Automation - Tasks Executions: Read'.
+Requires 'IT Automation - Task Executions: Read'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
