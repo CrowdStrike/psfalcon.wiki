@@ -44,15 +44,4 @@ Get-FalconAlert -Filter "data_domains:'Endpoint'" [-Detailed] [-All]
 ```powershell
 Get-FalconAlert -Filter "assigned_to_name:'Example Username'" [-Detailed] [-All]
 ```
-## REFERENCE
-### Endpoints
-```
-GET /alerts/queries/alerts/v2
-POST /alerts/entities/alerts/v2
-```
-### falconpy
-[GetQueriesAlertsV1](https://github.com/CrowdStrike/falconpy/wiki/alerts#GetQueriesAlertsV1)<BR>[PostEntitiesAlertsV2](https://github.com/CrowdStrike/falconpy/wiki/alerts#PostEntitiesAlertsV2)
-## USAGE
-
-
-_2024-09-03: PSFalcon v2.2.7_
+_2025-08-14: PSFalcon v2.2.7_
