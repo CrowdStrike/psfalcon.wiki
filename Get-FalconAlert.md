@@ -32,13 +32,17 @@ POST /alerts/entities/alerts/v2
 ### falconpy
 [GetQueriesAlertsV2](https://github.com/CrowdStrike/falconpy/wiki/alerts#GetQueriesAlertsV2)<BR>[PostEntitiesAlertsV2](https://github.com/CrowdStrike/falconpy/wiki/alerts#PostEntitiesAlertsV2)
 ## USAGE
-### Get Identity Alerts
+### Find identity alerts
 ```powershell
 Get-FalconAlert -Filter "data_domains:'Identity'" [-Detailed] [-All]
 ```
-### Get Endpoint Alerts
+### Find endpoint alerts
 ```powershell
 Get-FalconAlert -Filter "data_domains:'Endpoint'" [-Detailed] [-All]
+```
+### Find alerts assigned to a user
+```powershell
+Get-FalconAlert -Filter "assigned_to_name:'Example Username'" [-Detailed] [-All]
 ```
 ## REFERENCE
 ### Endpoints
