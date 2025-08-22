@@ -31,7 +31,11 @@ PATCH /policy/entities/sensor-update/v2
 $Id = Get-FalconSensorUpdatePolicy -Filter "name:'my_policy'"
 Edit-FalconSensorUpdatePolicy -Id $Id -Setting @{ build = '12345' }
 ```
-
+### Change the variant build of a Linux sensor update policy
+```powershell
+$Id = Get-FalconSensorUpdatePolicy -Filter "name:'my_policy'+platform_name:'Linux'"
+Edit-FalconSensorUpdatePolicy -Id $Id -Setting @{ variants = @(@{ build = '12345'; sensor_version = '1.2.345'; platform = 'LinuxArm64'; stage = 'prod' })}
+```
 _See [Get-FalconBuild](Get-FalconBuild)._
 
 _See [Modify the build of a Sensor Update policy by name](https://github.com/CrowdStrike/psfalcon/blob/master/samples/policies/modify-the-build-of-a-sensor-update-policy-by-name.ps1)._
