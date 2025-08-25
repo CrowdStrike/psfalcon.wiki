@@ -15,7 +15,25 @@
     "collection": "alerts",
     "operationId": "PostCombinedAlertsV1",
     "path": "/alerts/combined/alerts/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Get-FalconAlert",
+      "synopsis": "Search for alerts",
+      "description": "Requires 'Alerts: Read'.",
+      "required_parameters": [
+        {
+          "name": "Filter",
+          "type": "String",
+          "description": "Falcon Query Language expression to limit results"
+        },
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconAlert"
+    }
   },
   {
     "collection": "alerts",
@@ -587,19 +605,63 @@
     "collection": "case-files",
     "operationId": "combined_file_details_get_v1",
     "path": "/case-files/combined/file-details/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseFile",
+      "synopsis": "Search for files in Falcon NGSIEM cases",
+      "description": "Requires 'Cases: Read'.",
+      "required_parameters": [
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseFile"
+    }
   },
   {
     "collection": "case-files",
     "operationId": "entities_file_details_get_v1",
     "path": "/case-files/entities/file-details/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseFile",
+      "synopsis": "Search for files in Falcon NGSIEM cases",
+      "description": "Requires 'Cases: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Case file identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseFile"
+    }
   },
   {
     "collection": "case-files",
     "operationId": "entities_file_details_patch_v1",
     "path": "/case-files/entities/file-details/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconNgsCaseFile",
+      "synopsis": "Modify the description of a file in a Falcon NGSIEM case",
+      "description": "Requires 'Cases: Write'.",
+      "required_parameters": [
+        {
+          "name": "Description",
+          "type": "String",
+          "description": "Case file description"
+        },
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Case file identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconNgsCaseFile"
+    }
   },
   {
     "collection": "case-files",
@@ -611,7 +673,20 @@
     "collection": "case-files",
     "operationId": "entities_files_download_get_v1",
     "path": "/case-files/entities/files/download/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Receive-FalconNgsCaseFile",
+      "synopsis": "Download files from Falcon NGSIEM cases",
+      "description": "Requires 'Cases: Read'.\r\n\r\nProviding multiple identifiers will be bunded into a ZIP archive.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Case file identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconNgsCaseFile"
+    }
   },
   {
     "collection": "case-files",
@@ -623,19 +698,46 @@
     "collection": "case-files",
     "operationId": "entities_files_upload_post_v1",
     "path": "/case-files/entities/files/upload/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Send-FalconNgsCaseFile",
+      "synopsis": "Upload a file to a Falcon NGSIEM case",
+      "description": "Requires 'Cases: Write'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Send-FalconNgsCaseFile"
+    }
   },
   {
     "collection": "case-files",
     "operationId": "entities_files_delete_v1",
     "path": "/case-files/entities/files/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconNgsCaseFile",
+      "synopsis": "Remove files from a Falcon NGSIEM case",
+      "description": "Requires 'Cases: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Case file identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconNgsCaseFile"
+    }
   },
   {
     "collection": "case-files",
     "operationId": "queries_file_details_get_v1",
     "path": "/case-files/queries/file-details/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseFile",
+      "synopsis": "Search for files in Falcon NGSIEM cases",
+      "description": "Requires 'Cases: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseFile"
+    }
   },
   {
     "collection": "casemgmt",
@@ -659,115 +761,332 @@
     "collection": "casemgmt",
     "operationId": "entities_fields_get_v1",
     "path": "/casemgmt/entities/fields/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseField",
+      "synopsis": "Search for Falcon NGSIEM case fields",
+      "description": "Requires 'Case Templates: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Field identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseField"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_notification_groups_get_v1",
     "path": "/casemgmt/entities/notification-groups/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseNotificationGroup",
+      "synopsis": "Search for Falcon NGSIEM case notification groups",
+      "description": "Requires 'Case Templates: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Notification group identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseNotificationGroup"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_notification_groups_post_v1",
     "path": "/casemgmt/entities/notification-groups/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconNgsCaseNotificationGroup",
+      "synopsis": "Create a Falcon NGSIEM case notification group",
+      "description": "Requires 'Case Templates: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Notification group name"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconNgsCaseNotificationGroup"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_notification_groups_delete_v1",
     "path": "/casemgmt/entities/notification-groups/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconNgsCaseNotificationGroup",
+      "synopsis": "Remove Falcon NGSIEM case notification groups",
+      "description": "Requires 'Case Templates: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Notification group identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconNgsCaseNotificationGroup"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_notification_groups_patch_v1",
     "path": "/casemgmt/entities/notification-groups/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconNgsCaseNotificationGroup",
+      "synopsis": "Modify a Falcon NGSIEM case notification group",
+      "description": "Requires 'Case Templates: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Notification group identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconNgsCaseNotificationGroup"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_slas_get_v1",
     "path": "/casemgmt/entities/slas/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseSla",
+      "synopsis": "Search for Falcon NGSIEM case SLAs",
+      "description": "Requires 'Case Templates: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "SLA identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseSla"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_slas_post_v1",
     "path": "/casemgmt/entities/slas/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconNgsCaseSla",
+      "synopsis": "Create a Falcon NGSIEM case SLA",
+      "description": "Requires 'Case Templates: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "SLA name"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconNgsCaseSla"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_slas_delete_v1",
     "path": "/casemgmt/entities/slas/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconNgsCaseSla",
+      "synopsis": "Remove Falcon NGSIEM case SLAs",
+      "description": "Requires 'Case Templates: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "SLA identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconNgsCaseSla"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_slas_patch_v1",
     "path": "/casemgmt/entities/slas/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconNgsCaseSla",
+      "synopsis": "Modify a Falcon NGSIEM case SLA",
+      "description": "Requires 'Case Templates: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "SLA identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconNgsCaseSla"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_template_snapshots_get_v1",
     "path": "/casemgmt/entities/template-snapshots/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseTemplateSnapshot",
+      "synopsis": "Search for Falcon NGSIEM case template snapshots",
+      "description": "Requires 'Case Templates: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Case template snapshot identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseTemplateSnapshot"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_templates_get_v1",
     "path": "/casemgmt/entities/templates/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseTemplate",
+      "synopsis": "Search for Falcon NGSIEM case templates",
+      "description": "Requires 'Case Templates: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Case template identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseTemplate"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_templates_post_v1",
     "path": "/casemgmt/entities/templates/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconNgsCaseTemplate",
+      "synopsis": "Create a Falcon NGSIEM case template",
+      "description": "Requires 'Case Templates: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Case template name"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconNgsCaseTemplate"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_templates_delete_v1",
     "path": "/casemgmt/entities/templates/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconNgsCaseTemplate",
+      "synopsis": "Remove Falcon NGSIEM case templates",
+      "description": "Requires 'Case Templates: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Case template identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconNgsCaseTemplate"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "entities_templates_patch_v1",
     "path": "/casemgmt/entities/templates/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconNgsCaseTemplate",
+      "synopsis": "Modify a Falcon NGSIEM case template",
+      "description": "Requires 'Case Templates: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Case template identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconNgsCaseTemplate"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "queries_fields_get_v1",
     "path": "/casemgmt/queries/fields/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseField",
+      "synopsis": "Search for Falcon NGSIEM case fields",
+      "description": "Requires 'Case Templates: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseField"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "queries_notification_groups_get_v1",
     "path": "/casemgmt/queries/notification-groups/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseNotificationGroup",
+      "synopsis": "Search for Falcon NGSIEM case notification groups",
+      "description": "Requires 'Case Templates: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseNotificationGroup"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "queries_slas_get_v1",
     "path": "/casemgmt/queries/slas/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseSla",
+      "synopsis": "Search for Falcon NGSIEM case SLAs",
+      "description": "Requires 'Case Templates: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseSla"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "queries_template_snapshots_get_v1",
     "path": "/casemgmt/queries/template-snapshots/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseTemplateSnapshot",
+      "synopsis": "Search for Falcon NGSIEM case template snapshots",
+      "description": "Requires 'Case Templates: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseTemplateSnapshot"
+    }
   },
   {
     "collection": "casemgmt",
     "operationId": "queries_templates_get_v1",
     "path": "/casemgmt/queries/templates/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCaseTemplate",
+      "synopsis": "Search for Falcon NGSIEM case templates",
+      "description": "Requires 'Case Templates: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCaseTemplate"
+    }
   },
   {
     "collection": "cases",
@@ -779,25 +1098,92 @@
     "collection": "cases",
     "operationId": "entities_case_tags_post_v1",
     "path": "/cases/entities/case-tags/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Add-FalconNgsCaseTag",
+      "synopsis": "Add tags to a Falcon NGSIEM case",
+      "description": "Requires 'Cases: Write'.",
+      "required_parameters": [
+        {
+          "name": "Tag",
+          "type": "String[]",
+          "description": "One or more tag values"
+        },
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Case identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Add-FalconNgsCaseTag"
+    }
   },
   {
     "collection": "cases",
     "operationId": "entities_case_tags_delete_v1",
     "path": "/cases/entities/case-tags/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconNgsCaseTag",
+      "synopsis": "Remove tags from a Falcon NGSIEM case",
+      "description": "Requires 'Cases: Write'.",
+      "required_parameters": [
+        {
+          "name": "Tag",
+          "type": "String[]",
+          "description": "One or more tag values"
+        },
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Case identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconNgsCaseTag"
+    }
   },
   {
     "collection": "cases",
     "operationId": "entities_cases_put_v2",
     "path": "/cases/entities/cases/v2",
-    "method": "put"
+    "method": "put",
+    "psfalcon": {
+      "command": "New-FalconNgsCase",
+      "synopsis": "Create a Falcon NGSIEM case",
+      "description": "Requires 'Cases: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Case name"
+        },
+        {
+          "name": "Severity",
+          "type": "String",
+          "description": "Case severity"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconNgsCase"
+    }
   },
   {
     "collection": "cases",
     "operationId": "entities_cases_post_v2",
     "path": "/cases/entities/cases/v2",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Get-FalconNgsCase",
+      "synopsis": "Search for Falcon NGSIEM cases",
+      "description": "Requires 'Cases: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Case identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCase"
+    }
   },
   {
     "collection": "cases",
@@ -815,7 +1201,14 @@
     "collection": "cases",
     "operationId": "queries_cases_get_v1",
     "path": "/cases/queries/cases/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsCase",
+      "synopsis": "Search for Falcon NGSIEM cases",
+      "description": "Requires 'Cases: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsCase"
+    }
   },
   {
     "collection": "cloud-connect-aws",
@@ -1552,13 +1945,33 @@
     "collection": "cloud-security-assets",
     "operationId": "cloud_security_assets_entities_get",
     "path": "/cloud-security-assets/entities/resources/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconCloudAsset",
+      "synopsis": "Search for Falcon Cloud Security assets",
+      "description": "Requires 'Cloud Security API Assets: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Asset identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCloudAsset"
+    }
   },
   {
     "collection": "cloud-security-assets",
     "operationId": "cloud_security_assets_queries",
     "path": "/cloud-security-assets/queries/resources/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconCloudAsset",
+      "synopsis": "Search for Falcon Cloud Security assets",
+      "description": "Requires 'Cloud Security API Assets: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCloudAsset"
+    }
   },
   {
     "collection": "cloud-security-compliance",
@@ -1570,6 +1983,18 @@
     "collection": "cloud-security-compliance",
     "operationId": "cloud_compliance_rule_posture_summaries",
     "path": "/cloud-security-compliance/entities/rule-posture-summaries/v1",
+    "method": "get"
+  },
+  {
+    "collection": "cloud-security-evaluations",
+    "operationId": "cspm_evaluations_iom_entities",
+    "path": "/cloud-security-evaluations/entities/ioms/v1",
+    "method": "get"
+  },
+  {
+    "collection": "cloud-security-evaluations",
+    "operationId": "cspm_evaluations_iom_queries",
+    "path": "/cloud-security-evaluations/queries/ioms/v1",
     "method": "get"
   },
   {
@@ -3852,7 +4277,7 @@
         {
           "name": "Enabled",
           "type": "Boolean",
-          "description": "Policy enablement"
+          "description": "Policy enablement status"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconContainerPolicy"
@@ -4173,6 +4598,12 @@
     "collection": "correlation-rules",
     "operationId": "combined_rules_get_v1",
     "path": "/correlation-rules/combined/rules/v1",
+    "method": "get"
+  },
+  {
+    "collection": "correlation-rules",
+    "operationId": "combined_rules_get_v2",
+    "path": "/correlation-rules/combined/rules/v2",
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconCorrelationRule",
@@ -4190,15 +4621,22 @@
   },
   {
     "collection": "correlation-rules",
-    "operationId": "combined_rules_get_v2",
-    "path": "/correlation-rules/combined/rules/v2",
-    "method": "get"
-  },
-  {
-    "collection": "correlation-rules",
     "operationId": "entities_latest_rules_get_v1",
     "path": "/correlation-rules/entities/latest-rules/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconCorrelationRule",
+      "synopsis": "Search for Falcon NGSIEM correlation rules",
+      "description": "Requires 'Correlation Rules: Read'.",
+      "required_parameters": [
+        {
+          "name": "RuleId",
+          "type": "String[]",
+          "description": "Correlation 'rule_id' (latest version only)"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCorrelationRule"
+    }
   },
   {
     "collection": "correlation-rules",
@@ -4222,7 +4660,20 @@
     "collection": "correlation-rules",
     "operationId": "entities_rule_versions_delete_v1",
     "path": "/correlation-rules/entities/rule-versions/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconCorrelationRule",
+      "synopsis": "Remove Falcon NGSIEM correlation rules",
+      "description": "Requires 'Correlation Rules: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Correlation rule identifier (specific version)"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconCorrelationRule"
+    }
   },
   {
     "collection": "correlation-rules",
@@ -4234,26 +4685,46 @@
     "collection": "correlation-rules",
     "operationId": "entities_rules_get_v1",
     "path": "/correlation-rules/entities/rules/v1",
-    "method": "get",
-    "psfalcon": {
-      "command": "Get-FalconCorrelationRule",
-      "synopsis": "Search for Falcon NGSIEM correlation rules",
-      "description": "Requires 'Correlation Rules: Read'.",
-      "required_parameters": [
-        {
-          "name": "Id",
-          "type": "String[]",
-          "description": "Correlation rule identifier"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCorrelationRule"
-    }
+    "method": "get"
   },
   {
     "collection": "correlation-rules",
     "operationId": "entities_rules_post_v1",
     "path": "/correlation-rules/entities/rules/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconCorrelationRule",
+      "synopsis": "Create Falcon NGSIEM correlation rules",
+      "description": "Requires 'Correlation Rules: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Correlation rule name"
+        },
+        {
+          "name": "Severity",
+          "type": "Int32",
+          "description": "Correlation rule severity"
+        },
+        {
+          "name": "Search",
+          "type": "Object",
+          "description": "An object containing 'search' properties ('filter', 'lookback', 'outcome', 'trigger_mode', 'use_ingest_time')"
+        },
+        {
+          "name": "Operation",
+          "type": "Object",
+          "description": "An object containing 'operation' properties ('schedule', 'start_on', 'stop_on')"
+        },
+        {
+          "name": "Status",
+          "type": "String",
+          "description": "Correlation rule status"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconCorrelationRule"
+    }
   },
   {
     "collection": "correlation-rules",
@@ -4266,9 +4737,9 @@
       "description": "Requires 'Correlation Rules: Write'.",
       "required_parameters": [
         {
-          "name": "Id",
+          "name": "RuleId",
           "type": "String[]",
-          "description": "Correlation rule identifier"
+          "description": "Correlation 'rule_id' (all versions)"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconCorrelationRule"
@@ -4278,18 +4749,50 @@
     "collection": "correlation-rules",
     "operationId": "entities_rules_patch_v1",
     "path": "/correlation-rules/entities/rules/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconCorrelationRule",
+      "synopsis": "Modify Falcon NGSIEM correlation rules",
+      "description": "Requires 'Correlation Rules: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Correlation 'rule_id' (specific version)"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconCorrelationRule"
+    }
   },
   {
     "collection": "correlation-rules",
     "operationId": "entities_rules_get_v2",
     "path": "/correlation-rules/entities/rules/v2",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconCorrelationRule",
+      "synopsis": "Search for Falcon NGSIEM correlation rules",
+      "description": "Requires 'Correlation Rules: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Correlation rule identifier (specific version)"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCorrelationRule"
+    }
   },
   {
     "collection": "correlation-rules",
     "operationId": "queries_rules_get_v1",
     "path": "/correlation-rules/queries/rules/v1",
+    "method": "get"
+  },
+  {
+    "collection": "correlation-rules",
+    "operationId": "queries_rules_get_v2",
+    "path": "/correlation-rules/queries/rules/v2",
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconCorrelationRule",
@@ -4300,9 +4803,9 @@
     }
   },
   {
-    "collection": "correlation-rules",
-    "operationId": "queries_rules_get_v2",
-    "path": "/correlation-rules/queries/rules/v2",
+    "collection": "csdownloads",
+    "operationId": "FetchFilesDownloadInfo",
+    "path": "/csdownloads/combined/files-download/v1",
     "method": "get"
   },
   {
@@ -4508,20 +5011,7 @@
     "collection": "detects",
     "operationId": "UpdateDetectsByIdsV2",
     "path": "/detects/entities/detects/v2",
-    "method": "patch",
-    "psfalcon": {
-      "command": "Edit-FalconDetection",
-      "synopsis": "Modify detections",
-      "description": "Requires 'Detections: Write'.",
-      "required_parameters": [
-        {
-          "name": "Id",
-          "type": "String[]",
-          "description": "Detection identifier"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDetection"
-    }
+    "method": "patch"
   },
   {
     "collection": "detects",
@@ -4571,20 +5061,7 @@
     "collection": "detects",
     "operationId": "GetDetectSummaries",
     "path": "/detects/entities/summaries/GET/v1",
-    "method": "post",
-    "psfalcon": {
-      "command": "Get-FalconDetection",
-      "synopsis": "Search for detections",
-      "description": "Requires 'Detections: Read'.",
-      "required_parameters": [
-        {
-          "name": "Id",
-          "type": "String[]",
-          "description": "Detection identifier"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDetection"
-    }
+    "method": "post"
   },
   {
     "collection": "detects",
@@ -4596,14 +5073,7 @@
     "collection": "detects",
     "operationId": "QueryDetects",
     "path": "/detects/queries/detects/v1",
-    "method": "get",
-    "psfalcon": {
-      "command": "Get-FalconDetection",
-      "synopsis": "Search for detections",
-      "description": "Requires 'Detections: Read'.",
-      "required_parameters": [],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDetection"
-    }
+    "method": "get"
   },
   {
     "collection": "detects",
@@ -4654,7 +5124,25 @@
     "collection": "hosts",
     "operationId": "CombinedHiddenDevicesByFilter",
     "path": "/devices/combined/devices-hidden/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconHost",
+      "synopsis": "Search for hosts",
+      "description": "Requires 'Hosts: Read' plus related permission(s) for 'Include' selection(s).",
+      "required_parameters": [
+        {
+          "name": "Hidden",
+          "type": "Switch",
+          "description": "Restrict search to 'hidden' hosts"
+        },
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconHost"
+    }
   },
   {
     "collection": "hosts",
@@ -4714,7 +5202,20 @@
     "collection": "hosts",
     "operationId": "CombinedDevicesByFilter",
     "path": "/devices/combined/devices/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconHost",
+      "synopsis": "Search for hosts",
+      "description": "Requires 'Hosts: Read' plus related permission(s) for 'Include' selection(s).",
+      "required_parameters": [
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconHost"
+    }
   },
   {
     "collection": "host-group",
@@ -5524,6 +6025,12 @@
     "collection": "falcon-complete-dashboard",
     "operationId": "QueryAlertIdsByFilter",
     "path": "/falcon-complete-dashboards/queries/alerts/v1",
+    "method": "get"
+  },
+  {
+    "collection": "falcon-complete-dashboard",
+    "operationId": "QueryAlertIdsByFilterV2",
+    "path": "/falcon-complete-dashboards/queries/alerts/v2",
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconCompleteAlert",
@@ -5532,12 +6039,6 @@
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCompleteAlert"
     }
-  },
-  {
-    "collection": "falcon-complete-dashboard",
-    "operationId": "QueryAlertIdsByFilterV2",
-    "path": "/falcon-complete-dashboards/queries/alerts/v2",
-    "method": "get"
   },
   {
     "collection": "falcon-complete-dashboard",
@@ -5569,14 +6070,7 @@
     "collection": "falcon-complete-dashboard",
     "operationId": "QueryDetectionIdsByFilter",
     "path": "/falcon-complete-dashboards/queries/detects/v1",
-    "method": "get",
-    "psfalcon": {
-      "command": "Get-FalconCompleteDetection",
-      "synopsis": "Search for Falcon Complete detections",
-      "description": "Requires 'Falcon Complete Dashboards: Read'.",
-      "required_parameters": [],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCompleteDetection"
-    }
+    "method": "get"
   },
   {
     "collection": "falcon-complete-dashboard",
@@ -5801,13 +6295,7 @@
       "command": "New-FalconSubmission",
       "synopsis": "Submit a sample to the Falcon Intelligence Sandbox",
       "description": "'Sha256' values are retrieved from files that are uploaded using 'Send-FalconSample'. Files must be uploaded\r\nbefore they can be provided to the Falcon Intelligence Sandbox.\r\n\r\nRequires 'Sandbox (Falcon Intelligence): Write'.",
-      "required_parameters": [
-        {
-          "name": "EnvironmentId",
-          "type": "String",
-          "description": "Analysis environment"
-        }
-      ],
+      "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconSubmission"
     }
   },
@@ -5933,7 +6421,20 @@
     "collection": "exposure-management",
     "operationId": "combined_ecosystem_subsidiaries",
     "path": "/fem/combined/ecosystem-subsidiaries/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconSubsidiary",
+      "synopsis": "Search for subsidiaries in Falcon Discover",
+      "description": "Requires 'Falcon Discover: Read'.",
+      "required_parameters": [
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSubsidiary"
+    }
   },
   {
     "collection": "exposure-management",
@@ -5951,13 +6452,39 @@
     "collection": "exposure-management",
     "operationId": "get_ecosystem_subsidiaries",
     "path": "/fem/entities/ecosystem-subsidiaries/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconSubsidiary",
+      "synopsis": "Search for subsidiaries in Falcon Discover",
+      "description": "Requires 'Falcon Discover: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Subsidiary identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSubsidiary"
+    }
   },
   {
     "collection": "exposure-management",
     "operationId": "post_external_assets_inventory_v1",
     "path": "/fem/entities/external-asset-inventory/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconAsset",
+      "synopsis": "Add external assets to Falcon Discover",
+      "description": "Requires 'Falcon Discover: Write'.",
+      "required_parameters": [
+        {
+          "name": "Asset",
+          "type": "Object",
+          "description": "An object containing asset properties"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconAsset"
+    }
   },
   {
     "collection": "exposure-management",
@@ -5987,7 +6514,25 @@
     "collection": "exposure-management",
     "operationId": "delete_external_assets",
     "path": "/fem/entities/external-assets/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconAsset",
+      "synopsis": "Remove external assets from Falcon Discover",
+      "description": "Requires 'Falcon Discover: Write'.",
+      "required_parameters": [
+        {
+          "name": "Comment",
+          "type": "String",
+          "description": "Audit log comment"
+        },
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Asset identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconAsset"
+    }
   },
   {
     "collection": "exposure-management",
@@ -6017,12 +6562,25 @@
     "collection": "exposure-management",
     "operationId": "query_ecosystem_subsidiaries",
     "path": "/fem/queries/ecosystem-subsidiaries/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconSubsidiary",
+      "synopsis": "Search for subsidiaries in Falcon Discover",
+      "description": "Requires 'Falcon Discover: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSubsidiary"
+    }
   },
   {
     "collection": "exposure-management",
     "operationId": "query_external_assets",
     "path": "/fem/queries/external-assets/v1",
+    "method": "get"
+  },
+  {
+    "collection": "exposure-management",
+    "operationId": "query_external_assets_v2",
+    "path": "/fem/queries/external-assets/v2",
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconAsset",
@@ -6037,12 +6595,6 @@
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconAsset"
     }
-  },
-  {
-    "collection": "exposure-management",
-    "operationId": "query_external_assets_v2",
-    "path": "/fem/queries/external-assets/v2",
-    "method": "get"
   },
   {
     "collection": "filevantage",
@@ -7033,7 +7585,12 @@
         {
           "name": "Enabled",
           "type": "Boolean",
-          "description": "Rule group status"
+          "description": "Rule group enablement status"
+        },
+        {
+          "name": "Platform",
+          "type": "String",
+          "description": "Operating system platform [default: windows]"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconFirewallGroup"
@@ -7100,7 +7657,12 @@
         {
           "name": "Enabled",
           "type": "Boolean",
-          "description": "Rule group status"
+          "description": "Rule group enablement status"
+        },
+        {
+          "name": "Platform",
+          "type": "String",
+          "description": "Operating system platform [default: windows]"
         },
         {
           "name": "Validate",
@@ -7504,7 +8066,25 @@
     "collection": "humio",
     "operationId": "GetLookupV1",
     "path": "/humio/api/v1/repositories/{repository}/files/{filename}",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Receive-FalconNgsLookupFile",
+      "synopsis": "Download a Falcon NGSIEM lookup file",
+      "description": "Requires 'NGSIEM: Read'.",
+      "required_parameters": [
+        {
+          "name": "Repository",
+          "type": "String",
+          "description": "Repository name"
+        },
+        {
+          "name": "Filename",
+          "type": "String",
+          "description": "Lookup file name"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconNgsLookupFile"
+    }
   },
   {
     "collection": "humio",
@@ -7552,13 +8132,33 @@
     "collection": "hunting",
     "operationId": "GetIntelligenceQueries",
     "path": "/hunting/entities/intelligence-queries/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconCaoQuery",
+      "synopsis": "Search intelligence queries that match the provided conditions",
+      "description": "Requires 'CAO Hunting: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "<#\r\n.SYNOPSIS\r\nSearch intelligence queries that match the provided conditions\r\n.DESCRIPTION\r\nRequires 'CAO Hunting: Read'."
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCaoQuery"
+    }
   },
   {
     "collection": "hunting",
     "operationId": "SearchIntelligenceQueries",
     "path": "/hunting/queries/intelligence-queries/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconCaoQuery",
+      "synopsis": "Search intelligence queries that match the provided conditions",
+      "description": "Requires 'CAO Hunting: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCaoQuery"
+    }
   },
   {
     "collection": "iac",
@@ -8055,7 +8655,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconActor",
-      "synopsis": "Search for threat actors",
+      "synopsis": "Search for Falcon Intelligence threat actors",
       "description": "Requires 'Actors (Falcon Intelligence): Read'.",
       "required_parameters": [
         {
@@ -8074,7 +8674,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconIndicator",
-      "synopsis": "Search for intelligence indicators",
+      "synopsis": "Search for Falcon Intelligence indicators",
       "description": "Requires 'Indicators (Falcon Intelligence): Read'.",
       "required_parameters": [
         {
@@ -8090,7 +8690,20 @@
     "collection": "intel",
     "operationId": "QueryMalwareEntities",
     "path": "/intel/combined/malware/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconMalwareFamily",
+      "synopsis": "Search for Falcon Intelligence malware families",
+      "description": "Requires 'Malware Families (Falcon Intelligence): Read'.",
+      "required_parameters": [
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconMalwareFamily"
+    }
   },
   {
     "collection": "intel",
@@ -8099,7 +8712,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconIntel",
-      "synopsis": "Search for intelligence reports",
+      "synopsis": "Search for Falcon Intelligence reports",
       "description": "Requires 'Reports (Falcon Intelligence): Read'.",
       "required_parameters": [
         {
@@ -8118,7 +8731,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconActor",
-      "synopsis": "Search for threat actors",
+      "synopsis": "Search for Falcon Intelligence threat actors",
       "description": "Requires 'Actors (Falcon Intelligence): Read'.",
       "required_parameters": [
         {
@@ -8137,7 +8750,7 @@
     "method": "post",
     "psfalcon": {
       "command": "Get-FalconIndicator",
-      "synopsis": "Search for intelligence indicators",
+      "synopsis": "Search for Falcon Intelligence indicators",
       "description": "Requires 'Indicators (Falcon Intelligence): Read'.",
       "required_parameters": [
         {
@@ -8153,7 +8766,20 @@
     "collection": "intel",
     "operationId": "GetMalwareMitreReport",
     "path": "/intel/entities/malware-mitre-reports/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Receive-FalconMalwareFamilyAttck",
+      "synopsis": "Download Mitre ATT&CK information for a malware family",
+      "description": "Requires 'Malware Families (Falcon Intelligence): Read'.",
+      "required_parameters": [
+        {
+          "name": "Slug",
+          "type": "String",
+          "description": "Malware family identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconMalwareFamilyAttck"
+    }
   },
   {
     "collection": "intel",
@@ -8162,7 +8788,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconMalwareFamily",
-      "synopsis": "Search for malware families",
+      "synopsis": "Search for Falcon Intelligence malware families",
       "description": "Requires 'Malware Families (Falcon Intelligence): Read'.",
       "required_parameters": [
         {
@@ -8185,19 +8811,9 @@
       "description": "Requires 'Actors (Falcon Intelligence): Read'.",
       "required_parameters": [
         {
-          "name": "Path",
-          "type": "String",
-          "description": "Destination path"
-        },
-        {
           "name": "Slug",
           "type": "String",
-          "description": "Actor identifier ('slug')"
-        },
-        {
-          "name": "Format",
-          "type": "String",
-          "description": "Export format"
+          "description": "Actor identifier"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconAttck"
@@ -8229,7 +8845,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Receive-FalconIntel",
-      "synopsis": "Download an intelligence report",
+      "synopsis": "Download a Falcon Intelligence report",
       "description": "Requires 'Reports (Falcon Intelligence): Read'.",
       "required_parameters": [
         {
@@ -8248,7 +8864,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconIntel",
-      "synopsis": "Search for intelligence reports",
+      "synopsis": "Search for Falcon Intelligence reports",
       "description": "Requires 'Reports (Falcon Intelligence): Read'.",
       "required_parameters": [
         {
@@ -8267,7 +8883,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Receive-FalconRule",
-      "synopsis": "Download the most recent ruleset, or a specific ruleset",
+      "synopsis": "Download the most recent or a specific Falcon Intelligence ruleset",
       "description": "Requires 'Rules (Falcon Intelligence): Read'.",
       "required_parameters": [
         {
@@ -8291,7 +8907,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Receive-FalconRule",
-      "synopsis": "Download the most recent ruleset, or a specific ruleset",
+      "synopsis": "Download the most recent or a specific Falcon Intelligence ruleset",
       "description": "Requires 'Rules (Falcon Intelligence): Read'.",
       "required_parameters": [
         {
@@ -8353,7 +8969,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconActor",
-      "synopsis": "Search for threat actors",
+      "synopsis": "Search for Falcon Intelligence threat actors",
       "description": "Requires 'Actors (Falcon Intelligence): Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconActor"
@@ -8366,7 +8982,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconIndicator",
-      "synopsis": "Search for intelligence indicators",
+      "synopsis": "Search for Falcon Intelligence indicators",
       "description": "Requires 'Indicators (Falcon Intelligence): Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIndicator"
@@ -8379,7 +8995,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconMalwareFamily",
-      "synopsis": "Search for malware families",
+      "synopsis": "Search for Falcon Intelligence malware families",
       "description": "Requires 'Malware Families (Falcon Intelligence): Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconMalwareFamily"
@@ -8392,7 +9008,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconMalwareFamily",
-      "synopsis": "Search for malware families",
+      "synopsis": "Search for Falcon Intelligence malware families",
       "description": "Requires 'Malware Families (Falcon Intelligence): Read'.",
       "required_parameters": [
         {
@@ -8435,7 +9051,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconIntel",
-      "synopsis": "Search for intelligence reports",
+      "synopsis": "Search for Falcon Intelligence reports",
       "description": "Requires 'Reports (Falcon Intelligence): Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconIntel"
@@ -8973,6 +9589,11 @@
           "description": "Operating system platform"
         },
         {
+          "name": "Severity",
+          "type": "String",
+          "description": "Severity level"
+        },
+        {
           "name": "Type",
           "type": "String",
           "description": "Indicator type"
@@ -9099,223 +9720,775 @@
     "collection": "it-automation",
     "operationId": "ITAutomationGetAssociatedTasks",
     "path": "/it-automation/combined/associated-tasks/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItFileTask",
+      "synopsis": "Search for Falcon for IT tasks associated with a given file",
+      "description": "Requires 'IT Automation - Tasks: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "File identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItFileTask"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationCombinedScheduledTasks",
     "path": "/it-automation/combined/scheduled-tasks/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItScheduledTask",
+      "synopsis": "Search for Falcon for IT scheduled tasks",
+      "description": "Requires 'IT Automation - Tasks: Read'.",
+      "required_parameters": [
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItScheduledTask"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationGetTaskExecutionsByQuery",
     "path": "/it-automation/combined/task-executions/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItTaskExecution",
+      "synopsis": "Search for Falcon for IT task executions",
+      "description": "Requires 'IT Automation - Task Executions: Read'.",
+      "required_parameters": [
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItTaskExecution"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationGetTaskGroupsByQuery",
     "path": "/it-automation/combined/task-groups/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItTaskGroup",
+      "synopsis": "Search for Falcon for IT task groups",
+      "description": "Requires 'IT Automation - Tasks: Read'.",
+      "required_parameters": [
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItTaskGroup"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationGetTasksByQuery",
     "path": "/it-automation/combined/tasks/v1",
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItTask",
+      "synopsis": "Search for Falcon for IT tasks",
+      "description": "Requires 'IT Automation - Tasks: Read'.",
+      "required_parameters": [
+        {
+          "name": "Detailed",
+          "type": "Switch",
+          "description": "Retrieve detailed information"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItTask"
+    }
+  },
+  {
+    "collection": "it-automation",
+    "operationId": "ITAutomationGetUserGroup",
+    "path": "/it-automation/entities/it-user-groups/v1",
     "method": "get"
+  },
+  {
+    "collection": "it-automation",
+    "operationId": "ITAutomationCreateUserGroup",
+    "path": "/it-automation/entities/it-user-groups/v1",
+    "method": "post"
+  },
+  {
+    "collection": "it-automation",
+    "operationId": "ITAutomationDeleteUserGroup",
+    "path": "/it-automation/entities/it-user-groups/v1",
+    "method": "delete"
+  },
+  {
+    "collection": "it-automation",
+    "operationId": "ITAutomationUpdateUserGroup",
+    "path": "/it-automation/entities/it-user-groups/v1",
+    "method": "patch"
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationRunLiveQuery",
     "path": "/it-automation/entities/live-query-execution/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Invoke-FalconItTask",
+      "synopsis": "Initiate an existing Falcon for IT task, or create and run a task on target hosts",
+      "description": "Requires 'IT Automation - Task Executions: Write'.",
+      "required_parameters": [
+        {
+          "name": "Target",
+          "type": "String",
+          "description": "Falcon Query Language expression to define target hosts"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconItTask"
+    }
   },
   {
     "collection": "host-group",
     "operationId": "ITAutomationUpdatePolicyHostGroups",
     "path": "/it-automation/entities/policies-host-groups/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": [
+      {
+        "command": "Add-FalconItHostGroup",
+        "synopsis": "Assign host groups to Falcon for IT policies",
+        "description": "Requires 'IT Automation - Policies: Write'.",
+        "required_parameters": [
+          {
+            "name": "PolicyId",
+            "type": "String",
+            "description": "Policy identifier"
+          },
+          {
+            "name": "Id",
+            "type": "String[]",
+            "description": "Host group identifier"
+          }
+        ],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/Add-FalconItHostGroup"
+      },
+      {
+        "command": "Remove-FalconItHostGroup",
+        "synopsis": "Remove host groups from Falcon for IT policies",
+        "description": "Requires 'IT Automation - Policies: Write'.",
+        "required_parameters": [
+          {
+            "name": "PolicyId",
+            "type": "String",
+            "description": "Policy identifier"
+          },
+          {
+            "name": "Id",
+            "type": "String[]",
+            "description": "Host group identifier"
+          }
+        ],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconItHostGroup"
+      }
+    ]
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationUpdatePoliciesPrecedence",
     "path": "/it-automation/entities/policies-precedence/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Set-FalconItPolicyPrecedence",
+      "synopsis": "Set Falcon for IT policy precedence",
+      "description": "Requires 'IT Automation - Policies: Write'.",
+      "required_parameters": [
+        {
+          "name": "Platform",
+          "type": "String",
+          "description": "Operating system platform"
+        },
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Policy identifiers in desired precedence order"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Set-FalconItPolicyPrecedence"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationGetPolicies",
     "path": "/it-automation/entities/policies/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItPolicy",
+      "synopsis": "Search for Falcon for IT policies",
+      "description": "Requires 'IT Automation - Policies: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Policy identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItPolicy"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationCreatePolicy",
     "path": "/it-automation/entities/policies/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconItPolicy",
+      "synopsis": "Create Falcon for IT policies",
+      "description": "Requires 'IT Automation - Policies: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Policy name"
+        },
+        {
+          "name": "Platform",
+          "type": "String",
+          "description": "Operating system platform"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconItPolicy"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationDeletePolicy",
     "path": "/it-automation/entities/policies/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconItPolicy",
+      "synopsis": "Remove Falcon for IT policies",
+      "description": "Requires 'IT Automation - Policies: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Policy identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconItPolicy"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationUpdatePolicies",
     "path": "/it-automation/entities/policies/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconItPolicy",
+      "synopsis": "Modify Falcon for IT policies",
+      "description": "Requires 'IT Automation - Policies: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Policy identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconItPolicy"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationGetScheduledTasks",
     "path": "/it-automation/entities/scheduled-tasks/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItScheduledTask",
+      "synopsis": "Search for Falcon for IT scheduled tasks",
+      "description": "Requires 'IT Automation - Tasks: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Scheduled task identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItScheduledTask"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationCreateScheduledTask",
     "path": "/it-automation/entities/scheduled-tasks/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconItScheduledTask",
+      "synopsis": "Schedule a Falcon for IT task",
+      "description": "Requires 'IT Automation - Task Executions: Write'.",
+      "required_parameters": [
+        {
+          "name": "TaskId",
+          "type": "String",
+          "description": "Task identifier"
+        },
+        {
+          "name": "Target",
+          "type": "String",
+          "description": "Falcon Query Language expression to define target hosts"
+        },
+        {
+          "name": "Schedule",
+          "type": "Object",
+          "description": "Key/value pairs to define task scheduling"
+        },
+        {
+          "name": "Enabled",
+          "type": "Boolean",
+          "description": "Scheduled task enablement status"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconItScheduledTask"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationDeleteScheduledTasks",
     "path": "/it-automation/entities/scheduled-tasks/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconItScheduledTask",
+      "synopsis": "Remove Falcon for IT scheduled tasks",
+      "description": "Requires 'IT Automation - Task Executions: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Scheduled task identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconItScheduledTask"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationUpdateScheduledTask",
     "path": "/it-automation/entities/scheduled-tasks/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconItScheduledTask",
+      "synopsis": "Modify Falcon for IT scheduled tasks",
+      "description": "Requires 'IT Automation - Task Executions: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Scheduled task identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconItScheduledTask"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationCancelTaskExecution",
     "path": "/it-automation/entities/task-execution-cancel/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Stop-FalconItTaskExecution",
+      "synopsis": "Cancel a Falcon for IT task execution",
+      "description": "Requires 'IT Automation - Task Executions: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Task execution identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Stop-FalconItTaskExecution"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationGetTaskExecutionHostStatus",
     "path": "/it-automation/entities/task-execution-host-status/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItHostExecution",
+      "synopsis": "Search for host results of Falcon for IT task executions",
+      "description": "Requires 'IT Automation - Task Executions: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Task execution identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItHostExecution"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationRerunTaskExecution",
     "path": "/it-automation/entities/task-execution-rerun/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Redo-FalconItTaskExecution",
+      "synopsis": "Retry a Falcon for IT task execution",
+      "description": "Requires 'IT Automation - Task Executions: Write'.",
+      "required_parameters": [
+        {
+          "name": "RunType",
+          "type": "String",
+          "description": "Hosts to target during retry attempt"
+        },
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Task execution identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Redo-FalconItTaskExecution"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationGetExecutionResultsSearchStatus",
     "path": "/it-automation/entities/task-execution-results-search/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItTaskExecutionSearch",
+      "synopsis": "Retrieve results for a Falcon for IT task execution search job, or host results from a search job",
+      "description": "Requires 'IT Automation - Task Executions: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Task execution search identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItTaskExecutionSearch"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationStartExecutionResultsSearch",
     "path": "/it-automation/entities/task-execution-results-search/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Search-FalconItTaskExecution",
+      "synopsis": "Start a search job for Falcon for IT task execution results",
+      "description": "Requires 'IT Automation - Task Executions: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Task execution identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Search-FalconItTaskExecution"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationGetExecutionResults",
     "path": "/it-automation/entities/task-execution-results/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItTaskExecutionSearch",
+      "synopsis": "Retrieve results for a Falcon for IT task execution search job, or host results from a search job",
+      "description": "Requires 'IT Automation - Task Executions: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Task execution search identifier"
+        },
+        {
+          "name": "HostResult",
+          "type": "Switch",
+          "description": "Display host execution results from search job"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItTaskExecutionSearch"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationGetTaskExecution",
     "path": "/it-automation/entities/task-executions/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItTaskExecution",
+      "synopsis": "Search for Falcon for IT task executions",
+      "description": "Requires 'IT Automation - Task Executions: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Task execution identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItTaskExecution"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationStartTaskExecution",
     "path": "/it-automation/entities/task-executions/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Invoke-FalconItTask",
+      "synopsis": "Initiate an existing Falcon for IT task, or create and run a task on target hosts",
+      "description": "Requires 'IT Automation - Task Executions: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Task identifier"
+        },
+        {
+          "name": "Target",
+          "type": "String",
+          "description": "Falcon Query Language expression to define target hosts"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Invoke-FalconItTask"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationGetTaskGroups",
     "path": "/it-automation/entities/task-groups/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItTaskGroup",
+      "synopsis": "Search for Falcon for IT task groups",
+      "description": "Requires 'IT Automation - Tasks: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Task group identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItTaskGroup"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationCreateTaskGroup",
     "path": "/it-automation/entities/task-groups/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconItTaskGroup",
+      "synopsis": "Create Falcon for IT task groups",
+      "description": "Requires 'IT Automation - Tasks: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Name of the task group"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconItTaskGroup"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationDeleteTaskGroups",
     "path": "/it-automation/entities/task-groups/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconItTaskGroup",
+      "synopsis": "Remove Falcon for IT task groups",
+      "description": "Requires 'IT Automation - Tasks: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Task group identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconItTaskGroup"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationUpdateTaskGroup",
     "path": "/it-automation/entities/task-groups/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconItTaskGroup",
+      "synopsis": "Modify Falcon for IT task groups",
+      "description": "Requires 'IT Automation - Tasks: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Task group identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconItTaskGroup"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationGetTasks",
     "path": "/it-automation/entities/tasks/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItTask",
+      "synopsis": "Search for Falcon for IT tasks",
+      "description": "Requires 'IT Automation - Tasks: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Task identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItTask"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationCreateTask",
     "path": "/it-automation/entities/tasks/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconItTask",
+      "synopsis": "Create Falcon for IT tasks",
+      "description": "Requires 'IT Automation - Tasks: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Task name"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconItTask"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationDeleteTask",
     "path": "/it-automation/entities/tasks/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconItTask",
+      "synopsis": "Remove Falcon for IT tasks",
+      "description": "Requires 'IT Automation - Tasks: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Task identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconItTask"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationUpdateTask",
     "path": "/it-automation/entities/tasks/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconItTask",
+      "synopsis": "Modify Falcon for IT tasks",
+      "description": "Requires 'IT Automation - Tasks: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Task identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconItTask"
+    }
+  },
+  {
+    "collection": "it-automation",
+    "operationId": "ITAutomationSearchUserGroup",
+    "path": "/it-automation/queries/it-user-groups/v1",
+    "method": "get"
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationQueryPolicies",
     "path": "/it-automation/queries/policies/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItPolicy",
+      "synopsis": "Search for Falcon for IT policies",
+      "description": "Requires 'IT Automation - Policies: Read'.",
+      "required_parameters": [
+        {
+          "name": "Platform",
+          "type": "String",
+          "description": "Operating system platform"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItPolicy"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationSearchScheduledTasks",
     "path": "/it-automation/queries/scheduled-tasks/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItScheduledTask",
+      "synopsis": "Search for Falcon for IT scheduled tasks",
+      "description": "Requires 'IT Automation - Tasks: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItScheduledTask"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationSearchTaskExecutions",
     "path": "/it-automation/queries/task-executions/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItTaskExecution",
+      "synopsis": "Search for Falcon for IT task executions",
+      "description": "Requires 'IT Automation - Task Executions: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItTaskExecution"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationSearchTaskGroups",
     "path": "/it-automation/queries/task-groups/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItTaskGroup",
+      "synopsis": "Search for Falcon for IT task groups",
+      "description": "Requires 'IT Automation - Tasks: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItTaskGroup"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationSearchTasks",
     "path": "/it-automation/queries/tasks/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItTask",
+      "synopsis": "Search for Falcon for IT tasks",
+      "description": "Requires 'IT Automation - Tasks: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItTask"
+    }
   },
   {
     "collection": "kubernetes-protection",
@@ -10622,133 +11795,599 @@
     "collection": "ngsiem-content",
     "operationId": "GetDashboardTemplate",
     "path": "/ngsiem-content/entities/dashboards-template/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": [
+      {
+        "command": "Get-FalconNgsDashboard",
+        "synopsis": "Search for Falcon NGSIEM dashboards",
+        "description": "Requires 'NGSIEM Dashboards: Read'.",
+        "required_parameters": [
+          {
+            "name": "Id",
+            "type": "String",
+            "description": "Dashboard identifier"
+          },
+          {
+            "name": "Domain",
+            "type": "String",
+            "description": "Repository or view to search"
+          }
+        ],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsDashboard"
+      },
+      {
+        "command": "Receive-FalconNgsDashboard",
+        "synopsis": "Download a Falcon NGSIEM dashboard YAML template",
+        "description": "Requires 'NGSIEM Dashboards: Read'.",
+        "required_parameters": [
+          {
+            "name": "Id",
+            "type": "String",
+            "description": "Dashboard identifier"
+          },
+          {
+            "name": "Domain",
+            "type": "String",
+            "description": "Repository or view"
+          }
+        ],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconNgsDashboard"
+      }
+    ]
   },
   {
     "collection": "ngsiem-content",
     "operationId": "CreateDashboardFromTemplate",
     "path": "/ngsiem-content/entities/dashboards-template/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Send-FalconNgsDashboard",
+      "synopsis": "Create a Falcon NGSIEM dashboard from a YAML template",
+      "description": "Requires 'NGSIEM Dashboards: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Dashboard name"
+        },
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view"
+        },
+        {
+          "name": "Path",
+          "type": "String",
+          "description": "Path to YAML template"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Send-FalconNgsDashboard"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "UpdateDashboardFromTemplate",
     "path": "/ngsiem-content/entities/dashboards-template/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Update-FalconNgsDashboard",
+      "synopsis": "Update a Falcon NGSIEM dashboard using a YAML template",
+      "description": "Requires 'NGSIEM Dashboards: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Dashboard identifier"
+        },
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view"
+        },
+        {
+          "name": "Path",
+          "type": "String",
+          "description": "Path to YAML template"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Update-FalconNgsDashboard"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "DeleteDashboard",
     "path": "/ngsiem-content/entities/dashboards/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconNgsDashboard",
+      "synopsis": "Remove Falcon NGSIEM dashboards",
+      "description": "Requires 'NGSIEM Dashboards: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Dashboard identifier"
+        },
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconNgsDashboard"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "GetLookupFile",
     "path": "/ngsiem-content/entities/lookupfiles/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsLookupFile",
+      "synopsis": "Search for Falcon NGSIEM lookup files",
+      "description": "Requires 'NGSIEM Lookup Files: Read'.",
+      "required_parameters": [
+        {
+          "name": "Filename",
+          "type": "String",
+          "description": "Lookup file name"
+        },
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view to search"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsLookupFile"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "CreateLookupFile",
     "path": "/ngsiem-content/entities/lookupfiles/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Send-FalconNgsLookupFile",
+      "synopsis": "Create a Falcon NGSIEM lookup file from a CSV",
+      "description": "Requires 'NGSIEM Lookup Files: Write'.",
+      "required_parameters": [
+        {
+          "name": "Filename",
+          "type": "String",
+          "description": "Lookup file name"
+        },
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view"
+        },
+        {
+          "name": "Path",
+          "type": "String",
+          "description": "Path to CSV"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Send-FalconNgsLookupFile"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "DeleteLookupFile",
     "path": "/ngsiem-content/entities/lookupfiles/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconNgsLookupFile",
+      "synopsis": "Remove Falcon NGSIEM lookup files",
+      "description": "Requires 'NGSIEM Lookup Files: Write'.",
+      "required_parameters": [
+        {
+          "name": "Filename",
+          "type": "String",
+          "description": "Lookup file name"
+        },
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconNgsLookupFile"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "UpdateLookupFile",
     "path": "/ngsiem-content/entities/lookupfiles/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Update-FalconNgsLookupFile",
+      "synopsis": "Update a Falcon NGSIEM lookup file using a YAML template",
+      "description": "Requires 'NGSIEM Lookup Files: Write'.",
+      "required_parameters": [
+        {
+          "name": "Filename",
+          "type": "String",
+          "description": "<#\r\n.SYNOPSIS\r\nUpdate a Falcon NGSIEM lookup file using a YAML template\r\n.DESCRIPTION\r\nRequires 'NGSIEM Lookup Files: Write'."
+        },
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view"
+        },
+        {
+          "name": "Path",
+          "type": "String",
+          "description": "Path to YAML template"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Update-FalconNgsLookupFile"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "GetParserTemplate",
     "path": "/ngsiem-content/entities/parsers-template/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Receive-FalconNgsParser",
+      "synopsis": "Download a Falcon NGSIEM parser YAML template",
+      "description": "Requires 'NGSIEM Parsers: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Parser identifier"
+        },
+        {
+          "name": "Repository",
+          "type": "String",
+          "description": "Repository name"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconNgsParser"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "CreateParserFromTemplate",
     "path": "/ngsiem-content/entities/parsers-template/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Send-FalconNgsParser",
+      "synopsis": "Create a Falcon NGSIEM parser from a YAML template",
+      "description": "Requires 'NGSIEM Parsers: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Parser name"
+        },
+        {
+          "name": "Repository",
+          "type": "String",
+          "description": "Repository name"
+        },
+        {
+          "name": "Path",
+          "type": "String",
+          "description": "Path to YAML template"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Send-FalconNgsParser"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "GetParser",
     "path": "/ngsiem-content/entities/parsers/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsParser",
+      "synopsis": "Search for Falcon NGSIEM parsers",
+      "description": "Requires 'NGSIEM Parsers: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Parser identifier"
+        },
+        {
+          "name": "Repository",
+          "type": "String",
+          "description": "Repository to search"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsParser"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "CreateParser",
     "path": "/ngsiem-content/entities/parsers/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconNgsParser",
+      "synopsis": "Create a Falcon NGSIEM parser",
+      "description": "Requires 'NGSIEM Parsers: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Parser name"
+        },
+        {
+          "name": "Repository",
+          "type": "String",
+          "description": "Repository name"
+        },
+        {
+          "name": "Script",
+          "type": "String",
+          "description": "Parser script to transform input into events"
+        },
+        {
+          "name": "TestCase",
+          "type": "Object[]",
+          "description": "An example event and output"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconNgsParser"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "DeleteParser",
     "path": "/ngsiem-content/entities/parsers/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconNgsParser",
+      "synopsis": "Remove Falcon NGSIEM parsers",
+      "description": "Requires 'NGSIEM Parsers: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Parser identifier"
+        },
+        {
+          "name": "Repository",
+          "type": "String",
+          "description": "Repository"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconNgsParser"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "UpdateParser",
     "path": "/ngsiem-content/entities/parsers/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconNgsParser",
+      "synopsis": "Modify Falcon NGSIEM parsers",
+      "description": "Requires 'NGSIEM Parsers: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Parser identifier"
+        },
+        {
+          "name": "Repository",
+          "type": "String",
+          "description": "Repository name"
+        },
+        {
+          "name": "Script",
+          "type": "String",
+          "description": "Parser script to transform input into events"
+        },
+        {
+          "name": "TestCase",
+          "type": "Object[]",
+          "description": "An example event and output"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconNgsParser"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "GetSavedQueryTemplate",
     "path": "/ngsiem-content/entities/savedqueries-template/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": [
+      {
+        "command": "Get-FalconNgsSavedQuery",
+        "synopsis": "Search for Falcon NGSIEM saved queries",
+        "description": "Requires 'NGSIEM Saved Queries: Read'.",
+        "required_parameters": [
+          {
+            "name": "Id",
+            "type": "String",
+            "description": "Saved query identifier"
+          },
+          {
+            "name": "Domain",
+            "type": "String",
+            "description": "Repository or view"
+          }
+        ],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsSavedQuery"
+      },
+      {
+        "command": "Receive-FalconNgsSavedQuery",
+        "synopsis": "Download a Falcon NGSIEM saved query YAML template",
+        "description": "Requires 'NGSIEM Saved Queries: Read'.",
+        "required_parameters": [
+          {
+            "name": "Id",
+            "type": "String",
+            "description": "Saved query identifier"
+          },
+          {
+            "name": "Domain",
+            "type": "String",
+            "description": "Repository or view"
+          }
+        ],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconNgsSavedQuery"
+      }
+    ]
   },
   {
     "collection": "ngsiem-content",
     "operationId": "CreateSavedQuery",
     "path": "/ngsiem-content/entities/savedqueries-template/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Send-FalconNgsSavedQuery",
+      "synopsis": "Create a Falcon NGSIEM saved query from a YAML template",
+      "description": "Requires 'NGSIEM Saved Queries: Write'.",
+      "required_parameters": [
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view"
+        },
+        {
+          "name": "Path",
+          "type": "String",
+          "description": "Path to YAML template"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Send-FalconNgsSavedQuery"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "UpdateSavedQueryFromTemplate",
     "path": "/ngsiem-content/entities/savedqueries-template/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Update-FalconNgsSavedQuery",
+      "synopsis": "Update a Falcon NGSIEM saved query using a YAML template",
+      "description": "Requires 'NGSIEM Saved Queries: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Saved query identifier"
+        },
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view"
+        },
+        {
+          "name": "Path",
+          "type": "String",
+          "description": "Path to YAML template"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Update-FalconNgsSavedQuery"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "DeleteSavedQuery",
     "path": "/ngsiem-content/entities/savedqueries/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconNgsSavedQuery",
+      "synopsis": "Remove Falcon NGSIEM saved queries",
+      "description": "Requires 'NGSIEM Saved Queries: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Saved query identifier"
+        },
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconNgsSavedQuery"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "ListDashboards",
     "path": "/ngsiem-content/queries/dashboards/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsDashboard",
+      "synopsis": "Search for Falcon NGSIEM dashboards",
+      "description": "Requires 'NGSIEM Dashboards: Read'.",
+      "required_parameters": [
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view to search"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsDashboard"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "ListLookupFiles",
     "path": "/ngsiem-content/queries/lookupfiles/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsLookupFile",
+      "synopsis": "Search for Falcon NGSIEM lookup files",
+      "description": "Requires 'NGSIEM Lookup Files: Read'.",
+      "required_parameters": [
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view to search"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsLookupFile"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "ListParsers",
     "path": "/ngsiem-content/queries/parsers/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsParser",
+      "synopsis": "Search for Falcon NGSIEM parsers",
+      "description": "Requires 'NGSIEM Parsers: Read'.",
+      "required_parameters": [
+        {
+          "name": "Repository",
+          "type": "String",
+          "description": "Repository to search"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsParser"
+    }
   },
   {
     "collection": "ngsiem-content",
     "operationId": "ListSavedQueries",
     "path": "/ngsiem-content/queries/savedqueries/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconNgsSavedQuery",
+      "synopsis": "Search for Falcon NGSIEM saved queries",
+      "description": "Requires 'NGSIEM Saved Queries: Read'.",
+      "required_parameters": [
+        {
+          "name": "Domain",
+          "type": "String",
+          "description": "Repository or view"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsSavedQuery"
+    }
   },
   {
     "collection": "oauth2",
@@ -10771,7 +12410,7 @@
     "psfalcon": {
       "command": "Request-FalconToken",
       "synopsis": "Request an OAuth2 access token",
-      "description": "If successful, your credentials ('ClientId', 'ClientSecret', 'MemberCid' and 'Cloud'/'CustomUrl'/'Hostname') and\r\ntoken are cached for re-use.\r\n\r\nIf an active OAuth2 access token is due to expire in less than 60 seconds, a new token will automatically be\r\nrequested using your cached credentials.\r\n\r\nThe 'Collector' parameter allows for the submission of a [System.Collections.Hashtable] object containing the\r\nparameters included with a 'Register-FalconEventCollector' command ('Path', 'Token' and 'Enable') in order to\r\nlog an initial OAuth2 access token request.",
+      "description": "If successful, your credentials ('ClientId', 'ClientSecret', 'MemberCid' and 'Cloud'/'CustomUrl'/'Hostname') and\r\ntoken are cached for re-use.\r\n\r\nIf an active OAuth2 access token is due to expire in less than 240 seconds, a new token will automatically\r\nbe requested using your cached credentials.\r\n\r\nThe 'Collector' parameter allows for the submission of a [System.Collections.Hashtable] object containing the\r\nparameters included with a 'Register-FalconEventCollector' command ('Path', 'Token' and 'Enable') in order to\r\nlog an initial OAuth2 access token request.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Request-FalconToken"
     }
@@ -10891,6 +12530,21 @@
           "name": "CloudPrevention",
           "type": "String",
           "description": "Cloud-based machine-learning prevention level"
+        },
+        {
+          "name": "CloudPupDetection",
+          "type": "String",
+          "description": "Cloud-based machine-learning PUP detection level"
+        },
+        {
+          "name": "CloudPupPrevention",
+          "type": "String",
+          "description": "Cloud-based machine-learning PUP prevention level"
+        },
+        {
+          "name": "CpuPriority",
+          "type": "String",
+          "description": "Maximum CPU utilization"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Start-FalconScan"
@@ -10978,6 +12632,21 @@
           "name": "CloudPrevention",
           "type": "String",
           "description": "Cloud-based machine-learning prevention level"
+        },
+        {
+          "name": "CloudPupDetection",
+          "type": "String",
+          "description": "Cloud-based machine-learning PUP detection level"
+        },
+        {
+          "name": "CloudPupPrevention",
+          "type": "String",
+          "description": "Cloud-based machine-learning PUP prevention level"
+        },
+        {
+          "name": "CpuPriority",
+          "type": "String",
+          "description": "Maximum CPU utilization"
         },
         {
           "name": "Id",
@@ -11214,20 +12883,7 @@
     "collection": "device-control-policies",
     "operationId": "queryCombinedDeviceControlPolicies",
     "path": "/policy/combined/device-control/v1",
-    "method": "get",
-    "psfalcon": {
-      "command": "Get-FalconDeviceControlPolicy",
-      "synopsis": "Search for Falcon Device Control policies",
-      "description": "Requires 'Device control policies: Read'.",
-      "required_parameters": [
-        {
-          "name": "Detailed",
-          "type": "Switch",
-          "description": "Retrieve detailed information"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDeviceControlPolicy"
-    }
+    "method": "get"
   },
   {
     "collection": "firewall-policies",
@@ -11555,39 +13211,13 @@
     "collection": "device-control-policies",
     "operationId": "getDefaultDeviceControlPolicies",
     "path": "/policy/entities/default-device-control/v1",
-    "method": "get",
-    "psfalcon": {
-      "command": "Get-FalconDeviceControlPolicy",
-      "synopsis": "Search for Falcon Device Control policies",
-      "description": "Requires 'Device control policies: Read'.",
-      "required_parameters": [
-        {
-          "name": "Default",
-          "type": "Switch",
-          "description": "Retrieve default Device Control policy, including notification content"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDeviceControlPolicy"
-    }
+    "method": "get"
   },
   {
     "collection": "device-control-policies",
     "operationId": "updateDefaultDeviceControlPolicies",
     "path": "/policy/entities/default-device-control/v1",
-    "method": "patch",
-    "psfalcon": {
-      "command": "Edit-FalconDeviceControlPolicy",
-      "synopsis": "Modify Falcon Device Control policies",
-      "description": "Requires 'Device control policies: Write'.",
-      "required_parameters": [
-        {
-          "name": "Default",
-          "type": "Switch",
-          "description": "Modify the default Windows Device Control policy"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDeviceControlPolicy"
-    }
+    "method": "patch"
   },
   {
     "collection": "device-control-policies",
@@ -11617,19 +13247,57 @@
     "collection": "device-control-policies",
     "operationId": "patchDeviceControlPoliciesClassesV1",
     "path": "/policy/entities/device-control-classes/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconDeviceControlClass",
+      "synopsis": "Modify Device Control policy classes",
+      "description": "Requires 'Device control policies: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Policy identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDeviceControlClass"
+    }
   },
   {
     "collection": "device-control-policies",
     "operationId": "getDefaultDeviceControlSettings",
     "path": "/policy/entities/device-control-default-settings/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconDeviceControlNotification",
+      "synopsis": "List default Device Control notification settings",
+      "description": "Requires 'Device control policies: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDeviceControlNotification"
+    }
   },
   {
     "collection": "device-control-policies",
     "operationId": "updateDefaultDeviceControlSettings",
     "path": "/policy/entities/device-control-default-settings/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconDeviceControlNotification",
+      "synopsis": "Modify default Device Control notification settings",
+      "description": "Requires 'Device control policies: Write'.",
+      "required_parameters": [
+        {
+          "name": "Bluetooth",
+          "type": "Object",
+          "description": "Bluetooth custom notification settings ('blocked_notification')"
+        },
+        {
+          "name": "Usb",
+          "type": "Object",
+          "description": "USB custom notification settings ('blocked_notification', 'restricted_notification')"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDeviceControlNotification"
+    }
   },
   {
     "collection": "device-control-policies",
@@ -11659,44 +13327,13 @@
     "collection": "device-control-policies",
     "operationId": "getDeviceControlPolicies",
     "path": "/policy/entities/device-control/v1",
-    "method": "get",
-    "psfalcon": {
-      "command": "Get-FalconDeviceControlPolicy",
-      "synopsis": "Search for Falcon Device Control policies",
-      "description": "Requires 'Device control policies: Read'.",
-      "required_parameters": [
-        {
-          "name": "Id",
-          "type": "String[]",
-          "description": "Policy identifier"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDeviceControlPolicy"
-    }
+    "method": "get"
   },
   {
     "collection": "device-control-policies",
     "operationId": "createDeviceControlPolicies",
     "path": "/policy/entities/device-control/v1",
-    "method": "post",
-    "psfalcon": {
-      "command": "New-FalconDeviceControlPolicy",
-      "synopsis": "Create Falcon Device Control policies",
-      "description": "Requires 'Device control policies: Write'.",
-      "required_parameters": [
-        {
-          "name": "Name",
-          "type": "String",
-          "description": "Policy name"
-        },
-        {
-          "name": "PlatformName",
-          "type": "String",
-          "description": "Operating system platform"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDeviceControlPolicy"
-    }
+    "method": "post"
   },
   {
     "collection": "device-control-policies",
@@ -11721,6 +13358,55 @@
     "collection": "device-control-policies",
     "operationId": "updateDeviceControlPolicies",
     "path": "/policy/entities/device-control/v1",
+    "method": "patch"
+  },
+  {
+    "collection": "device-control-policies",
+    "operationId": "getDeviceControlPoliciesV2",
+    "path": "/policy/entities/device-control/v2",
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconDeviceControlPolicy",
+      "synopsis": "Search for Falcon Device Control policies",
+      "description": "Requires 'Device control policies: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "Policy identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDeviceControlPolicy"
+    }
+  },
+  {
+    "collection": "device-control-policies",
+    "operationId": "postDeviceControlPoliciesV2",
+    "path": "/policy/entities/device-control/v2",
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconDeviceControlPolicy",
+      "synopsis": "Create Falcon Device Control policies",
+      "description": "Requires 'Device control policies: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "Policy name"
+        },
+        {
+          "name": "PlatformName",
+          "type": "String",
+          "description": "Operating system platform"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDeviceControlPolicy"
+    }
+  },
+  {
+    "collection": "device-control-policies",
+    "operationId": "patchDeviceControlPoliciesV2",
+    "path": "/policy/entities/device-control/v2",
     "method": "patch",
     "psfalcon": {
       "command": "Edit-FalconDeviceControlPolicy",
@@ -11735,24 +13421,6 @@
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDeviceControlPolicy"
     }
-  },
-  {
-    "collection": "device-control-policies",
-    "operationId": "getDeviceControlPoliciesV2",
-    "path": "/policy/entities/device-control/v2",
-    "method": "get"
-  },
-  {
-    "collection": "device-control-policies",
-    "operationId": "postDeviceControlPoliciesV2",
-    "path": "/policy/entities/device-control/v2",
-    "method": "post"
-  },
-  {
-    "collection": "device-control-policies",
-    "operationId": "patchDeviceControlPoliciesV2",
-    "path": "/policy/entities/device-control/v2",
-    "method": "patch"
   },
   {
     "collection": "firewall-policies",
@@ -12568,7 +14236,20 @@
     "collection": "policy",
     "operationId": "queryPinnableContentVersions",
     "path": "/policy/queries/content-update-pin-versions/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconContentVersion",
+      "synopsis": "List Content Update versions available for policy pinning",
+      "description": "Requires 'Content Update Policies: Read'.",
+      "required_parameters": [
+        {
+          "name": "Category",
+          "type": "String",
+          "description": "Content category"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconContentVersion"
+    }
   },
   {
     "collection": "policy",
@@ -12946,7 +14627,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "<#\n.SYNOPSIS\nSearch for Falcon QuickScan Pro results\n.DESCRIPTION\nRequires 'QuickScan Pro: Read'."
+          "description": "<#\r\n.SYNOPSIS\r\nSearch for Falcon QuickScan Pro results\r\n.DESCRIPTION\r\nRequires 'QuickScan Pro: Read'."
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconQuickScan"
@@ -13353,7 +15034,7 @@
         {
           "name": "Id",
           "type": "String[]",
-          "description": "<#\n.SYNOPSIS\nSearch for scripts in the 'falconscript' library\n.DESCRIPTION\nRequires 'Real time response (admin): Write'."
+          "description": "<#\r\n.SYNOPSIS\r\nSearch for scripts in the 'falconscript' library\r\n.DESCRIPTION\r\nRequires 'Real time response (admin): Write'."
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconLibraryScript"
@@ -13418,7 +15099,25 @@
     "collection": "real-time-response",
     "operationId": "RTR_GetPutFileContents",
     "path": "/real-time-response/entities/put-file-contents/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Receive-FalconPutFile",
+      "synopsis": "Download a Real-time Response 'put' file",
+      "description": "Requires 'Real time response: Write'.",
+      "required_parameters": [
+        {
+          "name": "Path",
+          "type": "String",
+          "description": "Destination path"
+        },
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "'Put' file identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Receive-FalconPutFile"
+    }
   },
   {
     "collection": "real-time-response",
@@ -15431,6 +17130,12 @@
     "collection": "user-management",
     "operationId": "combinedUserRolesV1",
     "path": "/user-management/combined/user-roles/v1",
+    "method": "get"
+  },
+  {
+    "collection": "user-management",
+    "operationId": "CombinedUserRolesV2",
+    "path": "/user-management/combined/user-roles/v2",
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconRole",
@@ -15445,12 +17150,6 @@
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconRole"
     }
-  },
-  {
-    "collection": "user-management",
-    "operationId": "CombinedUserRolesV2",
-    "path": "/user-management/combined/user-roles/v2",
-    "method": "get"
   },
   {
     "collection": "user-management",
@@ -15736,7 +17435,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconWorkflowAction",
-      "synopsis": "Search for Falcon Fusion workflow actions",
+      "synopsis": "Search for Falcon Fusion SOAR workflow actions",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconWorkflowAction"
@@ -15746,7 +17445,20 @@
     "collection": "workflows",
     "operationId": "WorkflowActivitiesContentCombined",
     "path": "/workflows/combined/activity-content/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconWorkflowAction",
+      "synopsis": "Search for Falcon Fusion SOAR workflow actions",
+      "description": "Requires 'Workflow: Read'.",
+      "required_parameters": [
+        {
+          "name": "Library",
+          "type": "Switch",
+          "description": "<#\r\n.SYNOPSIS\r\nSearch for Falcon Fusion SOAR workflow actions\r\n.DESCRIPTION\r\nRequires 'Workflow: Read'."
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconWorkflowAction"
+    }
   },
   {
     "collection": "workflows",
@@ -15755,7 +17467,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconWorkflow",
-      "synopsis": "Search for Falcon Fusion workflows",
+      "synopsis": "Search for Falcon Fusion SOAR workflows",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconWorkflow"
@@ -15768,7 +17480,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconWorkflow",
-      "synopsis": "Search for Falcon Fusion workflows",
+      "synopsis": "Search for Falcon Fusion SOAR workflows",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [
         {
@@ -15787,7 +17499,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconWorkflowTrigger",
-      "synopsis": "Search for Falcon Fusion workflow triggers",
+      "synopsis": "Search for Falcon Fusion SOAR workflow triggers",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconWorkflowTrigger"
@@ -15806,7 +17518,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Export-FalconWorkflow",
-      "synopsis": "Export a Falcon Fusion workflow YAML",
+      "synopsis": "Export a Falcon Fusion SOAR workflow YAML",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [
         {
@@ -15825,13 +17537,13 @@
     "method": "post",
     "psfalcon": {
       "command": "Import-FalconWorkflow",
-      "synopsis": "Import a Falcon Fusion workflow YAML",
+      "synopsis": "Import a Falcon Fusion SOAR workflow YAML",
       "description": "Requires 'Workflow: Write'.",
       "required_parameters": [
         {
           "name": "Path",
           "type": "String",
-          "description": "Path to Falcon Fusion workflow YAML"
+          "description": "Path to Falcon Fusion SOAR workflow YAML"
         }
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Import-FalconWorkflow"
@@ -15856,7 +17568,7 @@
     "method": "post",
     "psfalcon": {
       "command": "Invoke-FalconWorkflow",
-      "synopsis": "Execute an on-demand Falcon Fusion workflow",
+      "synopsis": "Execute an on-demand Falcon Fusion SOAR workflow",
       "description": "Requires 'Workflow: Write'.",
       "required_parameters": [
         {
@@ -15880,7 +17592,7 @@
     "method": "post",
     "psfalcon": {
       "command": "Redo-FalconWorkflow",
-      "synopsis": "Resume or retry a failed Falcon Fusion workflow execution",
+      "synopsis": "Resume or retry a failed Falcon Fusion SOAR workflow execution",
       "description": "Requires 'Workflow: Write'.",
       "required_parameters": [
         {
@@ -15899,7 +17611,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconWorkflow",
-      "synopsis": "Search for Falcon Fusion workflows",
+      "synopsis": "Search for Falcon Fusion SOAR workflows",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [
         {
@@ -15923,7 +17635,7 @@
     "method": "get",
     "psfalcon": {
       "command": "Get-FalconWorkflowInput",
-      "synopsis": "Retrieve information about Falcon Fusion workflow human inputs",
+      "synopsis": "Retrieve information about Falcon Fusion SOAR workflow human inputs",
       "description": "Requires 'Workflow: Read'.",
       "required_parameters": [
         {
