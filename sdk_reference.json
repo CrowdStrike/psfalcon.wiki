@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "collection": "alerts",
     "operationId": "PostAggregatesAlertsV1",
@@ -1092,7 +1092,25 @@
     "collection": "cases",
     "operationId": "entities_alert_evidence_post_v1",
     "path": "/cases/entities/alert-evidence/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Add-FalconNgsCaseEvidence",
+      "synopsis": "Add alerts or events to a Falcon NGSIEM case",
+      "description": "Requires 'Cases: Write'.",
+      "required_parameters": [
+        {
+          "name": "AlertId",
+          "type": "String[]",
+          "description": "Alert identifier"
+        },
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Case identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Add-FalconNgsCaseEvidence"
+    }
   },
   {
     "collection": "cases",
@@ -1147,24 +1165,33 @@
     "operationId": "entities_cases_put_v2",
     "path": "/cases/entities/cases/v2",
     "method": "put",
-    "psfalcon": {
-      "command": "New-FalconNgsCase",
-      "synopsis": "Create a Falcon NGSIEM case",
-      "description": "Requires 'Cases: Write'.",
-      "required_parameters": [
-        {
-          "name": "Name",
-          "type": "String",
-          "description": "Case name"
-        },
-        {
-          "name": "Severity",
-          "type": "String",
-          "description": "Case severity"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconNgsCase"
-    }
+    "psfalcon": [
+      {
+        "command": "Edit-FalconNgsCase",
+        "synopsis": "Modify a Falcon NGSIEM case",
+        "description": "Requires 'Cases: Write'.",
+        "required_parameters": [],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconNgsCase"
+      },
+      {
+        "command": "New-FalconNgsCase",
+        "synopsis": "Create a Falcon NGSIEM case",
+        "description": "Requires 'Cases: Write'.",
+        "required_parameters": [
+          {
+            "name": "Name",
+            "type": "String",
+            "description": "Case name"
+          },
+          {
+            "name": "Severity",
+            "type": "String",
+            "description": "Case severity"
+          }
+        ],
+        "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconNgsCase"
+      }
+    ]
   },
   {
     "collection": "cases",
@@ -1189,13 +1216,44 @@
     "collection": "cases",
     "operationId": "entities_cases_patch_v2",
     "path": "/cases/entities/cases/v2",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconNgsCase",
+      "synopsis": "Modify a Falcon NGSIEM case",
+      "description": "Requires 'Cases: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Case identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconNgsCase"
+    }
   },
   {
     "collection": "cases",
     "operationId": "entities_event_evidence_post_v1",
     "path": "/cases/entities/event-evidence/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "Add-FalconNgsCaseEvidence",
+      "synopsis": "Add alerts or events to a Falcon NGSIEM case",
+      "description": "Requires 'Cases: Write'.",
+      "required_parameters": [
+        {
+          "name": "EventId",
+          "type": "String[]",
+          "description": "Event identifier"
+        },
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "Case identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Add-FalconNgsCaseEvidence"
+    }
   },
   {
     "collection": "cases",
@@ -8319,6 +8377,24 @@
     "method": "head"
   },
   {
+    "collection": "image-assessment",
+    "operationId": "PolicyChecks",
+    "path": "/image-assessment/entities/policy-checks/v2",
+    "method": "get"
+  },
+  {
+    "collection": "image-assessment",
+    "operationId": "GetReportByReference",
+    "path": "/image-assessment/entities/reports/v2",
+    "method": "get"
+  },
+  {
+    "collection": "image-assessment",
+    "operationId": "GetReportByScanID",
+    "path": "/image-assessment/entities/reports/v2/{uuid}",
+    "method": "get"
+  },
+  {
     "collection": "incidents",
     "operationId": "CrowdScore",
     "path": "/incidents/combined/crowdscores/v1",
@@ -9815,25 +9891,77 @@
     "collection": "it-automation",
     "operationId": "ITAutomationGetUserGroup",
     "path": "/it-automation/entities/it-user-groups/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItUserGroup",
+      "synopsis": "Search for Falcon for IT user groups",
+      "description": "Requires 'IT Automation - User Groups: Read'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "User group identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItUserGroup"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationCreateUserGroup",
     "path": "/it-automation/entities/it-user-groups/v1",
-    "method": "post"
+    "method": "post",
+    "psfalcon": {
+      "command": "New-FalconItUserGroup",
+      "synopsis": "Create a Falcon for IT user group",
+      "description": "Requires 'IT Automation - User Groups: Write'.",
+      "required_parameters": [
+        {
+          "name": "Name",
+          "type": "String",
+          "description": "User group name"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/New-FalconItUserGroup"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationDeleteUserGroup",
     "path": "/it-automation/entities/it-user-groups/v1",
-    "method": "delete"
+    "method": "delete",
+    "psfalcon": {
+      "command": "Remove-FalconItUserGroup",
+      "synopsis": "Remove Falcon for IT user groups",
+      "description": "Requires 'IT Automation - User Groups: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String[]",
+          "description": "User group identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconItUserGroup"
+    }
   },
   {
     "collection": "it-automation",
     "operationId": "ITAutomationUpdateUserGroup",
     "path": "/it-automation/entities/it-user-groups/v1",
-    "method": "patch"
+    "method": "patch",
+    "psfalcon": {
+      "command": "Edit-FalconItUserGroup",
+      "synopsis": "Modify a Falcon for IT user group",
+      "description": "Requires 'IT Automation - User Groups: Write'.",
+      "required_parameters": [
+        {
+          "name": "Id",
+          "type": "String",
+          "description": "User group identifier"
+        }
+      ],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconItUserGroup"
+    }
   },
   {
     "collection": "it-automation",
@@ -10417,7 +10545,14 @@
     "collection": "it-automation",
     "operationId": "ITAutomationSearchUserGroup",
     "path": "/it-automation/queries/it-user-groups/v1",
-    "method": "get"
+    "method": "get",
+    "psfalcon": {
+      "command": "Get-FalconItUserGroup",
+      "synopsis": "Search for Falcon for IT user groups",
+      "description": "Requires 'IT Automation - User Groups: Read'.",
+      "required_parameters": [],
+      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconItUserGroup"
+    }
   },
   {
     "collection": "it-automation",
