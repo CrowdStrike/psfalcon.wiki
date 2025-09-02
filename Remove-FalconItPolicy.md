@@ -1,4 +1,4 @@
-# Remove-FalconItPolicy
+﻿# Remove-FalconItPolicy
 ## SYNOPSIS
 Remove Falcon for IT policies
 ## DESCRIPTION
@@ -16,6 +16,8 @@ Remove-FalconItPolicy [-Id] <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 DELETE /it-automation/entities/policies/v1
 ```
+### falconpy
+[ITAutomationDeletePolicy](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationDeletePolicy)
 ## USAGE
 
-_2025-08-04: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

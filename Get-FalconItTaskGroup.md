@@ -1,4 +1,4 @@
-# Get-FalconItTaskGroup
+﻿# Get-FalconItTaskGroup
 ## SYNOPSIS
 Search for Falcon for IT task groups
 ## DESCRIPTION
@@ -31,6 +31,8 @@ GET /it-automation/combined/task-groups/v1
 GET /it-automation/entities/task-groups/v1
 GET /it-automation/queries/task-groups/v1
 ```
+### falconpy
+[ITAutomationSearchTaskGroups](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationSearchTaskGroups)<BR>[ITAutomationGetTaskGroups](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationGetTaskGroups)<BR>[ITAutomationGetTaskGroupsByQuery](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationGetTaskGroupsByQuery)
 ## USAGE
 ### Search for details about task groups
 ```powershell
@@ -45,4 +47,4 @@ Get-FalconItTaskGroup
 Get-FalconItTaskGroup -Id <id>
 ```
 
-_2025-08-04: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

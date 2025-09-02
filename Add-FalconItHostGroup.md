@@ -1,4 +1,4 @@
-# Add-FalconItHostGroup
+﻿# Add-FalconItHostGroup
 ## SYNOPSIS
 Assign host groups to Falcon for IT policies
 ## DESCRIPTION
@@ -17,9 +17,12 @@ Add-FalconItHostGroup [-PolicyId] <String> [-Id] <String[]> [-WhatIf] [-Confirm]
 ```
 PATCH /it-automation/entities/policies-host-groups/v1
 ```
+### falconpy
+[ITAutomationUpdatePolicyHostGroups](https://github.com/CrowdStrike/falconpy/wiki/host-group#ITAutomationUpdatePolicyHostGroups)
 ## USAGE
 ### Assign host groups to policies
 ```powershell
 Add-FalconItHostGroup -PolicyId <id> -Id <id>
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

@@ -1,4 +1,4 @@
-# Redo-FalconItTaskExecution
+﻿# Redo-FalconItTaskExecution
 ## SYNOPSIS
 Retry a Falcon for IT task execution
 ## DESCRIPTION
@@ -17,10 +17,12 @@ Redo-FalconItTaskExecution [-RunType] <String> [-Id] <String> [-WhatIf] [-Confir
 ```
 POST /it-automation/entities/task-execution-rerun/v1
 ```
+### falconpy
+[ITAutomationRerunTaskExecution](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationRerunTaskExecution)
 ## USAGE
 ### Rerun a task execution
 ```powershell
 Redo-FalconItTaskExecution -RunType failed -Id <id>
 ```
 
-_2025-08-04: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

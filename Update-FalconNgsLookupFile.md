@@ -1,4 +1,4 @@
-# Update-FalconNgsLookupFile
+﻿# Update-FalconNgsLookupFile
 ## SYNOPSIS
 Update a Falcon NGSIEM lookup file using a YAML template
 ## DESCRIPTION
@@ -18,6 +18,8 @@ Update-FalconNgsLookupFile [-Filename] <String> [-Domain] <String> [-Path] <Stri
 ```
 PATCH /ngsiem-content/entities/lookupfiles/v1
 ```
+### falconpy
+[UpdateLookupFile](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#UpdateLookupFile)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

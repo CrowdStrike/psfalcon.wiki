@@ -1,4 +1,4 @@
-# New-FalconItScheduledTask
+﻿# New-FalconItScheduledTask
 ## SYNOPSIS
 Schedule a Falcon for IT task
 ## DESCRIPTION
@@ -26,6 +26,8 @@ New-FalconItScheduledTask [-TaskId] <String> [-Target] <String> [-Schedule] <Obj
 ```
 POST /it-automation/entities/scheduled-tasks/v1
 ```
+### falconpy
+[ITAutomationCreateScheduledTask](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationCreateScheduledTask)
 ## USAGE
 ### Create one time scheduled tasks
 ```powershell
@@ -35,4 +37,5 @@ New-FalconItScheduledTask -TaskId <id> -Target "platform_name:'Windows'" -Schedu
 ```powershell
 New-FalconItScheduledTask -TaskId <id> -Target "platform_name:'Windows'" -Schedule @{ timezone = '-0500'; start_time = '2025-05-13T22:17:00.000Z'; frequency = 'Monthly'; day_of_month = 5; time = '17:17' } -Enabled $true
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

@@ -1,4 +1,4 @@
-# Edit-FalconItScheduledTask
+﻿# Edit-FalconItScheduledTask
 ## SYNOPSIS
 Modify Falcon for IT scheduled tasks
 ## DESCRIPTION
@@ -26,9 +26,12 @@ Edit-FalconItScheduledTask [-Id] <String> [[-Target] <String>] [[-Schedule] <Obj
 ```
 PATCH /it-automation/entities/scheduled-tasks/v1
 ```
+### falconpy
+[ITAutomationUpdateScheduledTask](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationUpdateScheduledTask)
 ## USAGE
 ### Modify a scheduled task
 ```powershell
 Edit-FalconItScheduledTask -Id <id> -Enabled $true -Schedule @{ timezone = '-0500'; start_time = '2025-04-25T22:17:00.000Z'; frequency = 'Monthly'; day_of_month = 2; time = '17:17' }
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

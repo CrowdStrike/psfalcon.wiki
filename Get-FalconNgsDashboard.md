@@ -1,4 +1,4 @@
-# Get-FalconNgsDashboard
+﻿# Get-FalconNgsDashboard
 ## SYNOPSIS
 Search for Falcon NGSIEM dashboards
 ## DESCRIPTION
@@ -27,6 +27,8 @@ Get-FalconNgsDashboard [-Id] <String> [-Domain] <String> [-WhatIf] [-Confirm] [<
 GET /ngsiem-content/entities/dashboards-template/v1
 GET /ngsiem-content/queries/dashboards/v1
 ```
+### falconpy
+[ListDashboards](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#ListDashboards)<BR>[GetDashboardTemplate](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#GetDashboardTemplate)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

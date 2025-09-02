@@ -1,4 +1,4 @@
-# Get-FalconItTask
+﻿# Get-FalconItTask
 ## SYNOPSIS
 Search for Falcon for IT tasks
 ## DESCRIPTION
@@ -31,6 +31,8 @@ GET /it-automation/combined/tasks/v1
 GET /it-automation/entities/tasks/v1
 GET /it-automation/queries/tasks/v1
 ```
+### falconpy
+[ITAutomationSearchTasks](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationSearchTasks)<BR>[ITAutomationGetTasks](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationGetTasks)<BR>[ITAutomationGetTasksByQuery](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationGetTasksByQuery)
 ## USAGE
 ### Search for task details
 ```powershell
@@ -45,4 +47,4 @@ Get-FalconItTask
 Get-FalconItTask -Id <id>
 ```
 
-_2025-08-04: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

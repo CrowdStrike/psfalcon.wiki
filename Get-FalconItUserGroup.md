@@ -1,4 +1,4 @@
-# Get-FalconItUserGroup
+﻿# Get-FalconItUserGroup
 ## SYNOPSIS
 Search for Falcon for IT user groups
 ## DESCRIPTION
@@ -31,4 +31,4 @@ GET /it-automation/queries/it-user-groups/v1
 [ITAutomationSearchUserGroup](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationSearchUserGroup)<BR>[ITAutomationGetUserGroup](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationGetUserGroup)
 ## USAGE
 
-_2025-08-25: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

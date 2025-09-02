@@ -1,4 +1,4 @@
-# Search-FalconItTaskExecution
+﻿# Search-FalconItTaskExecution
 ## SYNOPSIS
 Start a search job for Falcon for IT task execution results
 ## DESCRIPTION
@@ -20,9 +20,12 @@ Search-FalconItTaskExecution [[-Filter] <String[]>] [[-GroupBy] <String[]>] [[-S
 ```
 POST /it-automation/entities/task-execution-results-search/v1
 ```
+### falconpy
+[ITAutomationStartExecutionResultsSearch](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationStartExecutionResultsSearch)
 ## USAGE
 ### Perform an asynchronous search for task execution results
 ```powershell
 Search-FalconItTaskExecution -GroupBy 'result.script_output' -Id <id> -Start '-90d'
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

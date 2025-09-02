@@ -1,4 +1,4 @@
-# Receive-FalconNgsSavedQuery
+﻿# Receive-FalconNgsSavedQuery
 ## SYNOPSIS
 Download a Falcon NGSIEM saved query YAML template
 ## DESCRIPTION
@@ -19,6 +19,8 @@ Receive-FalconNgsSavedQuery [[-Path] <String>] [-Id] <String> [-Domain] <String>
 ```
 GET /ngsiem-content/entities/savedqueries-template/v1
 ```
+### falconpy
+[GetSavedQueryTemplate](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#GetSavedQueryTemplate)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

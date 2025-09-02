@@ -1,4 +1,4 @@
-# Remove-FalconItHostGroup
+﻿# Remove-FalconItHostGroup
 ## SYNOPSIS
 Remove host groups from Falcon for IT policies
 ## DESCRIPTION
@@ -17,6 +17,8 @@ Remove-FalconItHostGroup [-PolicyId] <String> [-Id] <String[]> [-WhatIf] [-Confi
 ```
 PATCH /it-automation/entities/policies-host-groups/v1
 ```
+### falconpy
+[ITAutomationUpdatePolicyHostGroups](https://github.com/CrowdStrike/falconpy/wiki/host-group#ITAutomationUpdatePolicyHostGroups)
 ## USAGE
 
-_2025-08-04: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

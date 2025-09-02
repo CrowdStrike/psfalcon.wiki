@@ -1,4 +1,4 @@
-# New-FalconItTask
+﻿# New-FalconItTask
 ## SYNOPSIS
 Create Falcon for IT tasks
 ## DESCRIPTION
@@ -13,6 +13,7 @@ Requires 'IT Automation - Tasks: Write'.
 |Target|String|[Falcon Query Language](Filtering-Results) expression to define target hosts|||||X|
 |Parameter|Object[]|Task|||||X|
 |Query|Object|Query|||||X|
+|CompositeQuery|Object|Composite query|||||X|
 |Remediation|Object|Remediation|||||X|
 |Trigger|Object[]|Trigger condition|||||X|
 |Verification|Object[]|Verification condition|||||X|
@@ -23,13 +24,15 @@ Requires 'IT Automation - Tasks: Write'.
 |OutputParser|Object|Column and delimiter values to parse result output|||||X|
 ## SYNTAX
 ```powershell
-New-FalconItTask [-Name] <String> [[-Description] <String>] [[-TaskType] <String>] [[-AccessType] <String>] [[-Target] <String>] [[-Parameter] <Object[]>] [[-Query] <Object>] [[-Remediation] <Object>] [[-Trigger] <Object[]>] [[-Verification] <Object[]>] [[-OsQuery] <String>] [[-TaskGroupId] <String>] [[-UserGroupId] <String[]>] [[-UserId] <String[]>] [[-OutputParser] <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]
+New-FalconItTask [-Name] <String> [[-Description] <String>] [[-TaskType] <String>] [[-AccessType] <String>] [[-Target] <String>] [[-Parameter] <Object[]>] [[-Query] <Object>] [[-CompositeQuery] <Object>] [[-Remediation] <Object>] [[-Trigger] <Object[]>] [[-Verification] <Object[]>] [[-OsQuery] <String>] [[-TaskGroupId] <String>] [[-UserGroupId] <String[]>] [[-UserId] <String[]>] [[-OutputParser] <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ## REFERENCE
 ### Endpoints
 ```
 POST /it-automation/entities/tasks/v1
 ```
+### falconpy
+[ITAutomationCreateTask](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationCreateTask)
 ## USAGE
 ### Create a task
 ```powershell
@@ -51,4 +54,5 @@ New-FalconItTask -Name 'Multi-column task example' -Description 'Script task wit
 ```powershell
 New-FalconItTask -Name 'test rem with file v2' -Description 'test rem with file' -Target "platform_name:'Windows'" -TaskType remediation -AccessType Public -Remediation @{ windows = @{ action_type = 'command'; content = 'cmd /c echo "Hello, World!"'; file_ids = @('5ff...647_eb4...b8f') }}
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

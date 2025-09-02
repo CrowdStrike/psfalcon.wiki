@@ -1,4 +1,4 @@
-# Remove-FalconNgsParser
+﻿# Remove-FalconNgsParser
 ## SYNOPSIS
 Remove Falcon NGSIEM parsers
 ## DESCRIPTION
@@ -17,6 +17,8 @@ Remove-FalconNgsParser [-Id] <String> [-Repository] <String> [-WhatIf] [-Confirm
 ```
 DELETE /ngsiem-content/entities/parsers/v1
 ```
+### falconpy
+[DeleteParser](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#DeleteParser)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

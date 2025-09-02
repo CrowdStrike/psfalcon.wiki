@@ -1,4 +1,4 @@
-# New-FalconItTaskGroup
+﻿# New-FalconItTaskGroup
 ## SYNOPSIS
 Create Falcon for IT task groups
 ## DESCRIPTION
@@ -21,9 +21,12 @@ New-FalconItTaskGroup [-Name] <String> [[-Description] <String>] [[-AccessType] 
 ```
 POST /it-automation/entities/task-groups/v1
 ```
+### falconpy
+[ITAutomationCreateTaskGroup](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationCreateTaskGroup)
 ## USAGE
 ### Create a task group
 ```powershell
 New-FalconItTaskGroup -Name Group1 -Description 'This is a task group' -AccessType Shared -TaskId <id>,<id> -UserId <id>
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

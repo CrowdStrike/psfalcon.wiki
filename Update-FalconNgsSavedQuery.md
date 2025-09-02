@@ -1,4 +1,4 @@
-# Update-FalconNgsSavedQuery
+﻿# Update-FalconNgsSavedQuery
 ## SYNOPSIS
 Update a Falcon NGSIEM saved query using a YAML template
 ## DESCRIPTION
@@ -18,6 +18,8 @@ Update-FalconNgsSavedQuery [-Id] <String> [-Domain] <String> [-Path] <String> [-
 ```
 PATCH /ngsiem-content/entities/savedqueries-template/v1
 ```
+### falconpy
+[UpdateSavedQueryFromTemplate](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#UpdateSavedQueryFromTemplate)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

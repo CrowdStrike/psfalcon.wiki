@@ -1,4 +1,4 @@
-# Stop-FalconItTaskExecution
+﻿# Stop-FalconItTaskExecution
 ## SYNOPSIS
 Cancel a Falcon for IT task execution
 ## DESCRIPTION
@@ -16,6 +16,8 @@ Stop-FalconItTaskExecution [-Id] <String> [-WhatIf] [-Confirm] [<CommonParameter
 ```
 POST /it-automation/entities/task-execution-cancel/v1
 ```
+### falconpy
+[ITAutomationCancelTaskExecution](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationCancelTaskExecution)
 ## USAGE
 
-_2025-08-04: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

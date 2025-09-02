@@ -1,4 +1,4 @@
-# Get-FalconItScheduledTask
+﻿# Get-FalconItScheduledTask
 ## SYNOPSIS
 Search for Falcon for IT scheduled tasks
 ## DESCRIPTION
@@ -31,6 +31,8 @@ GET /it-automation/combined/scheduled-tasks/v1
 GET /it-automation/entities/scheduled-tasks/v1
 GET /it-automation/queries/scheduled-tasks/v1
 ```
+### falconpy
+[ITAutomationSearchScheduledTasks](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationSearchScheduledTasks)<BR>[ITAutomationGetScheduledTasks](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationGetScheduledTasks)<BR>[ITAutomationCombinedScheduledTasks](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationCombinedScheduledTasks)
 ## USAGE
 ### Retrieve details of a scheduled task
 ```powershell
@@ -44,4 +46,5 @@ Get-FalconItScheduledTask -Filter "created_by:'test.user@crowdstrike.com'" -Sort
 ```powershell
 Get-FalconItScheduledTask -Filter "created_by:'test.user@crowdstrike.com'" -Sort start_time -Limit 1 -Detailed
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

@@ -1,4 +1,4 @@
-# Get-FalconItHostExecution
+﻿# Get-FalconItHostExecution
 ## SYNOPSIS
 Search for host results of Falcon for IT task executions
 ## DESCRIPTION
@@ -22,9 +22,12 @@ Get-FalconItHostExecution [-Id] <String[]> [[-Filter] <String>] [[-Sort] <String
 ```
 GET /it-automation/entities/task-execution-host-status/v1
 ```
+### falconpy
+[ITAutomationGetTaskExecutionHostStatus](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationGetTaskExecutionHostStatus)
 ## USAGE
 ### Get status for hosts in a task execution
 ```powershell
 Get-FalconItHostExecution -Id <id>
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

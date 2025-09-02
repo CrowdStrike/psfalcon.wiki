@@ -1,4 +1,4 @@
-# Edit-FalconItTaskGroup
+﻿# Edit-FalconItTaskGroup
 ## SYNOPSIS
 Modify Falcon for IT task groups
 ## DESCRIPTION
@@ -25,9 +25,12 @@ Edit-FalconItTaskGroup [-Id] <String> [[-Name] <String>] [[-Description] <String
 ```
 PATCH /it-automation/entities/task-groups/v1
 ```
+### falconpy
+[ITAutomationUpdateTaskGroup](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationUpdateTaskGroup)
 ## USAGE
 ### Modify a task group
 ```powershell
 Edit-FalconItTaskGroup -Id <id> -Name 'taskgroup1.1' -Description 'This is an updated task group' -AccessType Shared -AddTaskId <id> -AddUserId <id> -RemoveTaskId <id>
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

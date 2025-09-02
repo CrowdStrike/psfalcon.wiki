@@ -1,4 +1,4 @@
-# Update-FalconNgsDashboard
+﻿# Update-FalconNgsDashboard
 ## SYNOPSIS
 Update a Falcon NGSIEM dashboard using a YAML template
 ## DESCRIPTION
@@ -18,6 +18,8 @@ Update-FalconNgsDashboard [-Id] <String> [-Domain] <String> [-Path] <String> [-W
 ```
 PATCH /ngsiem-content/entities/dashboards-template/v1
 ```
+### falconpy
+[UpdateDashboardFromTemplate](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#UpdateDashboardFromTemplate)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

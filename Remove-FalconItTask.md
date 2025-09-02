@@ -1,4 +1,4 @@
-# Remove-FalconItTask
+﻿# Remove-FalconItTask
 ## SYNOPSIS
 Remove Falcon for IT tasks
 ## DESCRIPTION
@@ -16,6 +16,8 @@ Remove-FalconItTask [-Id] <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 DELETE /it-automation/entities/tasks/v1
 ```
+### falconpy
+[ITAutomationDeleteTask](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationDeleteTask)
 ## USAGE
 
-_2025-08-04: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

@@ -1,4 +1,4 @@
-# Remove-FalconNgsSavedQuery
+﻿# Remove-FalconNgsSavedQuery
 ## SYNOPSIS
 Remove Falcon NGSIEM saved queries
 ## DESCRIPTION
@@ -17,6 +17,8 @@ Remove-FalconNgsSavedQuery [-Id] <String> [-Domain] <String> [-WhatIf] [-Confirm
 ```
 DELETE /ngsiem-content/entities/savedqueries/v1
 ```
+### falconpy
+[DeleteSavedQuery](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#DeleteSavedQuery)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

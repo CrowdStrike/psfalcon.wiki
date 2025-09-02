@@ -1,4 +1,4 @@
-# Send-FalconNgsParser
+﻿# Send-FalconNgsParser
 ## SYNOPSIS
 Create a Falcon NGSIEM parser from a YAML template
 ## DESCRIPTION
@@ -18,6 +18,8 @@ Send-FalconNgsParser [-Name] <String> [-Repository] <String> [-Path] <String> [-
 ```
 POST /ngsiem-content/entities/parsers-template/v1
 ```
+### falconpy
+[CreateParserFromTemplate](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#CreateParserFromTemplate)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

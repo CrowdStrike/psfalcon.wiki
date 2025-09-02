@@ -1,4 +1,4 @@
-# Get-FalconItPolicy
+﻿# Get-FalconItPolicy
 ## SYNOPSIS
 Search for Falcon for IT policies
 ## DESCRIPTION
@@ -27,6 +27,8 @@ Get-FalconItPolicy -Id <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
 GET /it-automation/entities/policies/v1
 GET /it-automation/queries/policies/v1
 ```
+### falconpy
+[ITAutomationQueryPolicies](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationQueryPolicies)<BR>[ITAutomationGetPolicies](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationGetPolicies)
 ## USAGE
 ### List policy identifiers
 ```powershell
@@ -36,4 +38,5 @@ Get-FalconItPolicy -Platform Linux -Sort 'modified_timestamp|desc'
 ```powershell
 Get-FalconItPolicy -Id <id>
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

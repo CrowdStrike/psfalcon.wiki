@@ -1,4 +1,4 @@
-# Receive-FalconNgsDashboard
+﻿# Receive-FalconNgsDashboard
 ## SYNOPSIS
 Download a Falcon NGSIEM dashboard YAML template
 ## DESCRIPTION
@@ -19,6 +19,8 @@ Receive-FalconNgsDashboard [[-Path] <String>] [-Id] <String> [-Domain] <String> 
 ```
 GET /ngsiem-content/entities/dashboards-template/v1
 ```
+### falconpy
+[GetDashboardTemplate](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#GetDashboardTemplate)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

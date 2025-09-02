@@ -1,4 +1,4 @@
-# Get-FalconItTaskExecutionSearch
+﻿# Get-FalconItTaskExecutionSearch
 ## SYNOPSIS
 Retrieve results for a Falcon for IT task execution search job, or host results from a search job
 ## DESCRIPTION
@@ -23,9 +23,11 @@ Get-FalconItTaskExecutionSearch [-Id] <String> [[-Sort] <String>] [[-Limit] <Int
 ## REFERENCE
 ### Endpoints
 ```
-GET /it-automation/entities/task-execution-results/v1
 GET /it-automation/entities/task-execution-results-search/v1
+GET /it-automation/entities/task-execution-results/v1
 ```
+### falconpy
+[ITAutomationGetExecutionResultsSearchStatus](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationGetExecutionResultsSearchStatus)<BR>[ITAutomationGetExecutionResults](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationGetExecutionResults)
 ## USAGE
 ### Retrieve the results of a task execution search
 ```powershell
@@ -35,4 +37,5 @@ Get-FalconItTaskExecutionSearch -Id <id>
 ```powershell
 Get-FalconItTaskExecutionSearch -Id <id> -HostResult
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

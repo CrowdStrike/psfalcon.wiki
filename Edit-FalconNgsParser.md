@@ -1,4 +1,4 @@
-# Edit-FalconNgsParser
+﻿# Edit-FalconNgsParser
 ## SYNOPSIS
 Modify Falcon NGSIEM parsers
 ## DESCRIPTION
@@ -21,6 +21,8 @@ Edit-FalconNgsParser [-Id] <String> [-Repository] <String> [-Script] <String> [-
 ```
 PATCH /ngsiem-content/entities/parsers/v1
 ```
+### falconpy
+[UpdateParser](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#UpdateParser)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

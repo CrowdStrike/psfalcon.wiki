@@ -1,4 +1,4 @@
-# Edit-FalconItTask
+﻿# Edit-FalconItTask
 ## SYNOPSIS
 Modify Falcon for IT tasks
 ## DESCRIPTION
@@ -13,6 +13,7 @@ Requires 'IT Automation - Tasks: Write'.
 |Target|String|[Falcon Query Language](Filtering-Results) expression to define target hosts|||||X|
 |Parameter|Object[]|Task|||||X|
 |Query|Object|Query|||||X|
+|CompositeQuery|Object|Composite query|||||X|
 |Remediation|Object|Remediation|||||X|
 |Trigger|Object[]|Trigger condition|||||X|
 |Verification|Object[]|Verification condition|||||X|
@@ -26,16 +27,19 @@ Requires 'IT Automation - Tasks: Write'.
 |Id|String|Task identifier||||X|X|
 ## SYNTAX
 ```powershell
-Edit-FalconItTask [[-Name] <String>] [[-Description] <String>] [[-TaskType] <String>] [[-AccessType] <String>] [[-Target] <String>] [[-Parameter] <Object[]>] [[-Query] <Object>] [[-Remediation] <Object>] [[-Trigger] <Object[]>] [[-Verification] <Object[]>] [[-OsQuery] <String>] [[-TaskGroupId] <String>] [[-AddUserGroupId] <String[]>] [[-AddUserId] <String[]>] [[-RemoveUserGroupId] <String[]>] [[-RemoveUserId] <String[]>] [[-OutputParser] <Object>] [-Id] <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+Edit-FalconItTask [[-Name] <String>] [[-Description] <String>] [[-TaskType] <String>] [[-AccessType] <String>] [[-Target] <String>] [[-Parameter] <Object[]>] [[-Query] <Object>] [[-CompositeQuery] <Object>] [[-Remediation] <Object>] [[-Trigger] <Object[]>] [[-Verification] <Object[]>] [[-OsQuery] <String>] [[-TaskGroupId] <String>] [[-AddUserGroupId] <String[]>] [[-AddUserId] <String[]>] [[-RemoveUserGroupId] <String[]>] [[-RemoveUserId] <String[]>] [[-OutputParser] <Object>] [-Id] <String> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ## REFERENCE
 ### Endpoints
 ```
 PATCH /it-automation/entities/tasks/v1
 ```
+### falconpy
+[ITAutomationUpdateTask](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationUpdateTask)
 ## USAGE
 ### Modify a task
 ```powershell
 Edit-FalconItTask -Id <id> -Name 'it automation test - 1' -Description 'Updated description' -Target "platform_name:'Windows'" -TaskType query -Query @{ windows = @{ content = 'pwd'; language = 'powershell' }}
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

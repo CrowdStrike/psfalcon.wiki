@@ -1,4 +1,4 @@
-# Send-FalconNgsLookupFile
+﻿# Send-FalconNgsLookupFile
 ## SYNOPSIS
 Create a Falcon NGSIEM lookup file from a CSV
 ## DESCRIPTION
@@ -18,6 +18,8 @@ Send-FalconNgsLookupFile [-Filename] <String> [-Domain] <String> [-Path] <String
 ```
 POST /ngsiem-content/entities/lookupfiles/v1
 ```
+### falconpy
+[CreateLookupFile](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#CreateLookupFile)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

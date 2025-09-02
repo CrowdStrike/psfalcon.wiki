@@ -1,4 +1,4 @@
-# New-FalconNgsParser
+﻿# New-FalconNgsParser
 ## SYNOPSIS
 Create a Falcon NGSIEM parser
 ## DESCRIPTION
@@ -21,6 +21,8 @@ New-FalconNgsParser [-Name] <String> [-Repository] <String> [-Script] <String> [
 ```
 POST /ngsiem-content/entities/parsers/v1
 ```
+### falconpy
+[CreateParser](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#CreateParser)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_

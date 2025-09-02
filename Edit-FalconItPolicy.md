@@ -1,4 +1,4 @@
-# Edit-FalconItPolicy
+﻿# Edit-FalconItPolicy
 ## SYNOPSIS
 Modify Falcon for IT policies
 ## DESCRIPTION
@@ -20,6 +20,8 @@ Edit-FalconItPolicy [-Id] <String> [[-Name] <String>] [[-Description] <String>] 
 ```
 PATCH /it-automation/entities/policies/v1
 ```
+### falconpy
+[ITAutomationUpdatePolicies](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationUpdatePolicies)
 ## USAGE
 ### Modify a policy
 ```powershell
@@ -44,4 +46,5 @@ $Config = @{
 }
 Edit-FalconItPolicy -Id <id> -Description 'update description' -Config $Config
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-02: PSFalcon v2.2.9_

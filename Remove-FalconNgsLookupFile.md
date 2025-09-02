@@ -1,4 +1,4 @@
-# Remove-FalconNgsLookupFile
+﻿# Remove-FalconNgsLookupFile
 ## SYNOPSIS
 Remove Falcon NGSIEM lookup files
 ## DESCRIPTION
@@ -17,6 +17,8 @@ Remove-FalconNgsLookupFile [-Filename] <String> [-Domain] <String> [-WhatIf] [-C
 ```
 DELETE /ngsiem-content/entities/lookupfiles/v1
 ```
+### falconpy
+[DeleteLookupFile](https://github.com/CrowdStrike/falconpy/wiki/ngsiem-content#DeleteLookupFile)
 ## USAGE
 
-_2025-08-05: PSFalcon v2.2.9_
+_2025-09-02: PSFalcon v2.2.9_
