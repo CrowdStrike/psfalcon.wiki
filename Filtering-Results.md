@@ -21,11 +21,11 @@ Values in an FQL statement tend to either be restricted to `$true`, `$false`, `n
 Comparison operators can be combined, depending on context.
 
 * `=`: Equal to
-* `<`: Occurred before following value
-* `>`: Occurred after following value
-* `!`: Does not include following value
-* `*`: Include following value as partial match
-* `~`: Text match following value and ignore spaces, case, and punctuation
+* `!`: Not equal to
+* `<`: Occurred before
+* `>`: Occurred after
+* `*`: Partial match
+* `~`: Case insensitive
 
 ```powershell
 -Filter "last_seen:>'YYYY-MM-DD'"
