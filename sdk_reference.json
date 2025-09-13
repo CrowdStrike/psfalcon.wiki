@@ -9172,12 +9172,6 @@
     "method": "post"
   },
   {
-    "collection": "intelligence",
-    "operationId": "LookupIndicators",
-    "path": "/intelligence/combined/lookup-indicators/v1",
-    "method": "post"
-  },
-  {
     "collection": "custom-ioa",
     "operationId": "get_patterns",
     "path": "/ioarules/entities/pattern-severities/v1",
@@ -12864,75 +12858,6 @@
     }
   },
   {
-    "collection": "overwatch-dashboard",
-    "operationId": "AggregatesDetectionsGlobalCounts",
-    "path": "/overwatch-dashboards/aggregates/detections-global-counts/v1",
-    "method": "get",
-    "psfalcon": {
-      "command": "Get-FalconOverWatchDetection",
-      "synopsis": "Retrieve the total number of Falcon OverWatch detections across all customers",
-      "description": "Requires 'OverWatch Dashboard: Read'.",
-      "required_parameters": [
-        {
-          "name": "Filter",
-          "type": "String",
-          "description": "Falcon Query Language expression to limit results"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconOverWatchDetection"
-    }
-  },
-  {
-    "collection": "overwatch-dashboard",
-    "operationId": "AggregatesEventsCollections",
-    "path": "/overwatch-dashboards/aggregates/events-collections/GET/v1",
-    "method": "post"
-  },
-  {
-    "collection": "overwatch-dashboard",
-    "operationId": "AggregatesEvents",
-    "path": "/overwatch-dashboards/aggregates/events/GET/v1",
-    "method": "post"
-  },
-  {
-    "collection": "overwatch-dashboard",
-    "operationId": "AggregatesIncidentsGlobalCounts",
-    "path": "/overwatch-dashboards/aggregates/incidents-global-counts/v1",
-    "method": "get",
-    "psfalcon": {
-      "command": "Get-FalconOverWatchIncident",
-      "synopsis": "Retrieve the total number of Falcon OverWatch incidents across all customers",
-      "description": "Requires 'OverWatch Dashboard: Read'.",
-      "required_parameters": [
-        {
-          "name": "Filter",
-          "type": "String",
-          "description": "Falcon Query Language expression to limit results"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconOverWatchIncident"
-    }
-  },
-  {
-    "collection": "overwatch-dashboard",
-    "operationId": "AggregatesOWEventsGlobalCounts",
-    "path": "/overwatch-dashboards/aggregates/ow-events-global-counts/v1",
-    "method": "get",
-    "psfalcon": {
-      "command": "Get-FalconOverWatchEvent",
-      "synopsis": "Retrieve the total number of Falcon OverWatch events across all customers",
-      "description": "Requires 'OverWatch Dashboard: Read'.",
-      "required_parameters": [
-        {
-          "name": "Filter",
-          "type": "String",
-          "description": "Falcon Query Language expression to limit results"
-        }
-      ],
-      "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconOverWatchEvent"
-    }
-  },
-  {
     "collection": "api-integrations",
     "operationId": "GetCombinedPluginConfigs",
     "path": "/plugins/combined/configs/v1",
@@ -13142,7 +13067,7 @@
     "psfalcon": {
       "command": "Get-FalconUninstallToken",
       "synopsis": "Retrieve an uninstallation or maintenance token",
-      "description": "Requires 'Sensor update policies: Write', plus related permission(s) for 'Include' selection(s).",
+      "description": "Requires 'Sensor update policies: Write', plus related permission(s) for \"Include\" selection(s).",
       "required_parameters": [
         {
           "name": "Id",
@@ -16902,7 +16827,7 @@
   },
   {
     "collection": "cloud-snapshots",
-    "operationId": "GetCredentialsMixin0Mixin62",
+    "operationId": "GetCredentialsMixin0Mixin60",
     "path": "/snapshots/entities/image-registry-credentials/v1",
     "method": "get",
     "psfalcon": {
@@ -17290,13 +17215,7 @@
     "collection": "user-management",
     "operationId": "entitiesRolesGETV2",
     "path": "/user-management/entities/roles/GET/v2",
-    "method": "post"
-  },
-  {
-    "collection": "user-management",
-    "operationId": "entitiesRolesV1",
-    "path": "/user-management/entities/roles/v1",
-    "method": "get",
+    "method": "post",
     "psfalcon": {
       "command": "Get-FalconRole",
       "synopsis": "Search for user roles and assignments",
@@ -17310,6 +17229,12 @@
       ],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconRole"
     }
+  },
+  {
+    "collection": "user-management",
+    "operationId": "entitiesRolesV1",
+    "path": "/user-management/entities/roles/v1",
+    "method": "get"
   },
   {
     "collection": "user-management",
