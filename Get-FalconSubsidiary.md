@@ -2,7 +2,7 @@
 ## SYNOPSIS
 Search for subsidiaries in Falcon Discover
 ## DESCRIPTION
-Requires 'Falcon Discover: Read'.
+Requires 'Assets: Read'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|

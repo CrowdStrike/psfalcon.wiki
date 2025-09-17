@@ -5618,7 +5618,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "Detailed",
@@ -5642,7 +5642,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "Detailed",
@@ -5661,7 +5661,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "Id",
@@ -5685,7 +5685,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "Id",
@@ -5709,7 +5709,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "Id",
@@ -5728,7 +5728,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "Id",
@@ -5752,7 +5752,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "Id",
@@ -5776,7 +5776,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "Account",
@@ -5795,7 +5795,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "Application",
@@ -5814,7 +5814,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconAsset"
     }
@@ -5833,7 +5833,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "IoT",
@@ -5852,7 +5852,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "Login",
@@ -6483,7 +6483,7 @@
     "psfalcon": {
       "command": "Get-FalconSubsidiary",
       "synopsis": "Search for subsidiaries in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read'.",
+      "description": "Requires 'Assets: Read'.",
       "required_parameters": [
         {
           "name": "Detailed",
@@ -6514,7 +6514,7 @@
     "psfalcon": {
       "command": "Get-FalconSubsidiary",
       "synopsis": "Search for subsidiaries in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read'.",
+      "description": "Requires 'Assets: Read'.",
       "required_parameters": [
         {
           "name": "Id",
@@ -6533,7 +6533,7 @@
     "psfalcon": {
       "command": "New-FalconAsset",
       "synopsis": "Add external assets to Falcon Discover",
-      "description": "Requires 'Falcon Discover: Write'.",
+      "description": "Requires 'Assets: Write'.",
       "required_parameters": [
         {
           "name": "Asset",
@@ -6552,7 +6552,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "Id",
@@ -6576,7 +6576,7 @@
     "psfalcon": {
       "command": "Remove-FalconAsset",
       "synopsis": "Remove external assets from Falcon Discover",
-      "description": "Requires 'Falcon Discover: Write'.",
+      "description": "Requires 'Assets: Write'.",
       "required_parameters": [
         {
           "name": "Comment",
@@ -6600,7 +6600,7 @@
     "psfalcon": {
       "command": "Edit-FalconAsset",
       "synopsis": "Assign criticality to an external asset within Falcon Discover",
-      "description": "Requires 'Falcon Discover: Write'.",
+      "description": "Requires 'Assets: Write'.",
       "required_parameters": [
         {
           "name": "Cid",
@@ -6624,7 +6624,7 @@
     "psfalcon": {
       "command": "Get-FalconSubsidiary",
       "synopsis": "Search for subsidiaries in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read'.",
+      "description": "Requires 'Assets: Read'.",
       "required_parameters": [],
       "link": "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconSubsidiary"
     }
@@ -6643,7 +6643,7 @@
     "psfalcon": {
       "command": "Get-FalconAsset",
       "synopsis": "Search for assets in Falcon Discover",
-      "description": "Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.",
+      "description": "Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.",
       "required_parameters": [
         {
           "name": "External",

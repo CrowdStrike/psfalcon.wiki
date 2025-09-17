@@ -2,7 +2,7 @@
 ## SYNOPSIS
 Assign criticality to an external asset within Falcon Discover
 ## DESCRIPTION
-Requires 'Falcon Discover: Write'.
+Requires 'Assets: Write'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|

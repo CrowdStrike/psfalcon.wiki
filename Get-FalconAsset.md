@@ -2,7 +2,7 @@
 ## SYNOPSIS
 Search for assets in Falcon Discover
 ## DESCRIPTION
-Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.
+Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|

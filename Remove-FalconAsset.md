@@ -2,7 +2,7 @@
 ## SYNOPSIS
 Remove external assets from Falcon Discover
 ## DESCRIPTION
-Requires 'Falcon Discover: Write'.
+Requires 'Assets: Write'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
