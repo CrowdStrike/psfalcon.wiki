@@ -1,4 +1,4 @@
-# Export-FalconConfig
+﻿# Export-FalconConfig
 ## SYNOPSIS
 Create an archive containing Falcon configuration files
 ## DESCRIPTION
@@ -8,7 +8,7 @@ existing CID or create them in another CID.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
-|Select|String[]|Selected items to export from your current CID, or leave unspecified to export all available items|||`ContentPolicy`<BR>`DeviceControlPolicy`<BR>`FileVantagePolicy`<BR>`FileVantageRuleGroup`<BR>`FirewallGroup`<BR>`FirewallPolicy`<BR>`HostGroup`<BR>`IoaExclusion`<BR>`IoaGroup`<BR>`Ioc`<BR>`MlExclusion`<BR>`PreventionPolicy`<BR>`ResponsePolicy`<BR>`Script`<BR>`SensorUpdatePolicy`<BR>`SvExclusion`|||
+|Select|String[]|Selected items to export from your current CID, or leave unspecified to export all available items|||`ContentPolicy`<BR>`DeviceControlPolicy`<BR>`FileVantagePolicy`<BR>`FileVantageRuleGroup`<BR>`FirewallGroup`<BR>`FirewallLocation`<BR>`FirewallPolicy`<BR>`HostGroup`<BR>`IoaExclusion`<BR>`IoaGroup`<BR>`Ioc`<BR>`MlExclusion`<BR>`PreventionPolicy`<BR>`ResponsePolicy`<BR>`Script`<BR>`SensorUpdatePolicy`<BR>`SvExclusion`|||
 |Force|Switch|Overwrite an existing file when present||||||
 ## SYNTAX
 ```powershell
@@ -32,4 +32,4 @@ Export-FalconConfig -Select HostGroup, FirewallGroup, FirewallPolicy
 
 _See [Import-FalconConfig](Import-FalconConfig)_.
 
-_2024-12-19: PSFalcon v2.2.8_
+_2025-09-19: PSFalcon v2.2.9_

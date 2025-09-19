@@ -1,6 +1,6 @@
-# Export-FalconWorkflow
+﻿# Export-FalconWorkflow
 ## SYNOPSIS
-Export a Falcon Fusion workflow YAML
+Export a Falcon Fusion SOAR workflow YAML
 ## DESCRIPTION
 Requires 'Workflow: Read'.
 ## PARAMETERS
@@ -23,4 +23,4 @@ GET /workflows/entities/definitions/export/v1
 [WorkflowDefinitionsExport](https://github.com/CrowdStrike/falconpy/wiki/workflows#WorkflowDefinitionsExport)
 ## USAGE
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

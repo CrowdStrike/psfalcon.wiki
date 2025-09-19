@@ -1,22 +1,29 @@
-# Import-FalconConfig
+﻿# Import-FalconConfig
 ## SYNOPSIS
 Import items from a 'FalconConfig' archive into your Falcon environment
 ## DESCRIPTION
 Creates groups, policies, exclusions, rules and scripts within a 'FalconConfig' archive within your authenticated
 Falcon environment.
 
-Anything that already exists will be ignored and no existing items will be modified unless the relevant switch
-parameters are included.
+Anything that already exists will be ignored and no existing items will be modified unless the relevant parameters
+are included.
+
+If using 'Select', any dependencies are added based on your input and whether or not the 'AssignExisting' switch
+is included.
+
+'Sensor Download: Read' permission is required for CID comparison in Flight Control environments, and 'Read' and
+'Write' permissions are required for all items being imported.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Path|String|FalconConfig archive path||||||
+|Select|String[]|Import selected files from archive|||`ContentPolicy`<BR>`DeviceControlPolicy`<BR>`FileVantagePolicy`<BR>`FileVantageRuleGroup`<BR>`FirewallGroup`<BR>`FirewallLocation`<BR>`FirewallPolicy`<BR>`HostGroup`<BR>`IoaExclusion`<BR>`IoaGroup`<BR>`Ioc`<BR>`MlExclusion`<BR>`PreventionPolicy`<BR>`ResponsePolicy`<BR>`Script`<BR>`SensorUpdatePolicy`<BR>`SvExclusion`|||
 |AssignExisting|Switch|Assign existing host groups with identical names to imported items||||||
-|ModifyDefault|String[]|Modify specified 'platform_default' policies to match import|||`ContentPolicy`<BR>`DeviceControlPolicy`<BR>`PreventionPolicy`<BR>`ResponsePolicy`<BR>`SensorUpdatePolicy`|||
-|ModifyExisting|String[]|Modify existing specified items to match import|||`ContentPolicy`<BR>`DeviceControlPolicy`<BR>`FileVantagePolicy`<BR>`FileVantageRuleGroup`<BR>`FirewallGroup`<BR>`FirewallPolicy`<BR>`HostGroup`<BR>`IoaExclusion`<BR>`IoaGroup`<BR>`Ioc`<BR>`MlExclusion`<BR>`PreventionPolicy`<BR>`ResponsePolicy`<BR>`Script`<BR>`SensorUpdatePolicy`<BR>`SvExclusion`|||
+|ModifyDefault|String[]|Modify default policies to match import. Use 'All' for all possible values (or all values in 'Select')|||`All`<BR>`ContentPolicy`<BR>`DeviceControlPolicy`<BR>`PreventionPolicy`<BR>`ResponsePolicy`<BR>`SensorUpdatePolicy`|||
+|ModifyExisting|String[]|Modify existing items to match import. Use 'All' for all possible values (or all values in 'Select')|||`All`<BR>`ContentPolicy`<BR>`DeviceControlPolicy`<BR>`FileVantagePolicy`<BR>`FileVantageRuleGroup`<BR>`FirewallGroup`<BR>`FirewallLocation`<BR>`FirewallPolicy`<BR>`HostGroup`<BR>`IoaExclusion`<BR>`IoaGroup`<BR>`Ioc`<BR>`MlExclusion`<BR>`PreventionPolicy`<BR>`ResponsePolicy`<BR>`Script`<BR>`SensorUpdatePolicy`<BR>`SvExclusion`|||
 ## SYNTAX
 ```powershell
-Import-FalconConfig [-Path] <String> [-AssignExisting] [-ModifyDefault <String[]>] [-ModifyExisting <String[]>] [-WhatIf] [-Confirm] [<CommonParameters>]
+Import-FalconConfig [-Path] <String> [-Select <String[]>] [-AssignExisting] [-ModifyDefault <String[]>] [-ModifyExisting <String[]>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ## USAGE
 ### Import configurations
@@ -58,4 +65,4 @@ If `ModifyDefault` is not specified, `platform_default` policies will not be mod
 
 _See [Export-FalconConfig](Export-FalconConfig)_.
 
-_2024-12-19: PSFalcon v2.2.8_
+_2025-09-19: PSFalcon v2.2.9_

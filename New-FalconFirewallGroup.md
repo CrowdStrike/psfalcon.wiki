@@ -7,8 +7,8 @@ Requires 'Firewall management: Write'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Name|String|Rule group name|||||X|
-|Enabled|Boolean|Rule group status|||||X|
-|Platform|String|Operating system platform|||||X|
+|Enabled|Boolean|Rule group enablement status|||||X|
+|Platform|String|Operating system platform [default: windows]|||||X|
 |Description|String|Rule group description|||||X|
 |Rule|Object[]|Firewall rules|||||X|
 |Comment|String|Audit log comment|||||X|
@@ -17,7 +17,7 @@ Requires 'Firewall management: Write'.
 |Validate|Switch|Toggle to perform validation, instead of creating rule group||||||
 ## SYNTAX
 ```powershell
-New-FalconFirewallGroup [-Name] <String> [-Enabled] <Boolean> [-Platform] <String> [[-Description] <String>] [[-Rule] <Object[]>] [[-Comment] <String>] [[-Library] <String>] [[-CloneId] <String>] [[-Platform] <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
+New-FalconFirewallGroup [-Name] <String> [-Enabled] <Boolean> [-Platform] <String> [[-Description] <String>] [[-Rule] <Object[]>] [[-Comment] <String>] [[-Library] <String>] [[-CloneId] <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
 New-FalconFirewallGroup [-Name] <String> [-Enabled] <Boolean> [-Platform] <String> [[-Description] <String>] [[-Rule] <Object[]>] [[-Comment] <String>] [[-Library] <String>] [[-CloneId] <String>] -Validate [-WhatIf] [-Confirm] [<CommonParameters>]
@@ -57,4 +57,4 @@ $Rule = @(
 New-FalconFirewallGroup -Name 'test rule group' -Enabled $true -Platform windows -Description 'describing a rule group' -Rule $Rule
 ```
 
-_2025-01-31: PSFalcon v2.2.8_
+_2025-09-19: PSFalcon v2.2.9_

@@ -1,6 +1,6 @@
-# Invoke-FalconWorkflow
+﻿# Invoke-FalconWorkflow
 ## SYNOPSIS
-Execute an on-demand Falcon Fusion workflow
+Execute an on-demand Falcon Fusion SOAR workflow
 ## DESCRIPTION
 Requires 'Workflow: Write'.
 ## PARAMETERS
@@ -29,4 +29,4 @@ POST /workflows/entities/execute/v1
 [WorkflowExecute](https://github.com/CrowdStrike/falconpy/wiki/workflows#WorkflowExecute)
 ## USAGE
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

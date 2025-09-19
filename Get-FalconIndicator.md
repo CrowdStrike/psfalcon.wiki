@@ -1,6 +1,6 @@
 ﻿# Get-FalconIndicator
 ## SYNOPSIS
-Search for intelligence indicators
+Search for Falcon Intelligence indicators
 ## DESCRIPTION
 Requires 'Indicators (Falcon Intelligence): Read'.
 ## PARAMETERS
@@ -57,4 +57,5 @@ Get-FalconIndicator -Filter "type:'domain'+indicator:'example.com'" -Detailed
 ```powershell
 Get-FalconIndicator -Filter "type:'domain'+indicator:['example.com','example2.com']" -Detailed
 ```
-_2025-08-04: PSFalcon v2.2.5_
+
+_2025-09-19: PSFalcon v2.2.9_

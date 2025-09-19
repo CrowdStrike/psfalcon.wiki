@@ -1,12 +1,12 @@
-# Request-FalconToken
+﻿# Request-FalconToken
 ## SYNOPSIS
 Request an OAuth2 access token
 ## DESCRIPTION
 If successful, your credentials ('ClientId', 'ClientSecret', 'MemberCid' and 'Cloud'/'CustomUrl'/'Hostname') and
 token are cached for re-use.
 
-If an active OAuth2 access token is due to expire in less than 60 seconds, a new token will automatically be
-requested using your cached credentials.
+If an active OAuth2 access token is due to expire in less than 240 seconds, a new token will automatically
+be requested using your cached credentials.
 
 The 'Collector' parameter allows for the submission of a [System.Collections.Hashtable] object containing the
 parameters included with a 'Register-FalconEventCollector' command ('Path', 'Token' and 'Enable') in order to
@@ -40,4 +40,4 @@ POST /oauth2/token
 [oauth2AccessToken](https://github.com/CrowdStrike/falconpy/wiki/oauth2#oauth2AccessToken)
 ## USAGE
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

@@ -1,4 +1,4 @@
-# Edit-FalconAsset
+﻿# Edit-FalconAsset
 ## SYNOPSIS
 Assign criticality to an external asset within Falcon Discover
 ## DESCRIPTION
@@ -7,12 +7,13 @@ Requires 'Assets: Write'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Criticality|String|Asset criticality level|||`Critical`<BR>`High`<BR>`Noncritical`<BR>`Unassigned`|||
-|Comment|String|Audit log comment||||||
+|Description|String|Asset criticality description||||||
+|Triage|Object|Triage||||||
 |Cid|String|Customer identifier|||||X|
 |Id|String|External asset identifier||||X|X|
 ## SYNTAX
 ```powershell
-Edit-FalconAsset [[-Criticality] <String>] [[-Comment] <String>] [-Cid] <String> [-Id] <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+Edit-FalconAsset [[-Criticality] <String>] [[-Description] <String>] [[-Triage] <Object>] [-Cid] <String> [-Id] <String> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ## REFERENCE
 ### Endpoints
@@ -23,4 +24,4 @@ PATCH /fem/entities/external-assets/v1
 [patch_external_assets](https://github.com/CrowdStrike/falconpy/wiki/exposure-management#patch_external_assets)
 ## USAGE
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

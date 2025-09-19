@@ -1,4 +1,4 @@
-# New-FalconDeviceControlPolicy
+﻿# New-FalconDeviceControlPolicy
 ## SYNOPSIS
 Create Falcon Device Control policies
 ## DESCRIPTION
@@ -10,10 +10,11 @@ Requires 'Device control policies: Write'.
 |Name|String|Policy name||||||
 |PlatformName|String|Operating system platform|||`Windows`<BR>`Mac`<BR>`Linux`|||
 |Description|String|Policy description||||||
-|Setting|Object|||||||
+|UsbSetting|Object|USB settings [default values will be supplied if omitted]||||||
+|BluetoothSetting|Object|Bluetooth settings [default values will be supplied if omitted]||||||
 ## SYNTAX
 ```powershell
-New-FalconDeviceControlPolicy [-Name] <String> [-PlatformName] <String> [[-Description] <String>] [[-Setting] <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]
+New-FalconDeviceControlPolicy [-Name] <String> [-PlatformName] <String> [[-Description] <String>] [[-UsbSetting] <Object>] [[-BluetoothSetting] <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
 New-FalconDeviceControlPolicy -InputObject <Object[]> [-WhatIf] [-Confirm] [<CommonParameters>]
@@ -21,14 +22,14 @@ New-FalconDeviceControlPolicy -InputObject <Object[]> [-WhatIf] [-Confirm] [<Com
 ## REFERENCE
 ### Endpoints
 ```
-POST /policy/entities/device-control/v1
+POST /policy/entities/device-control/v2
 ```
 ### falconpy
-[createDeviceControlPolicies](https://github.com/CrowdStrike/falconpy/wiki/device-control-policies#createDeviceControlPolicies)
+[postDeviceControlPoliciesV2](https://github.com/CrowdStrike/falconpy/wiki/device-control-policies#postDeviceControlPoliciesV2)
 ## USAGE
 ### Create a policy
 ```powershell
 New-FalconDeviceControlPolicy -PlatformName Windows -Name 'My Device Control Policy' -Description 'Short description of my Device Control policy.'
 ```
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

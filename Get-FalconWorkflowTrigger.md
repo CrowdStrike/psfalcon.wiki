@@ -1,6 +1,6 @@
-# Get-FalconWorkflowTrigger
+﻿# Get-FalconWorkflowTrigger
 ## SYNOPSIS
-Search for Falcon Fusion workflow triggers
+Search for Falcon Fusion SOAR workflow triggers
 ## DESCRIPTION
 Requires 'Workflow: Read'.
 ## PARAMETERS
@@ -20,4 +20,4 @@ GET /workflows/combined/triggers/v1
 [WorkflowTriggersCombined](https://github.com/CrowdStrike/falconpy/wiki/workflows#WorkflowTriggersCombined)
 ## USAGE
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

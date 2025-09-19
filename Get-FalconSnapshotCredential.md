@@ -1,4 +1,4 @@
-# Get-FalconSnapshotCredential
+﻿# Get-FalconSnapshotCredential
 ## SYNOPSIS
 Gets the registry credentials
 ## DESCRIPTION
@@ -13,7 +13,7 @@ Get-FalconSnapshotCredential [-WhatIf] [-Confirm] [<CommonParameters>]
 GET /snapshots/entities/image-registry-credentials/v1
 ```
 ### falconpy
-[GetCredentialsMixin0Mixin61](https://github.com/CrowdStrike/falconpy/wiki/cloud-snapshots#GetCredentialsMixin0Mixin61)
+[GetCredentialsMixin0Mixin60](https://github.com/CrowdStrike/falconpy/wiki/cloud-snapshots#GetCredentialsMixin0Mixin60)
 ## USAGE
 
-_2024-12-19: PSFalcon v2.2.8_
+_2025-09-19: PSFalcon v2.2.9_

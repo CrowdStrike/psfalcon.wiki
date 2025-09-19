@@ -1,4 +1,4 @@
-# Edit-FalconContainerPolicy
+﻿# Edit-FalconContainerPolicy
 ## SYNOPSIS
 Modify a Falcon Cloud Security container policy
 ## DESCRIPTION
@@ -8,7 +8,7 @@ Requires 'Falcon Container Image: Write'.
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String|Image assessment policy identifier||||X|X|
 |Name|String|Policy name|||||X|
-|Enabled|Boolean|Policy enablement|||||X|
+|Enabled|Boolean|Policy enablement status|||||X|
 |Description|String|Policy description|||||X|
 |Rule|Hashtable[]|One or more hashtables containing rule "action" and "policy_rules_data"|||||X|
 ## SYNTAX
@@ -24,4 +24,4 @@ PATCH /container-security/entities/image-assessment-policies/v1
 [UpdatePolicies](https://github.com/CrowdStrike/falconpy/wiki/falcon-container#UpdatePolicies)
 ## USAGE
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

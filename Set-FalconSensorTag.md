@@ -1,4 +1,4 @@
-# Set-FalconSensorTag
+﻿# Set-FalconSensorTag
 ## SYNOPSIS
 Use Real-time Response to set SensorGroupingTags on a host
 ## DESCRIPTION
@@ -10,7 +10,7 @@ Requires 'Hosts: Read', 'Sensor update policies: Write', 'Real time response: Re
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
-|Tag|String[]|SensorGroupingTag value ['SensorGroupingTags/<string>']||||||
+|Tag|String[]|SensorGroupingTag value ['FalconSensorTags/<string>']||||||
 |QueueOffline|Boolean|Add command request to the offline queue||||||
 |Id|String[]|Host identifier||||X|X|
 ## SYNTAX
@@ -24,4 +24,4 @@ Set-FalconSensorTag [-Tag] <String[]> [[-QueueOffline] <Boolean>] [-Id] <String[
 Set-FalconSensorTag -Id <id>, <id> -Tag SensorGroupingTags/tag1, SensorGroupingTags/tag2 [-QueueOffline]
 ```
 
-_2025-02-21: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

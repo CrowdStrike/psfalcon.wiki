@@ -1,6 +1,6 @@
-# Redo-FalconWorkflow
+﻿# Redo-FalconWorkflow
 ## SYNOPSIS
-Resume or retry a failed Falcon Fusion workflow execution
+Resume or retry a failed Falcon Fusion SOAR workflow execution
 ## DESCRIPTION
 Requires 'Workflow: Write'.
 ## PARAMETERS
@@ -20,4 +20,4 @@ POST /workflows/entities/execution-actions/v1
 [WorkflowExecutionsAction](https://github.com/CrowdStrike/falconpy/wiki/workflows#WorkflowExecutionsAction)
 ## USAGE
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

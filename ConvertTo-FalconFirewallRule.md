@@ -1,4 +1,4 @@
-# ConvertTo-FalconFirewallRule
+﻿# ConvertTo-FalconFirewallRule
 ## SYNOPSIS
 Convert firewall rules to be compatible with Falcon Firewall Management
 ## DESCRIPTION
@@ -12,16 +12,16 @@ Converted rules used with 'New-FalconFirewallGroup' to create groups containing 
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
-|Map|Hashtable|A hashtable containing the following keys with the corresponding CSV column or rule property as the value<BR><BR>Required: action, description, direction, enabled, local_address, local_port, name, protocol, remote_address,<BR>  remote_port<BR>Optional: image_name, network_location, service_name||||||
+|Map|Hashtable|A hashtable containing the following keys with the corresponding CSV column or rule property name as the value. A<BR>default map will be used if one is not provided.<BR><BR>Mandatory: action, description, direction, enabled, local_address, name, protocol, remote_address<BR>Optional: fqdn, fqdn_enabled, image_name, local_port, network_location, platform_ids, remote_port, service_name||||||
 |Path|String|Path to a CSV file containing rules to convert||||||
-|Object|Object|An existing rule object to convert||||X||
+|Object|Object|A rule object to convert||||X||
 ## SYNTAX
 ```powershell
-ConvertTo-FalconFirewallRule [-Map] <Hashtable> [-Path] <String> [<CommonParameters>]
+ConvertTo-FalconFirewallRule [[-Map] <Hashtable>] [-Path] <String> [<CommonParameters>]
 ```
 ```powershell
-ConvertTo-FalconFirewallRule [-Map] <Hashtable> -Object <Object> [<CommonParameters>]
+ConvertTo-FalconFirewallRule [[-Map] <Hashtable>] -Object <Object> [<CommonParameters>]
 ```
 ## USAGE
 
-_2024-12-19: PSFalcon v2.2.8_
+_2025-09-19: PSFalcon v2.2.9_

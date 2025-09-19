@@ -1,4 +1,4 @@
-# Set-FalconItPolicyPrecedence
+﻿# Set-FalconItPolicyPrecedence
 ## SYNOPSIS
 Set Falcon for IT policy precedence
 ## DESCRIPTION
@@ -17,10 +17,13 @@ Set-FalconItPolicyPrecedence [-Platform] <String> [-Id] <String[]> [-WhatIf] [-C
 ```
 PATCH /it-automation/entities/policies-precedence/v1
 ```
+### falconpy
+[ITAutomationUpdatePoliciesPrecedence](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationUpdatePoliciesPrecedence)
 ## USAGE
 ### Set policy precedence
 **NOTE**: All policy ids (with the exception of `platform_default`) must be supplied in desired precedence order.
 ```powershell
 Set-FalconItPolicyPrecedence -Platform Mac -Id <id>,<id>,<id>
 ```
-_2025-08-04: PSFalcon v2.2.9_
+
+_2025-09-19: PSFalcon v2.2.9_

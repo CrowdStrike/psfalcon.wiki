@@ -1,4 +1,4 @@
-# Get-FalconRole
+﻿# Get-FalconRole
 ## SYNOPSIS
 Search for user roles and assignments
 ## DESCRIPTION
@@ -30,12 +30,12 @@ Get-FalconRole -UserId <String> [[-Cid] <String>] [[-DirectOnly] <Boolean>] [[-F
 ## REFERENCE
 ### Endpoints
 ```
-GET /user-management/combined/user-roles/v1
-GET /user-management/entities/roles/v1
+GET /user-management/combined/user-roles/v2
 GET /user-management/queries/roles/v1
+POST /user-management/entities/roles/GET/v2
 ```
 ### falconpy
-[queriesRolesV1](https://github.com/CrowdStrike/falconpy/wiki/user-management#queriesRolesV1)<BR>[entitiesRolesV1](https://github.com/CrowdStrike/falconpy/wiki/user-management#entitiesRolesV1)<BR>[combinedUserRolesV1](https://github.com/CrowdStrike/falconpy/wiki/user-management#combinedUserRolesV1)
+[queriesRolesV1](https://github.com/CrowdStrike/falconpy/wiki/user-management#queriesRolesV1)<BR>[entitiesRolesGETV2](https://github.com/CrowdStrike/falconpy/wiki/user-management#entitiesRolesGETV2)<BR>[CombinedUserRolesV2](https://github.com/CrowdStrike/falconpy/wiki/user-management#CombinedUserRolesV2)
 ## USAGE
 ### List all available user roles
 ```powershell
@@ -46,4 +46,4 @@ Get-FalconRole [-Detailed]
 Get-FalconRole -UserId <id>
 ```
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

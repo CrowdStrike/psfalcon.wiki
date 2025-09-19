@@ -1,4 +1,4 @@
-# Edit-FalconMlExclusion
+﻿# Edit-FalconMlExclusion
 ## SYNOPSIS
 Modify a Machine Learning exclusion
 ## DESCRIPTION
@@ -9,11 +9,12 @@ Requires 'Machine Learning Exclusions: Write'.
 |Value|String|RegEx pattern value|||||X|
 |GroupId|Object[]|Host group identifier or 'all' to apply to all hosts|||||X|
 |DescendantProcess|Boolean|Apply to descendant processes|||||X|
+|ExcludedFrom|String[]|Actions to exclude|||`blocking`<BR>`extraction`||X|
 |Comment|String|Audit log comment|||||X|
 |Id|String|Exclusion identifier|||||X|
 ## SYNTAX
 ```powershell
-Edit-FalconMlExclusion [[-Value] <String>] [[-GroupId] <Object[]>] [[-DescendantProcess] <Boolean>] [[-Comment] <String>] [-Id] <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+Edit-FalconMlExclusion [[-Value] <String>] [[-GroupId] <Object[]>] [[-DescendantProcess] <Boolean>] [[-ExcludedFrom] <String[]>] [[-Comment] <String>] [-Id] <String> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ## REFERENCE
 ### Endpoints
@@ -28,4 +29,4 @@ PATCH /policy/entities/ml-exclusions/v1
 Edit-FalconMlExclusion -Id <id> -Value '/foo*'
 ```
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

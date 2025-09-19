@@ -1,6 +1,6 @@
-# Get-FalconWorkflowInput
+﻿# Get-FalconWorkflowInput
 ## SYNOPSIS
-Retrieve information about Falcon Fusion workflow human inputs
+Retrieve information about Falcon Fusion SOAR workflow human inputs
 ## DESCRIPTION
 Requires 'Workflow: Read'.
 ## PARAMETERS
@@ -20,4 +20,4 @@ GET /workflows/entities/human-inputs/v1
 [WorkflowGetHumanInputV1](https://github.com/CrowdStrike/falconpy/wiki/workflows#WorkflowGetHumanInputV1)
 ## USAGE
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

@@ -1,4 +1,4 @@
-# Edit-FalconDeviceControlPolicy
+﻿# Edit-FalconDeviceControlPolicy
 ## SYNOPSIS
 Modify Falcon Device Control policies
 ## DESCRIPTION
@@ -7,33 +7,26 @@ Requires 'Device control policies: Write'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |InputObject|Object[]|One or more policies to modify in a single request||||X||
-|Id|String|Policy identifier||||||
 |Name|String|Policy name||||||
 |Description|String|Policy description||||||
-|Setting|Object|Policy settings||||||
-|Default|Switch|Modify the default Windows Device Control policy||||||
-|Blocked|String|Custom notification for blocked events||||||
-|UseBlocked|Boolean|Enable custom notification for blocked events||||||
-|Restricted|String|Custom notification for restricted events||||||
-|UseRestricted|Boolean|Enable custom notification for restricted events||||||
+|UsbSetting|Object|USB settings||||||
+|BluetoothSetting|Object|Bluetooth settings||||||
+|Propagated|Boolean|Propagate policy to child environments||||||
+|Id|String|Policy identifier||||||
 ## SYNTAX
 ```powershell
-Edit-FalconDeviceControlPolicy [-Id] <String> [[-Name] <String>] [[-Description] <String>] [[-Setting] <Object>] [-WhatIf] [-Confirm] [<CommonParameters>]
+Edit-FalconDeviceControlPolicy [[-Name] <String>] [[-Description] <String>] [[-UsbSetting] <Object>] [[-BluetoothSetting] <Object>] [[-Propagated] <Boolean>] -Id <String> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
 Edit-FalconDeviceControlPolicy -InputObject <Object[]> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
-```powershell
-Edit-FalconDeviceControlPolicy -Default [[-Blocked] <String>] [[-UseBlocked] <Boolean>] [[-Restricted] <String>] [[-UseRestricted] <Boolean>] [-WhatIf] [-Confirm] [<CommonParameters>]
-```
 ## REFERENCE
 ### Endpoints
 ```
-PATCH /policy/entities/default-device-control/v1
-PATCH /policy/entities/device-control/v1
+PATCH /policy/entities/device-control/v2
 ```
 ### falconpy
-[updateDeviceControlPolicies](https://github.com/CrowdStrike/falconpy/wiki/device-control-policies#updateDeviceControlPolicies)<BR>[updateDefaultDeviceControlPolicies](https://github.com/CrowdStrike/falconpy/wiki/device-control-policies#updateDefaultDeviceControlPolicies)
+[patchDeviceControlPoliciesV2](https://github.com/CrowdStrike/falconpy/wiki/device-control-policies#patchDeviceControlPoliciesV2)
 ## USAGE
 ### Enable policy settings
 ```powershell
@@ -144,4 +137,4 @@ $Policy.settings.classes.Where({ $_.id -eq 'MASS_STORAGE' }).exceptions
 ```
 _See [Create CSVs containing Device Control policy details and exceptions](https://github.com/CrowdStrike/psfalcon/blob/master/samples/policy-device-control/create-csvs-containing-device-control-policy-details-and-exceptions.ps1)._
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

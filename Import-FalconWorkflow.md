@@ -1,6 +1,6 @@
-# Import-FalconWorkflow
+﻿# Import-FalconWorkflow
 ## SYNOPSIS
-Import a Falcon Fusion workflow YAML
+Import a Falcon Fusion SOAR workflow YAML
 ## DESCRIPTION
 Requires 'Workflow: Write'.
 ## PARAMETERS
@@ -8,7 +8,7 @@ Requires 'Workflow: Write'.
 |----|----|-----------|---|---|-------|--------|--------------|
 |Name|String|Workflow name||||||
 |ValidateOnly|Boolean|Validate workflow without creating it||||||
-|Path|String|Path to Falcon Fusion workflow YAML|||||X|
+|Path|String|Path to Falcon Fusion SOAR workflow YAML|||||X|
 ## SYNTAX
 ```powershell
 Import-FalconWorkflow [[-Name] <String>] [[-ValidateOnly] <Boolean>] [-Path] <String> [-WhatIf] [-Confirm] [<CommonParameters>]
@@ -22,4 +22,4 @@ POST /workflows/entities/definitions/import/v1
 [WorkflowDefinitionsImport](https://github.com/CrowdStrike/falconpy/wiki/workflows#WorkflowDefinitionsImport)
 ## USAGE
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

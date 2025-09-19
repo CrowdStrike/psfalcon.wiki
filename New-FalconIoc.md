@@ -1,4 +1,4 @@
-# New-FalconIoc
+﻿# New-FalconIoc
 ## SYNOPSIS
 Create custom indicators
 ## DESCRIPTION
@@ -9,15 +9,15 @@ Requires 'IOC Manager APIs: Write'.
 |InputObject|Object[]|One or more indicators to create in a single request||||X||
 |Action|String|Action to perform when a host observes the indicator||||||
 |Platform|String[]|Operating system platform||||||
-|Source|String|Origination source|`1`|`256`||||
 |Severity|String|Severity level||||||
+|Source|String|Origination source|`1`|`256`||||
 |Description|String|Indicator description||||||
 |Filename|String|Indicator filename,used with hash values||||||
 |Tag|String[]|Indicator tag||||||
-|MobileAction|String|Action to perform when a mobile device observes the indicator|||`no_action`<BR>`allow`<BR>`detect`<BR>`prevent`|||
+|MobileAction|String|Action to perform when a mobile device observes the indicator|||`allow`<BR>`detect`<BR>`no_action`<BR>`prevent`|||
 |HostGroup|String[]|Host group identifier||||||
 |AppliedGlobally|Boolean|Assign to all host groups||||||
-|Expiration|String|Expiration date. When an indicator expires,its action is set to 'no_action' but it remains in your indicator list.||||||
+|Expiration|String|Expiration date and time (UTC ISO 8601). When an indicator expires it is set to 'no_action'.||||||
 |Comment|String|Audit log comment||||||
 |Retrodetect|Boolean|Generate retroactive detections for hosts that have observed the indicator||||||
 |IgnoreWarning|Boolean|Ignore warnings and create all indicators||||||
@@ -25,7 +25,7 @@ Requires 'IOC Manager APIs: Write'.
 |Value|String|String representation of the indicator||||||
 ## SYNTAX
 ```powershell
-New-FalconIoc [-Action] <String> [-Platform] <String[]> [[-Source] <String>] [[-Severity] <String>] [[-Description] <String>] [[-Filename] <String>] [[-Tag] <String[]>] [[-MobileAction] <String>] [[-HostGroup] <String[]>] [[-AppliedGlobally] <Boolean>] [[-Expiration] <String>] [[-Comment] <String>] [[-Retrodetect] <Boolean>] [[-IgnoreWarning] <Boolean>] [-Type] <String> [-Value] <String> [-WhatIf] [-Confirm] [<CommonParameters>]
+New-FalconIoc [-Action] <String> [-Platform] <String[]> [-Severity] <String> [[-Source] <String>] [[-Description] <String>] [[-Filename] <String>] [[-Tag] <String[]>] [[-MobileAction] <String>] [[-HostGroup] <String[]>] [[-AppliedGlobally] <Boolean>] [[-Expiration] <String>] [[-Comment] <String>] [[-Retrodetect] <Boolean>] [[-IgnoreWarning] <Boolean>] [-Type] <String> [-Value] <String> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
 New-FalconIoc -InputObject <Object[]> [[-Comment] <String>] [[-Retrodetect] <Boolean>] [[-IgnoreWarning] <Boolean>] [-WhatIf] [-Confirm] [<CommonParameters>]
@@ -71,4 +71,4 @@ $Array = @(
 New-FalconIoc -Array $Array
 ```
 
-_2024-09-03: PSFalcon v2.2.7_
+_2025-09-19: PSFalcon v2.2.9_

@@ -1,8 +1,8 @@
-# Get-FalconAsset
+﻿# Get-FalconAsset
 ## SYNOPSIS
 Search for assets in Falcon Discover
 ## DESCRIPTION
-Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.
+Requires 'Falcon Discover: Read' and 'Falcon Discover IoT: Read'.
 ## PARAMETERS
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
@@ -26,16 +26,13 @@ Requires 'Assets: Read' and 'Falcon Discover IoT: Read'.
 Get-FalconAsset [[-Filter] <String>] [[-Sort] <String>] [[-Limit] <Int32>] [[-Include] <String[]>] [-Offset <Int32>] [-All] [-Total] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
-Get-FalconAsset -Id <String[]> -External [-WhatIf] [-Confirm] [<CommonParameters>]
-```
-```powershell
 Get-FalconAsset -Id <String[]> -Login [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
 Get-FalconAsset -Id <String[]> -IoT [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
-Get-FalconAsset -Id <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
+Get-FalconAsset -Id <String[]> -External [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
 Get-FalconAsset -Id <String[]> -Application [-WhatIf] [-Confirm] [<CommonParameters>]
@@ -44,13 +41,19 @@ Get-FalconAsset -Id <String[]> -Application [-WhatIf] [-Confirm] [<CommonParamet
 Get-FalconAsset -Id <String[]> -Account [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
-Get-FalconAsset [[-Filter] <String>] [[-Sort] <String>] [[-Limit] <Int32>] [-Offset <Int32>] [-Detailed] [-All] [-Total] -External [-WhatIf] [-Confirm] [<CommonParameters>]
+Get-FalconAsset -Id <String[]> [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
 Get-FalconAsset [[-Filter] <String>] [[-Sort] <String>] [[-Limit] <Int32>] [-Offset <Int32>] [-Detailed] [-All] [-Total] -Login [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
 Get-FalconAsset [[-Filter] <String>] [[-Sort] <String>] [[-Limit] <Int32>] [-After <String>] [-Detailed] [-All] [-Total] -IoT [-WhatIf] [-Confirm] [<CommonParameters>]
+```
+```powershell
+Get-FalconAsset [[-Filter] <String>] [[-Sort] <String>] [[-Limit] <Int32>] [-After <String>] [-Detailed] [-All] [-Total] -External [-WhatIf] [-Confirm] [<CommonParameters>]
+```
+```powershell
+Get-FalconAsset [[-Filter] <String>] [[-Sort] <String>] [[-Limit] <Int32>] [[-Include] <String[]>] [-After <String>] -Detailed [-All] -Application [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```powershell
 Get-FalconAsset [[-Filter] <String>] [[-Sort] <String>] [[-Limit] <Int32>] [-Offset <Int32>] [-All] [-Total] -Application [-WhatIf] [-Confirm] [<CommonParameters>]
@@ -60,9 +63,6 @@ Get-FalconAsset [[-Filter] <String>] [[-Sort] <String>] [[-Limit] <Int32>] [[-In
 ```
 ```powershell
 Get-FalconAsset [[-Filter] <String>] [[-Sort] <String>] [[-Limit] <Int32>] [[-Include] <String[]>] [-After <String>] -Detailed [-All] [-WhatIf] [-Confirm] [<CommonParameters>]
-```
-```powershell
-Get-FalconAsset [[-Filter] <String>] [[-Sort] <String>] [[-Limit] <Int32>] [[-Include] <String[]>] [-After <String>] -Detailed [-All] -Application [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ## REFERENCE
 ### Endpoints
@@ -80,10 +80,10 @@ GET /discover/queries/hosts/v1
 GET /discover/queries/iot-hosts/v2
 GET /discover/queries/logins/v1
 GET /fem/entities/external-assets/v1
-GET /fem/queries/external-assets/v1
+GET /fem/queries/external-assets/v2
 ```
 ### falconpy
-[query_hosts](https://github.com/CrowdStrike/falconpy/wiki/discover#query_hosts)<BR>[get_external_assets](https://github.com/CrowdStrike/falconpy/wiki/exposure-management#get_external_assets)<BR>[get_logins](https://github.com/CrowdStrike/falconpy/wiki/discover#get_logins)<BR>[get_iot_hosts](https://github.com/CrowdStrike/falconpy/wiki/discover#get_iot_hosts)<BR>[get_hosts](https://github.com/CrowdStrike/falconpy/wiki/discover#get_hosts)<BR>[get_applications](https://github.com/CrowdStrike/falconpy/wiki/discover#get_applications)<BR>[get_accounts](https://github.com/CrowdStrike/falconpy/wiki/discover#get_accounts)<BR>[query_external_assets](https://github.com/CrowdStrike/falconpy/wiki/exposure-management#query_external_assets)<BR>[query_logins](https://github.com/CrowdStrike/falconpy/wiki/discover#query_logins)<BR>[query_iot_hostsV2](https://github.com/CrowdStrike/falconpy/wiki/discover#query_iot_hostsV2)<BR>[query_applications](https://github.com/CrowdStrike/falconpy/wiki/discover#query_applications)<BR>[query_accounts](https://github.com/CrowdStrike/falconpy/wiki/discover#query_accounts)<BR>[combined_hosts](https://github.com/CrowdStrike/falconpy/wiki/discover#combined_hosts)<BR>[combined_applications](https://github.com/CrowdStrike/falconpy/wiki/discover#combined_applications)
+[query_hosts](https://github.com/CrowdStrike/falconpy/wiki/discover#query_hosts)<BR>[get_logins](https://github.com/CrowdStrike/falconpy/wiki/discover#get_logins)<BR>[get_iot_hosts](https://github.com/CrowdStrike/falconpy/wiki/discover#get_iot_hosts)<BR>[get_external_assets](https://github.com/CrowdStrike/falconpy/wiki/exposure-management#get_external_assets)<BR>[get_applications](https://github.com/CrowdStrike/falconpy/wiki/discover#get_applications)<BR>[get_accounts](https://github.com/CrowdStrike/falconpy/wiki/discover#get_accounts)<BR>[get_hosts](https://github.com/CrowdStrike/falconpy/wiki/discover#get_hosts)<BR>[query_logins](https://github.com/CrowdStrike/falconpy/wiki/discover#query_logins)<BR>[query_iot_hostsV2](https://github.com/CrowdStrike/falconpy/wiki/discover#query_iot_hostsV2)<BR>[query_external_assets_v2](https://github.com/CrowdStrike/falconpy/wiki/exposure-management#query_external_assets_v2)<BR>[combined_applications](https://github.com/CrowdStrike/falconpy/wiki/discover#combined_applications)<BR>[query_applications](https://github.com/CrowdStrike/falconpy/wiki/discover#query_applications)<BR>[query_accounts](https://github.com/CrowdStrike/falconpy/wiki/discover#query_accounts)<BR>[combined_hosts](https://github.com/CrowdStrike/falconpy/wiki/discover#combined_hosts)
 ## USAGE
 ### Find Unmanaged Assets within a given Subnet
 ```powershell
@@ -101,4 +101,5 @@ Get-FalconAsset -Id <id>, <id>
 ```powershell
 Get-FalconAsset -Filter "entity_type:'unsupported'+data_providers:'Falcon network scan'" -Detailed -All
 ```
-_2025-06-04: PSFalcon v2.2.8_
+
+_2025-09-19: PSFalcon v2.2.9_
