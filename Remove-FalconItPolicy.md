@@ -19,5 +19,7 @@ DELETE /it-automation/entities/policies/v1
 ### falconpy
 [ITAutomationDeletePolicy](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationDeletePolicy)
 ## USAGE
-
-_2025-09-02: PSFalcon v2.2.9_
+```powershell
+Remove-FalconItPolicy -Id <id>,<id>
+```
+_2025-09-22: PSFalcon v2.2.9_
