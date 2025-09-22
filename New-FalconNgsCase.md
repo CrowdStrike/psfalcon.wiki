@@ -26,5 +26,7 @@ PUT /cases/entities/cases/v2
 ### falconpy
 [entities_cases_put_v2](https://github.com/CrowdStrike/falconpy/wiki/cases#entities_cases_put_v2)
 ## USAGE
-
-_2025-08-25: PSFalcon v2.2.9_
+```powershell
+New-FalconNgsCase -Name 'P1: Unauthorized Access' -Evidence @{ alerts = @(@{ id = 'id'}); events = @(@{ id = 'id'})} -Severity 90 -Tag 'unauthorized-access','P1' -Template @{ id = 'id' }
+``
+_2025-09-22: PSFalcon v2.2.9_
