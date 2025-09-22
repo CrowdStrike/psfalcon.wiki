@@ -32,5 +32,8 @@ PUT /cases/entities/cases/v2
 ### falconpy
 [entities_cases_patch_v2](https://github.com/CrowdStrike/falconpy/wiki/cases#entities_cases_patch_v2)<BR>[entities_cases_put_v2](https://github.com/CrowdStrike/falconpy/wiki/cases#entities_cases_put_v2)
 ## USAGE
-
-_2025-08-25: PSFalcon v2.2.9_
+### Modify a case
+```powershell
+Edit-FalconNgsCase -Name 'P2: Credential Misuse' -AssignedUuid <uuid> -Id <id>
+```
+_2025-09-22: PSFalcon v2.2.9_
