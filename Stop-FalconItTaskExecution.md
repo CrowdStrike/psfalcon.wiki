@@ -19,5 +19,7 @@ POST /it-automation/entities/task-execution-cancel/v1
 ### falconpy
 [ITAutomationCancelTaskExecution](https://github.com/CrowdStrike/falconpy/wiki/it-automation#ITAutomationCancelTaskExecution)
 ## USAGE
-
-_2025-09-02: PSFalcon v2.2.9_
+```powershell
+Stop-FalconItTaskExecution -Id <id>
+```
+_2025-09-22: PSFalcon v2.2.9_
