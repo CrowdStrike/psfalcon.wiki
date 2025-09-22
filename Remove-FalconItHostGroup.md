@@ -20,5 +20,8 @@ PATCH /it-automation/entities/policies-host-groups/v1
 ### falconpy
 [ITAutomationUpdatePolicyHostGroups](https://github.com/CrowdStrike/falconpy/wiki/host-group#ITAutomationUpdatePolicyHostGroups)
 ## USAGE
-
-_2025-09-02: PSFalcon v2.2.9_
+### Remove host groups from a policy
+```powershell
+Remove-FalconItHostGroup -PolicyId <id> -Id <id>,<id>
+```
+_2025-09-22: PSFalcon v2.2.9_
