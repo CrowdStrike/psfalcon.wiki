@@ -54,5 +54,5 @@ Invoke-FalconItTask -Id <id> -Target "platform_name:'Windows'" -DiscoverOffline 
 ### Execute automated tasks
 ```powershell
 Invoke-FalconItTask -Id <id> -Target "platform_name:!'Linux'+platform_name:!'Mac'" -Trigger @{ statements = @(@{ task_id = <id>; key = 'script_output'; data_comparator = 'Equals'; data_type = 'StringType'; value = 'installed' }); operator = 'AND' }
-
-_2025-09-02: PSFalcon v2.2.9_
+```
+_2025-09-22: PSFalcon v2.2.9_
