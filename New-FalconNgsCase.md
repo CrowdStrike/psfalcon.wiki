@@ -28,5 +28,5 @@ PUT /cases/entities/cases/v2
 ## USAGE
 ```powershell
 New-FalconNgsCase -Name 'P1: Unauthorized Access' -Evidence @{ alerts = @(@{ id = 'id'}); events = @(@{ id = 'id'})} -Severity 90 -Tag 'unauthorized-access','P1' -Template @{ id = 'id' }
-``
+```
 _2025-09-22: PSFalcon v2.2.9_
