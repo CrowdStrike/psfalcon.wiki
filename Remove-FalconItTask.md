@@ -23,4 +23,4 @@ DELETE /it-automation/entities/tasks/v1
 ```powershell
 Remove-FalconItTask -Id <id>, <id>
 ```
-_2025-09-02: PSFalcon v2.2.9_
+_2025-09-22: PSFalcon v2.2.9_
