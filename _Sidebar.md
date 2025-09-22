@@ -18,7 +18,6 @@
     + [Correlation Rules](Correlation-Rules)
     + [CSPM registration](CSPM-registration)
     + [Custom IOA rules](Custom-IOA-rules)
-    + [Detections](Detections)
     + [Device Content](Device-Content)
     + [Device control policies](Device-control-policies)
     + [Event streams](Event-streams)
