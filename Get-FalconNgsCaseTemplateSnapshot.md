@@ -9,7 +9,7 @@ Requires 'Case Templates: Read'.
 |Id|String[]|Case template snapshot identifier||||X|X|
 |TemplateId|String[]|Template identifiers to return the latest snapshot||||||
 |Version|Int32[]|Retrieve a specific template version, or provide zero to return the latest snapshot||||||
-|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results<BR><BR>`channels.recipients`<BR>`channels.type`<BR>`created_by.username`<BR>`created_timestamp`<BR>`name`<BR>`updated_by.username`<BR>`updated_timestamp`||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results<BR><BR>`created_timestamp`<BR>`template_id`<BR>`updated_timestamp`<BR>`version`||||||
 |Limit|Int32|Maximum number of results per request||||||
 |Offset|Int32|Position to begin retrieving results||||||
 |Detailed|Switch|Retrieve detailed information||||||
