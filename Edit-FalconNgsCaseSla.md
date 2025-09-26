@@ -22,5 +22,8 @@ PATCH /casemgmt/entities/slas/v1
 ### falconpy
 [entities_slas_patch_v1](https://github.com/CrowdStrike/falconpy/wiki/casemgmt#entities_slas_patch_v1)
 ## USAGE
-
-_2025-08-25: PSFalcon v2.2.9_
+### Update an SLA
+```powershell
+Edit-FalconNgsCaseSla -Name 'high severity' -Description 'SLA for high severity cases' -Goal @{ duration_seconds = 120; escalation_policy = @{ steps = @(@{ escalate_after_seconds = 0; notification_group_id = 'id' })}; type = 'ack' }, @{ duration_seconds = 300; type = 'resolve' } -Id <id>
+```
+_2025-09-26: PSFalcon v2.2.9_
