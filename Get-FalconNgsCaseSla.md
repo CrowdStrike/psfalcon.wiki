@@ -7,7 +7,7 @@ Requires 'Case Templates: Read'.
 |Name|Type|Description|Min|Max|Allowed|Pipeline|PipelineByName|
 |----|----|-----------|---|---|-------|--------|--------------|
 |Id|String[]|SLA identifier||||X|X|
-|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results||||||
+|Filter|String|[Falcon Query Language](Filtering-Results) expression to limit results<BR><BR>`created_by.username`<BR>`created_timestamp`<BR>`name`<BR>`updated_by.username`<BR>`updated_timestamp`||||||
 |Limit|Int32|Maximum number of results per request||||||
 |Offset|Int32|Position to begin retrieving results||||||
 |Detailed|Switch|Retrieve detailed information||||||
