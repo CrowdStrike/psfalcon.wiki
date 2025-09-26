@@ -8,7 +8,7 @@ Requires 'Case Templates: Write'.
 |----|----|-----------|---|---|-------|--------|--------------|
 |Name|String|Notification group name|||||X|
 |Description|String|Notification group description|||||X|
-|Channel|Object[]|Objects containing 'channels' properties ('channel_id', 'channel_name', 'recipients', 'type')|||||X|
+|Channel|Object[]|Objects containing 'channels' properties ('config_id', 'config_name', 'recipients', 'type')|||||X|
 ## SYNTAX
 ```powershell
 New-FalconNgsCaseNotificationGroup [-Name] <String> [[-Description] <String>] [[-Channel] <Object[]>] [-WhatIf] [-Confirm] [<CommonParameters>]
@@ -21,5 +21,8 @@ POST /casemgmt/entities/notification-groups/v1
 ### falconpy
 [entities_notification_groups_post_v1](https://github.com/CrowdStrike/falconpy/wiki/casemgmt#entities_notification_groups_post_v1)
 ## USAGE
-
-_2025-08-25: PSFalcon v2.2.9_
+### Create a notification group
+```powershell
+New-FalconNgsCaseNotificationGroup -Name Finance -Description 'Finance analysts and managers' -Channel @{ config_id = 'id'; type = 'slack' }
+```
+_2025-09-26: PSFalcon v2.2.9_
