@@ -22,5 +22,8 @@ PATCH /casemgmt/entities/notification-groups/v1
 ### falconpy
 [entities_notification_groups_patch_v1](https://github.com/CrowdStrike/falconpy/wiki/casemgmt#entities_notification_groups_patch_v1)
 ## USAGE
-
-_2025-08-25: PSFalcon v2.2.9_
+### Update a notification group
+```powershell
+Edit-FalconNgsCaseNotificationGroup -Name 'EU Analysts' -Description 'Security team analysts located in the EU.' -Channel @{ config_id = 'id'; type = 'slack' } -Id <id>
+```
+_2025-09-26: PSFalcon v2.2.9_
