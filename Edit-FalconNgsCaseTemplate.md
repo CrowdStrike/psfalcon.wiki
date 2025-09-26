@@ -23,5 +23,8 @@ PATCH /casemgmt/entities/templates/v1
 ### falconpy
 [entities_templates_patch_v1](https://github.com/CrowdStrike/falconpy/wiki/casemgmt#entities_templates_patch_v1)
 ## USAGE
-
-_2025-08-25: PSFalcon v2.2.9_
+### Update a case template
+```powershell
+Edit-FalconNgsCaseTemplate -Name 'Priority Template' -Description 'Template for priority cases' -SlaId <id> -Field @{ data_type = 'string'; input_type = 'dropdown'; multivalued = $true; name = 'Priority'; options = @(@{ value = 'High' },@{ value = 'Medium' },@{ value = 'Low' }); required = $true }, @{ data_type = 'string'; input_type = 'textarea'; multivalued = $false; name = 'Description'; required = $false } -Id <id>
+```
+_2025-09-26: PSFalcon v2.2.9_
