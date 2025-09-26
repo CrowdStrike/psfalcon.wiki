@@ -8,7 +8,7 @@
     + [Alerts](Alerts)
     + [API integrations](API-integrations)
     + [App Logs](App-Logs)
-    + [Assets](Falcon-Discover)
+    + [Assets](Assets)
     + [CAO Hunting](CAO-Hunting)
     + [Case Templates](Case-Templates)
     + [Cases](Cases)
