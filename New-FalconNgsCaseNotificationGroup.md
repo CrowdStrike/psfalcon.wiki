@@ -25,4 +25,5 @@ POST /casemgmt/entities/notification-groups/v1
 ```powershell
 New-FalconNgsCaseNotificationGroup -Name Finance -Description 'Finance analysts and managers' -Channel @{ config_id = 'id'; type = 'slack' }
 ```
+_See [Get-FalconWorkflowIntegration](Get-FalconWorkflowIntegration)_.
 _2025-09-26: PSFalcon v2.2.9_
