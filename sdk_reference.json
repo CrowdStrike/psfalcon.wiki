@@ -1006,6 +1006,18 @@
     },
     {
         "collection":  "casemgmt",
+        "operationId":  "entities_templates_export_get_v1",
+        "path":  "/casemgmt/entities/templates/export/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "casemgmt",
+        "operationId":  "entities_templates_import_post_v1",
+        "path":  "/casemgmt/entities/templates/import/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "casemgmt",
         "operationId":  "entities_templates_get_v1",
         "path":  "/casemgmt/entities/templates/v1",
         "method":  "get",
@@ -2454,6 +2466,12 @@
         "operationId":  "cloud_security_registration_oci_download_script",
         "path":  "/cloud-security-registration-oci/entities/scripts/v1",
         "method":  "post"
+    },
+    {
+        "collection":  "cloud-security-risks",
+        "operationId":  "combined_cloud_risks",
+        "path":  "/cloud-security-risks/combined/cloud-risks/v1",
+        "method":  "get"
     },
     {
         "collection":  "cloud-security",
@@ -5358,7 +5376,7 @@
         "path":  "/data-protection/entities/classifications/v2",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionClassification",
+                         "command":  "Get-FalconDpeClassification",
                          "synopsis":  "Search for Falcon Data Protection classifications",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
@@ -5368,7 +5386,7 @@
                                                          "description":  "Classification identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionClassification"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeClassification"
                      }
     },
     {
@@ -5377,7 +5395,7 @@
         "path":  "/data-protection/entities/classifications/v2",
         "method":  "post",
         "psfalcon":  {
-                         "command":  "New-FalconDataProtectionClassification",
+                         "command":  "New-FalconDpeClassification",
                          "synopsis":  "Create a Falcon Data Protection classification",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5387,7 +5405,7 @@
                                                          "description":  "Classification name"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDataProtectionClassification"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDpeClassification"
                      }
     },
     {
@@ -5396,7 +5414,7 @@
         "path":  "/data-protection/entities/classifications/v2",
         "method":  "delete",
         "psfalcon":  {
-                         "command":  "Remove-FalconDataProtectionClassification",
+                         "command":  "Remove-FalconDpeClassification",
                          "synopsis":  "Remove Falcon Data Protection classifications",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5406,7 +5424,7 @@
                                                          "description":  "Classification identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDataProtectionClassification"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDpeClassification"
                      }
     },
     {
@@ -5415,7 +5433,7 @@
         "path":  "/data-protection/entities/classifications/v2",
         "method":  "patch",
         "psfalcon":  {
-                         "command":  "Edit-FalconDataProtectionClassification",
+                         "command":  "Edit-FalconDpeClassification",
                          "synopsis":  "Modify a Falcon Data Protection classification",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5425,7 +5443,7 @@
                                                          "description":  "Classification identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDataProtectionClassification"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDpeClassification"
                      }
     },
     {
@@ -5434,7 +5452,7 @@
         "path":  "/data-protection/entities/cloud-applications/v1",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionApplication",
+                         "command":  "Get-FalconDpeApplication",
                          "synopsis":  "Search for Falcon Data Protection cloud applications",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
@@ -5444,7 +5462,7 @@
                                                          "description":  "Cloud application identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionApplication"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeApplication"
                      }
     },
     {
@@ -5453,7 +5471,7 @@
         "path":  "/data-protection/entities/cloud-applications/v1",
         "method":  "post",
         "psfalcon":  {
-                         "command":  "New-FalconDataProtectionApplication",
+                         "command":  "New-FalconDpeApplication",
                          "synopsis":  "Create a Falcon Data Protection cloud application",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5468,7 +5486,7 @@
                                                          "description":  "Objects containing URL properties (\u0027fqdn\u0027, \u0027path\u0027)"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDataProtectionApplication"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDpeApplication"
                      }
     },
     {
@@ -5477,7 +5495,7 @@
         "path":  "/data-protection/entities/cloud-applications/v1",
         "method":  "delete",
         "psfalcon":  {
-                         "command":  "Remove-FalconDataProtectionApplication",
+                         "command":  "Remove-FalconDpeApplication",
                          "synopsis":  "Remove Falcon Data Protection cloud applications",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5487,7 +5505,7 @@
                                                          "description":  "Cloud application identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDataProtectionApplication"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDpeApplication"
                      }
     },
     {
@@ -5496,7 +5514,7 @@
         "path":  "/data-protection/entities/cloud-applications/v1",
         "method":  "patch",
         "psfalcon":  {
-                         "command":  "Edit-FalconDataProtectionApplication",
+                         "command":  "Edit-FalconDpeApplication",
                          "synopsis":  "Modify a Falcon Data Protection cloud application",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5506,7 +5524,7 @@
                                                          "description":  "Cloud application identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDataProtectionApplication"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDpeApplication"
                      }
     },
     {
@@ -5515,7 +5533,7 @@
         "path":  "/data-protection/entities/content-patterns/v1",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionPattern",
+                         "command":  "Get-FalconDpePattern",
                          "synopsis":  "Search for Falcon Data Protection content patterns",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
@@ -5525,14 +5543,32 @@
                                                          "description":  "Content pattern identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionPattern"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpePattern"
                      }
     },
     {
         "collection":  "data-protection",
         "operationId":  "entities_content_pattern_create",
         "path":  "/data-protection/entities/content-patterns/v1",
-        "method":  "post"
+        "method":  "post",
+        "psfalcon":  {
+                         "command":  "New-FalconDpePattern",
+                         "synopsis":  "Create a Falcon Data Protection content pattern",
+                         "description":  "Requires \u0027Data Protection: Write\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Name",
+                                                         "type":  "String",
+                                                         "description":  "Content pattern name"
+                                                     },
+                                                     {
+                                                         "name":  "Regex",
+                                                         "type":  "String[]",
+                                                         "description":  "One or more RegEx values to match"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDpePattern"
+                     }
     },
     {
         "collection":  "data-protection",
@@ -5540,7 +5576,7 @@
         "path":  "/data-protection/entities/content-patterns/v1",
         "method":  "delete",
         "psfalcon":  {
-                         "command":  "Remove-FalconDataProtectionPattern",
+                         "command":  "Remove-FalconDpePattern",
                          "synopsis":  "Remove Falcon Data Protection content patterns",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5550,14 +5586,27 @@
                                                          "description":  "Content pattern identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDataProtectionPattern"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDpePattern"
                      }
     },
     {
         "collection":  "data-protection",
         "operationId":  "entities_content_pattern_patch",
         "path":  "/data-protection/entities/content-patterns/v1",
-        "method":  "patch"
+        "method":  "patch",
+        "psfalcon":  {
+                         "command":  "Edit-FalconDpePattern",
+                         "synopsis":  "Modify a Falcon Data Protection content pattern",
+                         "description":  "All fields are required when making a content pattern change. PSFalcon adds missing values automatically using\r\ndata from your existing content pattern.\r\n\r\nRequires \u0027Data Protection: Write\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Id",
+                                                         "type":  "String",
+                                                         "description":  "Content pattern identifier"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDpePattern"
+                     }
     },
     {
         "collection":  "data-protection",
@@ -5565,7 +5614,7 @@
         "path":  "/data-protection/entities/enterprise-accounts/v1",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionAccount",
+                         "command":  "Get-FalconDpeAccount",
                          "synopsis":  "Search for Falcon Data Protection enterprise accounts",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
@@ -5575,7 +5624,7 @@
                                                          "description":  "Enterprise account identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionAccount"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeAccount"
                      }
     },
     {
@@ -5584,7 +5633,7 @@
         "path":  "/data-protection/entities/enterprise-accounts/v1",
         "method":  "post",
         "psfalcon":  {
-                         "command":  "New-FalconDataProtectionAccount",
+                         "command":  "New-FalconDpeAccount",
                          "synopsis":  "Create a Falcon Data Protection enterprise account",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5599,7 +5648,7 @@
                                                          "description":  "Domain names"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDataProtectionAccount"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDpeAccount"
                      }
     },
     {
@@ -5608,7 +5657,7 @@
         "path":  "/data-protection/entities/enterprise-accounts/v1",
         "method":  "delete",
         "psfalcon":  {
-                         "command":  "Remove-FalconDataProtectionAccount",
+                         "command":  "Remove-FalconDpeAccount",
                          "synopsis":  "Remove Falcon Data Protection enterprise accounts",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5618,7 +5667,7 @@
                                                          "description":  "Enterprise account identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDataProtectionAccount"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDpeAccount"
                      }
     },
     {
@@ -5627,7 +5676,7 @@
         "path":  "/data-protection/entities/enterprise-accounts/v1",
         "method":  "patch",
         "psfalcon":  {
-                         "command":  "Edit-FalconDataProtectionAccount",
+                         "command":  "Edit-FalconDpeAccount",
                          "synopsis":  "Modify a Falcon Data Protection enterprise account",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5637,7 +5686,7 @@
                                                          "description":  "Enterprise account identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDataProtectionAccount"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDpeAccount"
                      }
     },
     {
@@ -5646,7 +5695,7 @@
         "path":  "/data-protection/entities/file-types/v1",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionType",
+                         "command":  "Get-FalconDpeType",
                          "synopsis":  "Search for Falcon Data Protection file types",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
@@ -5656,7 +5705,7 @@
                                                          "description":  "File type identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionType"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeType"
                      }
     },
     {
@@ -5665,7 +5714,7 @@
         "path":  "/data-protection/entities/labels/v2",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionLabel",
+                         "command":  "Get-FalconDpeLabel",
                          "synopsis":  "Search for Falcon Data Protection sensitivity labels",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
@@ -5675,14 +5724,27 @@
                                                          "description":  "Sensitivity label identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionLabel"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeLabel"
                      }
     },
     {
         "collection":  "data-protection",
         "operationId":  "entities_sensitivity_label_create_v2",
         "path":  "/data-protection/entities/labels/v2",
-        "method":  "post"
+        "method":  "post",
+        "psfalcon":  {
+                         "command":  "New-FalconDpeLabel",
+                         "synopsis":  "Create a Falcon Data Protection sensitivity label",
+                         "description":  "Requires \u0027Data Protection: Write\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Name",
+                                                         "type":  "String",
+                                                         "description":  "Sensitivity label name"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDpeLabel"
+                     }
     },
     {
         "collection":  "data-protection",
@@ -5690,7 +5752,7 @@
         "path":  "/data-protection/entities/labels/v2",
         "method":  "delete",
         "psfalcon":  {
-                         "command":  "Remove-FalconDataProtectionLabel",
+                         "command":  "Remove-FalconDpeLabel",
                          "synopsis":  "Remove Falcon Data Protection sensitivity labels",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5700,7 +5762,7 @@
                                                          "description":  "Sensitivity label identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDataProtectionLabel"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDpeLabel"
                      }
     },
     {
@@ -5709,7 +5771,7 @@
         "path":  "/data-protection/entities/policies/v2",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionPolicy",
+                         "command":  "Get-FalconDpePolicy",
                          "synopsis":  "Search for Falcon Data Protection policies",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
@@ -5719,7 +5781,7 @@
                                                          "description":  "Policy identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionClassification"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeClassification"
                      }
     },
     {
@@ -5728,7 +5790,7 @@
         "path":  "/data-protection/entities/policies/v2",
         "method":  "post",
         "psfalcon":  {
-                         "command":  "New-FalconDataProtectionPolicy",
+                         "command":  "New-FalconDpePolicy",
                          "synopsis":  "Create a Falcon Data Protection policy",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5748,7 +5810,7 @@
                                                          "description":  "Policy description"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDataProtectionPolicy"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDpePolicy"
                      }
     },
     {
@@ -5757,7 +5819,7 @@
         "path":  "/data-protection/entities/policies/v2",
         "method":  "delete",
         "psfalcon":  {
-                         "command":  "Remove-FalconDataProtectionPolicy",
+                         "command":  "Remove-FalconDpePolicy",
                          "synopsis":  "Remove Falcon Data Protection policies",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5772,7 +5834,7 @@
                                                          "description":  "Policy identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDataProtectionPolicy"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDpePolicy"
                      }
     },
     {
@@ -5781,7 +5843,7 @@
         "path":  "/data-protection/entities/policies/v2",
         "method":  "patch",
         "psfalcon":  {
-                         "command":  "Edit-FalconDataProtectionPolicy",
+                         "command":  "Edit-FalconDpePolicy",
                          "synopsis":  "Modify a Falcon Data Protection policy",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5796,7 +5858,7 @@
                                                          "description":  "Policy identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDataProtectionPolicy"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDpePolicy"
                      }
     },
     {
@@ -5805,7 +5867,7 @@
         "path":  "/data-protection/entities/web-locations/v2",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionLocation",
+                         "command":  "Get-FalconDpeLocation",
                          "synopsis":  "Search for Falcon Data Protection web locations",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
@@ -5815,7 +5877,7 @@
                                                          "description":  "Web location identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionLocation"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeLocation"
                      }
     },
     {
@@ -5824,7 +5886,7 @@
         "path":  "/data-protection/entities/web-locations/v2",
         "method":  "post",
         "psfalcon":  {
-                         "command":  "New-FalconDataProtectionLocation",
+                         "command":  "New-FalconDpeLocation",
                          "synopsis":  "Create a Falcon Data Protection web location",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5834,7 +5896,7 @@
                                                          "description":  "Web location name"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDataProtectionLocation"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconDpeLocation"
                      }
     },
     {
@@ -5843,7 +5905,7 @@
         "path":  "/data-protection/entities/web-locations/v2",
         "method":  "delete",
         "psfalcon":  {
-                         "command":  "Remove-FalconDataProtectionLocation",
+                         "command":  "Remove-FalconDpeLocation",
                          "synopsis":  "Remove Falcon Data Protection web locations",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5853,7 +5915,7 @@
                                                          "description":  "Web location identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDataProtectionLocation"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconDpeLocation"
                      }
     },
     {
@@ -5862,7 +5924,7 @@
         "path":  "/data-protection/entities/web-locations/v2",
         "method":  "patch",
         "psfalcon":  {
-                         "command":  "Edit-FalconDataProtectionLocation",
+                         "command":  "Edit-FalconDpeLocation",
                          "synopsis":  "Modify a Falcon Data Protection web location",
                          "description":  "Requires \u0027Data Protection: Write\u0027.",
                          "required_parameters":  [
@@ -5872,7 +5934,7 @@
                                                          "description":  "Web location identifier"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDataProtectionLocation"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconDpeLocation"
                      }
     },
     {
@@ -5881,13 +5943,13 @@
         "path":  "/data-protection/queries/classifications/v2",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionClassification",
+                         "command":  "Get-FalconDpeClassification",
                          "synopsis":  "Search for Falcon Data Protection classifications",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
 
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionClassification"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeClassification"
                      }
     },
     {
@@ -5896,13 +5958,13 @@
         "path":  "/data-protection/queries/cloud-applications/v2",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionApplication",
+                         "command":  "Get-FalconDpeApplication",
                          "synopsis":  "Search for Falcon Data Protection cloud applications",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
 
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionApplication"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeApplication"
                      }
     },
     {
@@ -5911,13 +5973,13 @@
         "path":  "/data-protection/queries/content-patterns/v2",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionPattern",
+                         "command":  "Get-FalconDpePattern",
                          "synopsis":  "Search for Falcon Data Protection content patterns",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
 
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionPattern"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpePattern"
                      }
     },
     {
@@ -5926,13 +5988,13 @@
         "path":  "/data-protection/queries/enterprise-accounts/v2",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionAccount",
+                         "command":  "Get-FalconDpeAccount",
                          "synopsis":  "Search for Falcon Data Protection enterprise accounts",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
 
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionAccount"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeAccount"
                      }
     },
     {
@@ -5941,13 +6003,13 @@
         "path":  "/data-protection/queries/file-types/v2",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionType",
+                         "command":  "Get-FalconDpeType",
                          "synopsis":  "Search for Falcon Data Protection file types",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
 
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionType"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeType"
                      }
     },
     {
@@ -5956,13 +6018,13 @@
         "path":  "/data-protection/queries/labels/v2",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionLabel",
+                         "command":  "Get-FalconDpeLabel",
                          "synopsis":  "Search for Falcon Data Protection sensitivity labels",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
 
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionLabel"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeLabel"
                      }
     },
     {
@@ -5971,7 +6033,7 @@
         "path":  "/data-protection/queries/policies/v2",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionPolicy",
+                         "command":  "Get-FalconDpePolicy",
                          "synopsis":  "Search for Falcon Data Protection policies",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
@@ -5981,7 +6043,7 @@
                                                          "description":  "Operating system platform"
                                                      }
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionClassification"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeClassification"
                      }
     },
     {
@@ -5990,13 +6052,13 @@
         "path":  "/data-protection/queries/web-locations/v2",
         "method":  "get",
         "psfalcon":  {
-                         "command":  "Get-FalconDataProtectionLocation",
+                         "command":  "Get-FalconDpeLocation",
                          "synopsis":  "Search for Falcon Data Protection web locations",
                          "description":  "Requires \u0027Data Protection: Read\u0027.",
                          "required_parameters":  [
 
                                                  ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDataProtectionLocation"
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconDpeLocation"
                      }
     },
     {
@@ -8746,7 +8808,7 @@
         "psfalcon":  {
                          "command":  "Edit-FalconFirewallGroup",
                          "synopsis":  "Modify Falcon Firewall Management rule groups",
-                         "description":  "All fields (plus \u0027rulegroup_version\u0027 and \u0027tracking\u0027) are required when making a rule group change. PSFalcon adds\r\nmissing values automatically using data from your existing rule group.\r\n\r\n\u0027DiffOperation\u0027 array objects must contain \u0027from\u0027, \u0027op\u0027, \u0027path\u0027 and \u0027value\u0027 properties. Accepted \u0027op\u0027 values are\r\n\u0027add\u0027, \u0027remove\u0027 and \u0027replace\u0027.\r\n\r\nWhen adding a rule to a rule group,the required rule fields must be included along with a \u0027temp_id\u0027 (in both the\r\nrule properties and in precedence order within \u0027rule_ids\u0027) to establish proper placement of the rule within the\r\nrule group. Simlarly, the value \u0027null\u0027 must be placed within \u0027rule_versions\u0027 in precedence order.\r\n\r\nRequires \u0027Firewall management: Write\u0027.",
+                         "description":  "All fields (plus \u0027rulegroup_version\u0027 and \u0027tracking\u0027) are required when making a rule group change. PSFalcon adds\r\nmissing values automatically using data from your existing rule group.\r\n\r\n\u0027DiffOperation\u0027 array objects must contain \u0027from\u0027, \u0027op\u0027, \u0027path\u0027 and \u0027value\u0027 properties. Accepted \u0027op\u0027 values are\r\n\u0027add\u0027, \u0027remove\u0027 and \u0027replace\u0027.\r\n\r\nWhen adding a rule to a rule group, the required rule fields must be included along with a \u0027temp_id\u0027 (in both the\r\nrule properties and in precedence order within \u0027rule_ids\u0027) to establish proper placement of the rule within the\r\nrule group. Simlarly, the value \u0027null\u0027 must be placed within \u0027rule_versions\u0027 in precedence order.\r\n\r\nRequires \u0027Firewall management: Write\u0027.",
                          "required_parameters":  [
                                                      {
                                                          "name":  "DiffOperation",
@@ -8804,7 +8866,7 @@
         "psfalcon":  {
                          "command":  "Edit-FalconFirewallGroup",
                          "synopsis":  "Modify Falcon Firewall Management rule groups",
-                         "description":  "All fields (plus \u0027rulegroup_version\u0027 and \u0027tracking\u0027) are required when making a rule group change. PSFalcon adds\r\nmissing values automatically using data from your existing rule group.\r\n\r\n\u0027DiffOperation\u0027 array objects must contain \u0027from\u0027, \u0027op\u0027, \u0027path\u0027 and \u0027value\u0027 properties. Accepted \u0027op\u0027 values are\r\n\u0027add\u0027, \u0027remove\u0027 and \u0027replace\u0027.\r\n\r\nWhen adding a rule to a rule group,the required rule fields must be included along with a \u0027temp_id\u0027 (in both the\r\nrule properties and in precedence order within \u0027rule_ids\u0027) to establish proper placement of the rule within the\r\nrule group. Simlarly, the value \u0027null\u0027 must be placed within \u0027rule_versions\u0027 in precedence order.\r\n\r\nRequires \u0027Firewall management: Write\u0027.",
+                         "description":  "All fields (plus \u0027rulegroup_version\u0027 and \u0027tracking\u0027) are required when making a rule group change. PSFalcon adds\r\nmissing values automatically using data from your existing rule group.\r\n\r\n\u0027DiffOperation\u0027 array objects must contain \u0027from\u0027, \u0027op\u0027, \u0027path\u0027 and \u0027value\u0027 properties. Accepted \u0027op\u0027 values are\r\n\u0027add\u0027, \u0027remove\u0027 and \u0027replace\u0027.\r\n\r\nWhen adding a rule to a rule group, the required rule fields must be included along with a \u0027temp_id\u0027 (in both the\r\nrule properties and in precedence order within \u0027rule_ids\u0027) to establish proper placement of the rule within the\r\nrule group. Simlarly, the value \u0027null\u0027 must be placed within \u0027rule_versions\u0027 in precedence order.\r\n\r\nRequires \u0027Firewall management: Write\u0027.",
                          "required_parameters":  [
                                                      {
                                                          "name":  "DiffOperation",
@@ -9316,6 +9378,12 @@
                                                  ],
                          "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCaoQuery"
                      }
+    },
+    {
+        "collection":  "iac",
+        "operationId":  "CombinedDetections",
+        "path":  "/iac/combined/detections/v1",
+        "method":  "get"
     },
     {
         "collection":  "iac",
@@ -18134,7 +18202,7 @@
     },
     {
         "collection":  "cloud-snapshots",
-        "operationId":  "GetCredentialsMixin0Mixin61",
+        "operationId":  "GetCredentialsMixin0Mixin60",
         "path":  "/snapshots/entities/image-registry-credentials/v1",
         "method":  "get",
         "psfalcon":  {
