@@ -25,5 +25,26 @@ PATCH /policy/entities/device-control-classes/v1
 ### falconpy
 [patchDeviceControlPoliciesClassesV1](https://github.com/CrowdStrike/falconpy/wiki/device-control-policies#patchDeviceControlPoliciesClassesV1)
 ## USAGE
+### Add USB device exceptions to a policy
+```powershell
+[System.Collections.Generic.List[PSCustomObject]]$List = @(
+  [PSCustomObject]@{
+    action = 'FULL_ACCESS'
+    class = 'MASS_STORAGE'
+    combined_id = 'id'
+  },
+  [PSCustomObject]@{
+    action = 'FULL_ACCESS'
+    class = 'MASS_STORAGE'
+    combined_id = 'id'
+  }
+)
+Edit-FalconDeviceControlClass -Id <id> -UsbClass @{ upsert_exceptions = $List }
+```
+### Remove USB device exceptions from a policy
+```powershell
+Edit-FalconDeviceControlClass -Id <id> -UsbClass @{ delete_exceptions = @('id','id','id') }
+```
+
 
 _2025-08-05: PSFalcon v2.2.9_
