@@ -45,6 +45,4 @@ Edit-FalconDeviceControlClass -Id <id> -UsbClass @{ upsert_exceptions = $List }
 ```powershell
 Edit-FalconDeviceControlClass -Id <id> -UsbClass @{ delete_exceptions = @('id','id','id') }
 ```
-
-
-_2025-08-05: PSFalcon v2.2.9_
+_2025-12-22: PSFalcon v2.2.9_
