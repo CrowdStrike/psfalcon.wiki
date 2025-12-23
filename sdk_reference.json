@@ -137,18 +137,6 @@
     },
     {
         "collection":  "application-security",
-        "operationId":  "GetCSPMInventoryBAServices",
-        "path":  "/application-security/combined/cspm-inventory-ba-services/v1",
-        "method":  "get"
-    },
-    {
-        "collection":  "application-security",
-        "operationId":  "GetCSPMInventoryServiceDetails",
-        "path":  "/application-security/combined/cspm-inventory-service-data/v1",
-        "method":  "get"
-    },
-    {
-        "collection":  "application-security",
         "operationId":  "ExecuteFunctionData",
         "path":  "/application-security/combined/function-data/v1",
         "method":  "get"
@@ -750,6 +738,12 @@
                                                  ],
                          "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconNgsCaseFile"
                      }
+    },
+    {
+        "collection":  "case-files",
+        "operationId":  "entities_retrieve_rtr_file_post_v1",
+        "path":  "/case-files/entities/retrieve-rtr-file/v1",
+        "method":  "post"
     },
     {
         "collection":  "case-files",
@@ -2028,6 +2022,12 @@
     },
     {
         "collection":  "cloud-policies",
+        "operationId":  "GetRuleInputSchema",
+        "path":  "/cloud-policies/combined/rules/input-schema/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "cloud-policies",
         "operationId":  "ReplaceControlRules",
         "path":  "/cloud-policies/entities/compliance/control-rule-assignments/v1",
         "method":  "put"
@@ -2111,6 +2111,12 @@
         "operationId":  "UpdateComplianceFramework",
         "path":  "/cloud-policies/entities/compliance/frameworks/v1",
         "method":  "patch"
+    },
+    {
+        "collection":  "cloud-policies",
+        "operationId":  "GetEnrichedAsset",
+        "path":  "/cloud-policies/entities/enriched-resources/v1",
+        "method":  "get"
     },
     {
         "collection":  "cloud-policies",
@@ -2265,6 +2271,12 @@
     },
     {
         "collection":  "cloud-security-assets",
+        "operationId":  "cloud_security_assets_combined_application_findings",
+        "path":  "/cloud-security-assets/combined/application-findings/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "cloud-security-assets",
         "operationId":  "cloud_security_assets_combined_compliance_by_account",
         "path":  "/cloud-security-assets/combined/compliance-controls/by-account-region-and-resource-type/v1",
         "method":  "get"
@@ -2355,6 +2367,12 @@
     },
     {
         "collection":  "cloud-security-registration-aws",
+        "operationId":  "cloud_registration_aws_trigger_health_check",
+        "path":  "/cloud-security-registration-aws/entities/account-scans/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "cloud-security-registration-aws",
         "operationId":  "cloud_registration_aws_get_accounts",
         "path":  "/cloud-security-registration-aws/entities/account/v1",
         "method":  "get"
@@ -2379,9 +2397,21 @@
     },
     {
         "collection":  "cloud-security-registration-aws",
+        "operationId":  "cloud_registration_aws_validate_accounts",
+        "path":  "/cloud-security-registration-aws/entities/account/validate/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "cloud-security-registration-aws",
         "operationId":  "cloud_registration_aws_query_accounts",
         "path":  "/cloud-security-registration-aws/queries/account/v1",
         "method":  "get"
+    },
+    {
+        "collection":  "cloud-security-registration-azure",
+        "operationId":  "cloud_registration_azure_delete_legacy_subscription",
+        "path":  "/cloud-security-registration-azure/entities/accounts/legacy/v1",
+        "method":  "delete"
     },
     {
         "collection":  "cloud-security-registration-azure",
@@ -2415,6 +2445,12 @@
     },
     {
         "collection":  "cloud-security-registration-azure",
+        "operationId":  "cloud_registration_azure_validate_registration",
+        "path":  "/cloud-security-registration-azure/entities/registrations/validate/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "cloud-security-registration-azure",
         "operationId":  "download_azure_script",
         "path":  "/cloud-security-registration-azure/entities/scripts/v1",
         "method":  "get"
@@ -2424,6 +2460,42 @@
         "operationId":  "cloud_registration_azure_download_script",
         "path":  "/cloud-security-registration-azure/entities/scripts/v1",
         "method":  "post"
+    },
+    {
+        "collection":  "cloud-security-registration-google-cloud",
+        "operationId":  "cloud_registration_gcp_trigger_health_check",
+        "path":  "/cloud-security-registration-google-cloud/entities/registration-scans/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "cloud-security-registration-google-cloud",
+        "operationId":  "cloud_registration_gcp_get_registration",
+        "path":  "/cloud-security-registration-google-cloud/entities/registrations/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "cloud-security-registration-google-cloud",
+        "operationId":  "cloud_registration_gcp_put_registration",
+        "path":  "/cloud-security-registration-google-cloud/entities/registrations/v1",
+        "method":  "put"
+    },
+    {
+        "collection":  "cloud-security-registration-google-cloud",
+        "operationId":  "cloud_registration_gcp_create_registration",
+        "path":  "/cloud-security-registration-google-cloud/entities/registrations/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "cloud-security-registration-google-cloud",
+        "operationId":  "cloud_registration_gcp_delete_registration",
+        "path":  "/cloud-security-registration-google-cloud/entities/registrations/v1",
+        "method":  "delete"
+    },
+    {
+        "collection":  "cloud-security-registration-google-cloud",
+        "operationId":  "cloud_registration_gcp_update_registration",
+        "path":  "/cloud-security-registration-google-cloud/entities/registrations/v1",
+        "method":  "patch"
     },
     {
         "collection":  "cloud-security-registration-oci",
@@ -5248,6 +5320,12 @@
         "collection":  "csdownloads",
         "operationId":  "FetchFilesDownloadInfo",
         "path":  "/csdownloads/combined/files-download/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "csdownloads",
+        "operationId":  "FetchFilesDownloadInfoV2",
+        "path":  "/csdownloads/combined/files-download/v2",
         "method":  "get"
     },
     {
@@ -8487,6 +8565,150 @@
                      }
     },
     {
+        "collection":  "forensics",
+        "operationId":  "GetCollectionCountsByV1",
+        "path":  "/forensics/aggregate/collection-counts-by/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "GetCombinedCollectionsV1",
+        "path":  "/forensics/combined/collections/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "GetCombinedCollectorsV1",
+        "path":  "/forensics/combined/collectors/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "GetCombinedConfigsV1",
+        "path":  "/forensics/combined/configurations/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "GetCombinedTemplatesV1",
+        "path":  "/forensics/combined/templates/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "ValidateCollectionV1",
+        "path":  "/forensics/entities/collections-validate/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "GetCollectionsV1",
+        "path":  "/forensics/entities/collections/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "PutCollectionsV1",
+        "path":  "/forensics/entities/collections/v1",
+        "method":  "put"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "PostCollectionsV1",
+        "path":  "/forensics/entities/collections/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "DeleteCollectionsV1",
+        "path":  "/forensics/entities/collections/v1",
+        "method":  "delete"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "PostDeployV1",
+        "path":  "/forensics/entities/collectors-deploy/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "PostCollectorsV1",
+        "path":  "/forensics/entities/collectors-shutdown/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "GetCollectorsV1",
+        "path":  "/forensics/entities/collectors/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "GetConfigDownloadV1",
+        "path":  "/forensics/entities/configuration-download/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "ValidateConfigV1",
+        "path":  "/forensics/entities/configurations-validate/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "GetConfigsV1",
+        "path":  "/forensics/entities/configurations/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "PutConfigsV1",
+        "path":  "/forensics/entities/configurations/v1",
+        "method":  "put"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "PostConfigsV1",
+        "path":  "/forensics/entities/configurations/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "DeleteConfigsV1",
+        "path":  "/forensics/entities/configurations/v1",
+        "method":  "delete"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "GetTemplatesV1",
+        "path":  "/forensics/entities/templates/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "SearchCollectionsV1",
+        "path":  "/forensics/queries/collections/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "SearchCollectorsV1",
+        "path":  "/forensics/queries/collectors/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "SearchConfigsV1",
+        "path":  "/forensics/queries/configurations/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "forensics",
+        "operationId":  "SearchTemplatesV1",
+        "path":  "/forensics/queries/templates/v1",
+        "method":  "get"
+    },
+    {
         "collection":  "firewall-management",
         "operationId":  "aggregate_events",
         "path":  "/fwmgr/aggregates/events/GET/v1",
@@ -9317,6 +9539,12 @@
     },
     {
         "collection":  "hunting",
+        "operationId":  "AggregateHuntingGuides",
+        "path":  "/hunting/aggregates/hunting-guides/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "hunting",
         "operationId":  "AggregateIntelligenceQueries",
         "path":  "/hunting/aggregates/intelligence-queries/v1",
         "method":  "post"
@@ -9347,6 +9575,12 @@
     },
     {
         "collection":  "hunting",
+        "operationId":  "GetHuntingGuides",
+        "path":  "/hunting/entities/hunting-guides/v1",
+        "method":  "get"
+    },
+    {
+        "collection":  "hunting",
         "operationId":  "GetIntelligenceQueries",
         "path":  "/hunting/entities/intelligence-queries/v1",
         "method":  "get",
@@ -9363,6 +9597,12 @@
                                                  ],
                          "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconCaoQuery"
                      }
+    },
+    {
+        "collection":  "hunting",
+        "operationId":  "SearchHuntingGuides",
+        "path":  "/hunting/queries/hunting-guides/v1",
+        "method":  "get"
     },
     {
         "collection":  "hunting",
@@ -10364,6 +10604,12 @@
         "collection":  "intelligence",
         "operationId":  "SearchIndicators",
         "path":  "/intelligence/combined/indicators/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "intelligence",
+        "operationId":  "LookupIndicators",
+        "path":  "/intelligence/combined/lookup-indicators/v1",
         "method":  "post"
     },
     {
@@ -13780,6 +14026,209 @@
                      }
     },
     {
+        "collection":  "ngsiem",
+        "operationId":  "ExternalListDataConnections",
+        "path":  "/ngsiem/combined/connections/v1",
+        "method":  "get",
+        "psfalcon":  {
+                         "command":  "Get-FalconNgsDataConnection",
+                         "synopsis":  "Search for configured Falcon NGSIEM data connections",
+                         "description":  "Requires \u0027NGSIEM Data Connections API: Read\u0027.",
+                         "required_parameters":  [
+
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsDataConnection"
+                     }
+    },
+    {
+        "collection":  "ngsiem",
+        "operationId":  "ExternalListDataConnectors",
+        "path":  "/ngsiem/combined/connectors/v1",
+        "method":  "get",
+        "psfalcon":  {
+                         "command":  "Get-FalconNgsDataConnector",
+                         "synopsis":  "Search for available Falcon NGSIEM data connectors",
+                         "description":  "Requires \u0027NGSIEM Data Connections API: Read\u0027.",
+                         "required_parameters":  [
+
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsDataConnector"
+                     }
+    },
+    {
+        "collection":  "ngsiem",
+        "operationId":  "ExternalGetDataConnectionStatus",
+        "path":  "/ngsiem/entities/connections/status/v1",
+        "method":  "get",
+        "psfalcon":  {
+                         "command":  "Get-FalconNgsDataConnection",
+                         "synopsis":  "Search for configured Falcon NGSIEM data connections",
+                         "description":  "Requires \u0027NGSIEM Data Connections API: Read\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Id",
+                                                         "type":  "String[]",
+                                                         "description":  "Data connection identifier"
+                                                     },
+                                                     {
+                                                         "name":  "Status",
+                                                         "type":  "Switch",
+                                                         "description":  "Limit results to provisioning status for provided data connection identifier"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsDataConnection"
+                     }
+    },
+    {
+        "collection":  "ngsiem",
+        "operationId":  "ExternalUpdateDataConnectionStatus",
+        "path":  "/ngsiem/entities/connections/status/v1",
+        "method":  "patch"
+    },
+    {
+        "collection":  "ngsiem",
+        "operationId":  "ExternalGetDataConnectionToken",
+        "path":  "/ngsiem/entities/connections/token/v1",
+        "method":  "get",
+        "psfalcon":  {
+                         "command":  "Get-FalconNgsDataConnectionToken",
+                         "synopsis":  "Return the ingest token for a Falcon NGSIEM data connection",
+                         "description":  "Requires \u0027NGSIEM Data Connections API: Read\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Id",
+                                                         "type":  "String",
+                                                         "description":  "Data connection identifier"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsDataConnectionToken"
+                     }
+    },
+    {
+        "collection":  "ngsiem",
+        "operationId":  "ExternalRegenerateDataConnectionToken",
+        "path":  "/ngsiem/entities/connections/token/v1",
+        "method":  "post",
+        "psfalcon":  {
+                         "command":  "Reset-FalconNgsDataConnectionToken",
+                         "synopsis":  "Regenerate the ingest token for a Falcon NGSIEM data connection",
+                         "description":  "Requires \u0027NGSIEM Data Connections API: Write\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Id",
+                                                         "type":  "String",
+                                                         "description":  "Data connection identifier"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Reset-FalconNgsDataConnectionToken"
+                     }
+    },
+    {
+        "collection":  "ngsiem",
+        "operationId":  "ExternalGetDataConnectionByID",
+        "path":  "/ngsiem/entities/connections/v1",
+        "method":  "get",
+        "psfalcon":  {
+                         "command":  "Get-FalconNgsDataConnection",
+                         "synopsis":  "Search for configured Falcon NGSIEM data connections",
+                         "description":  "Requires \u0027NGSIEM Data Connections API: Read\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Id",
+                                                         "type":  "String[]",
+                                                         "description":  "Data connection identifier"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsDataConnection"
+                     }
+    },
+    {
+        "collection":  "ngsiem",
+        "operationId":  "ExternalCreateDataConnection",
+        "path":  "/ngsiem/entities/connections/v1",
+        "method":  "post",
+        "psfalcon":  {
+                         "command":  "New-FalconNgsDataConnection",
+                         "synopsis":  "Create a Falcon NGSIEM data connection",
+                         "description":  "Requires \u0027NGSIEM Data Connections API: Write\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "ConnectorId",
+                                                         "type":  "String",
+                                                         "description":  "Data connector identifier"
+                                                     },
+                                                     {
+                                                         "name":  "Name",
+                                                         "type":  "String",
+                                                         "description":  "Data connection name"
+                                                     },
+                                                     {
+                                                         "name":  "Parser",
+                                                         "type":  "String",
+                                                         "description":  "Parser name"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/New-FalconNgsDataConnection"
+                     }
+    },
+    {
+        "collection":  "ngsiem",
+        "operationId":  "ExternalDeleteDataConnection",
+        "path":  "/ngsiem/entities/connections/v1",
+        "method":  "delete",
+        "psfalcon":  {
+                         "command":  "Remove-FalconNgsDataConnection",
+                         "synopsis":  "Delete a Falcon NGSIEM data connection",
+                         "description":  "Requires \u0027NGSIEM Data Connections API: Write\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Id",
+                                                         "type":  "String",
+                                                         "description":  "Data connection identifier"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconNgsDataConnection"
+                     }
+    },
+    {
+        "collection":  "ngsiem",
+        "operationId":  "ExternalUpdateDataConnection",
+        "path":  "/ngsiem/entities/connections/v1",
+        "method":  "patch",
+        "psfalcon":  {
+                         "command":  "Edit-FalconNgsDataConnection",
+                         "synopsis":  "Modify a Falcon NGSIEM data connection",
+                         "description":  "Requires \u0027NGSIEM Data Connections API: Write\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Id",
+                                                         "type":  "String",
+                                                         "description":  "Data connection identifier"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconNgsDataConnection"
+                     }
+    },
+    {
+        "collection":  "ngsiem",
+        "operationId":  "ExternalListConnectorConfigs",
+        "path":  "/ngsiem/entities/connectors/configs/v1",
+        "method":  "get",
+        "psfalcon":  {
+                         "command":  "Get-FalconNgsDataConnectorConfig",
+                         "synopsis":  "List configurations for a Falcon NGSIEM data connector",
+                         "description":  "Requires \u0027NGSIEM Data Connections API: Read\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Id",
+                                                         "type":  "String",
+                                                         "description":  "Data connector identifier"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconNgsDataConnectorConfig"
+                     }
+    },
+    {
         "collection":  "oauth2",
         "operationId":  "oauth2RevokeToken",
         "path":  "/oauth2/revoke",
@@ -16514,20 +16963,7 @@
         "collection":  "real-time-response",
         "operationId":  "RTR_CreatePut_Files",
         "path":  "/real-time-response/entities/put-files/v1",
-        "method":  "post",
-        "psfalcon":  {
-                         "command":  "Send-FalconPutFile",
-                         "synopsis":  "Upload a Real-time Response \u0027put\u0027 file",
-                         "description":  "Requires \u0027Real time response (admin): Write\u0027.",
-                         "required_parameters":  [
-                                                     {
-                                                         "name":  "Path",
-                                                         "type":  "String",
-                                                         "description":  "Path to local file"
-                                                     }
-                                                 ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Send-FalconPutFile"
-                     }
+        "method":  "post"
     },
     {
         "collection":  "real-time-response",
@@ -16565,6 +17001,25 @@
                                                      }
                                                  ],
                          "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconPutFile"
+                     }
+    },
+    {
+        "collection":  "real-time-response",
+        "operationId":  "RTR_CreatePut_FilesV2",
+        "path":  "/real-time-response/entities/put-files/v2",
+        "method":  "post",
+        "psfalcon":  {
+                         "command":  "Send-FalconPutFile",
+                         "synopsis":  "Upload a Real-time Response \u0027put\u0027 file",
+                         "description":  "Requires \u0027Real time response (admin): Write\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Path",
+                                                         "type":  "String",
+                                                         "description":  "Path to local file"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Send-FalconPutFile"
                      }
     },
     {
@@ -16655,6 +17110,56 @@
         "collection":  "real-time-response",
         "operationId":  "RTR_CreateScripts",
         "path":  "/real-time-response/entities/scripts/v1",
+        "method":  "post"
+    },
+    {
+        "collection":  "real-time-response",
+        "operationId":  "RTR_DeleteScripts",
+        "path":  "/real-time-response/entities/scripts/v1",
+        "method":  "delete",
+        "psfalcon":  {
+                         "command":  "Remove-FalconScript",
+                         "synopsis":  "Remove a custom Real-time Response script",
+                         "description":  "Requires \u0027Real time response (admin): Write\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Id",
+                                                         "type":  "String",
+                                                         "description":  "Script identifier"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconScript"
+                     }
+    },
+    {
+        "collection":  "real-time-response",
+        "operationId":  "RTR_UpdateScripts",
+        "path":  "/real-time-response/entities/scripts/v1",
+        "method":  "patch"
+    },
+    {
+        "collection":  "real-time-response",
+        "operationId":  "RTR_GetScriptsV2",
+        "path":  "/real-time-response/entities/scripts/v2",
+        "method":  "get",
+        "psfalcon":  {
+                         "command":  "Get-FalconScript",
+                         "synopsis":  "Search for custom Real-time Response scripts",
+                         "description":  "Requires \u0027Real time response (admin): Write\u0027.",
+                         "required_parameters":  [
+                                                     {
+                                                         "name":  "Id",
+                                                         "type":  "String[]",
+                                                         "description":  "Script identifier"
+                                                     }
+                                                 ],
+                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconScript"
+                     }
+    },
+    {
+        "collection":  "real-time-response",
+        "operationId":  "RTR_CreateScriptsV2",
+        "path":  "/real-time-response/entities/scripts/v2",
         "method":  "post",
         "psfalcon":  {
                          "command":  "Send-FalconScript",
@@ -16682,27 +17187,8 @@
     },
     {
         "collection":  "real-time-response",
-        "operationId":  "RTR_DeleteScripts",
-        "path":  "/real-time-response/entities/scripts/v1",
-        "method":  "delete",
-        "psfalcon":  {
-                         "command":  "Remove-FalconScript",
-                         "synopsis":  "Remove a custom Real-time Response script",
-                         "description":  "Requires \u0027Real time response (admin): Write\u0027.",
-                         "required_parameters":  [
-                                                     {
-                                                         "name":  "Id",
-                                                         "type":  "String",
-                                                         "description":  "Script identifier"
-                                                     }
-                                                 ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Remove-FalconScript"
-                     }
-    },
-    {
-        "collection":  "real-time-response",
-        "operationId":  "RTR_UpdateScripts",
-        "path":  "/real-time-response/entities/scripts/v1",
+        "operationId":  "RTR_UpdateScriptsV2",
+        "path":  "/real-time-response/entities/scripts/v2",
         "method":  "patch",
         "psfalcon":  {
                          "command":  "Edit-FalconScript",
@@ -16721,25 +17207,6 @@
                                                      }
                                                  ],
                          "link":  "https://github.com/crowdstrike/psfalcon/wiki/Edit-FalconScript"
-                     }
-    },
-    {
-        "collection":  "real-time-response",
-        "operationId":  "RTR_GetScriptsV2",
-        "path":  "/real-time-response/entities/scripts/v2",
-        "method":  "get",
-        "psfalcon":  {
-                         "command":  "Get-FalconScript",
-                         "synopsis":  "Search for custom Real-time Response scripts",
-                         "description":  "Requires \u0027Real time response (admin): Write\u0027.",
-                         "required_parameters":  [
-                                                     {
-                                                         "name":  "Id",
-                                                         "type":  "String[]",
-                                                         "description":  "Script identifier"
-                                                     }
-                                                 ],
-                         "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconScript"
                      }
     },
     {
@@ -17866,6 +18333,12 @@
                      }
     },
     {
+        "collection":  "sensor-download",
+        "operationId":  "GetCombinedSensorInstallersByQueryV3",
+        "path":  "/sensors/combined/installers/v3",
+        "method":  "get"
+    },
+    {
         "collection":  "event-streams",
         "operationId":  "refreshActiveStreamSession",
         "path":  "/sensors/entities/datafeed-actions/v1/{partition}",
@@ -17940,6 +18413,12 @@
     },
     {
         "collection":  "sensor-download",
+        "operationId":  "DownloadSensorInstallerByIdV3",
+        "path":  "/sensors/entities/download-installer/v3",
+        "method":  "get"
+    },
+    {
+        "collection":  "sensor-download",
         "operationId":  "GetSensorInstallersEntities",
         "path":  "/sensors/entities/installers/v1",
         "method":  "get"
@@ -17962,6 +18441,12 @@
                                                  ],
                          "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconInstaller"
                      }
+    },
+    {
+        "collection":  "sensor-download",
+        "operationId":  "GetSensorInstallersEntitiesV3",
+        "path":  "/sensors/entities/installers/v3",
+        "method":  "get"
     },
     {
         "collection":  "sensor-download",
@@ -17998,6 +18483,12 @@
                                                  ],
                          "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconInstaller"
                      }
+    },
+    {
+        "collection":  "sensor-download",
+        "operationId":  "GetSensorInstallersByQueryV3",
+        "path":  "/sensors/queries/installers/v3",
+        "method":  "get"
     },
     {
         "collection":  "settings-discover",
@@ -18202,7 +18693,7 @@
     },
     {
         "collection":  "cloud-snapshots",
-        "operationId":  "GetCredentialsMixin0Mixin60",
+        "operationId":  "GetCredentialsMixin0Mixin61",
         "path":  "/snapshots/entities/image-registry-credentials/v1",
         "method":  "get",
         "psfalcon":  {
@@ -18296,12 +18787,6 @@
                                                  ],
                          "link":  "https://github.com/crowdstrike/psfalcon/wiki/Get-FalconVulnerability"
                      }
-    },
-    {
-        "collection":  "spotlight-vulnerabilities",
-        "operationId":  "combineVulnMetadataExt",
-        "path":  "/spotlight/combined/vulnerability-metadata-external/v1",
-        "method":  "get"
     },
     {
         "collection":  "spotlight-evaluation-logic",
