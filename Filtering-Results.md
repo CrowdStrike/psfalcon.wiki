@@ -27,21 +27,38 @@ Comparison operators can be combined, depending on context.
 * `*` Partial match
 * `~` Case insensitive
 
+**NOTE:** Many CrowdStrike APIs default to partial match, and including incomplete values may lead to more results than expected. Additionally, searching for empty values (i.e. `name:''`) can return all results. You can use an exact value to exclude partial matches.
+
+### Examples
+`last_seen` before a given date
 ```powershell
 -Filter "last_seen:>'YYYY-MM-DD'"
 ```
+`created_timestamp` on or before a given date
 ```powershell
 -Filter "created_timestamp:=<'YYYY-MM-DD'"
 ```
+Exact match of `name`
 ```powershell
--Filter "hostname:!'EXAMPLE-PC'"
+-Filter "name:['value']"
 ```
+`hostname` does not match a given value
 ```powershell
--Filter "name:*'*partial'"
+-Filter "hostname:!'value'"
 ```
+Partial match of `name`
 ```powershell
--Filter "name:~'partial*'"
+-Filter "name:'value'"
 ```
+Partial match of `name` with leading characters
+```powershell
+-Filter "name:*'*value'"
+```
+Partial match of `name` with trailing characters
+```powershell
+-Filter "name:~'value*'"
+```
+Items without a `assigned_to_uid` value
 ```powershell
 -Filter "assigned_to_uid:null"
 ```
@@ -55,10 +72,10 @@ when required.
 Multiple values for a single property must be enclosed within square brackets, with each `[string]` value being
 enclosed in quotes.
 ```powershell
--Filter "name:['My','Example']"
+-Filter "name:['value','value']"
 ```
 ## Timestamps
-Timestamp filters use ISO 8601 format (`YYYY-MM-DDTHH:mm:ss.sssZ`). The timezone is always UTC (as denoted by `Z`).
+Timestamp filters generally use ISO 8601 format (`YYYY-MM-DDTHH:mm:ssZ`). The timezone is always UTC (as denoted by `Z`).
 
 When entering a timestamp value, the full timestamp may not be required. You can supply various full and partial
 date and time combinations.
